@@ -1,0 +1,7 @@
+# Rockefeller Chapel R091 — two LOD1 strip charts
+
+Follow-up to the pinned [R091 UV readback](rockefeller-r091-uv-readback-20261215.md). The first candidate was preserved. The follow-up candidate reduces collapsed LOD1 UV triangles from four to two (original source: seven).
+
+- The two affected strips are 15.692 × 0.220 m (faces 111/22790) and 11.394 × 0.200 m (11573/34323). Each pair is a coplanar rectangle with a shared diagonal. Restored a continuous rectangular UV chart using only its existing atlas bounds and the original valid triangle's chart orientation. Each strip changed two UV corners, with identical UV endpoints along the diagonal and no enlargement of the original chart bounds. This is a local remap, not a texture rebake.
+- Fresh Blender 4.3.2 readback against the pinned source: all three tiers keep identical mesh vertices, indexed faces, corner normals, material assignments and four embedded image hashes. Seven UV corner coordinates differ in total, all in LOD1, including the previous three. Test-only LOD1 FBX 7400 reopened at 46,469 triangles, zero geometric degenerates and two collapsed UV triangles.
+- Remaining faces 9332 and 34312 are outside the verified rectangular-strip case. Texture appearance and other model-stage evidence still require review. New candidate BLEND SHA-256: `a0f4f3fdf520ef95040475d89f745efc11b2b6d132653a6d758ed5ed3cbd5db5`. No binaries uploaded; no Editor, game, packaging or release work.
