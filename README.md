@@ -68,3 +68,14 @@ macOS/Linux 如需可将 `python` 改成 `python3`，Windows 可用 `py -3`。�
 原 r1 Release、标签和附件保持原样。原固定路径 [ASSET_FILE_INDEX.csv](ASSET_FILE_INDEX.csv) 和 [ASSET_GROUP_INDEX.csv](ASSET_GROUP_INDEX.csv) 继续保留 r1 数据；最新版索引使用带 `_20261013` 的文件名。[r1 历史说明、索引及回执](archive_docs/20261007_r1/INDEX.md) 单独保留；根目录 `PUBLICATION_STATUS.json`、`PUBLICATION_VERIFICATION.json`、`FINAL_PUBLICATION_VERIFICATION.json` 及 `RELEASE_SHA256SUMS.txt` 仍仅描述 r1，不能当作最新版远端发布证明。
 
 不新增或替换项目许可证；公开下载不会自动授予额外使用、再分发或商业许可。保留原文件中的第三方权利与来源说明，见 [保留的许可与署名](audit/20261013/licenses/README.md)，包括涉及 16 个技术组的 OpenStreetMap 署名和原 DejaVu 字体许可。项目不声称与芝加哥大学或游戏发行方存在官方隶属或背书关系。
+
+## 导入前：首件验证
+
+先看 [首件范围和验收表](docs/editor-pilot.md)。把新导出的单一资产复制到全新暂存目录后，用 Node.js 18+ 检查平铺目录、项目四种贴图槽、可读 PNG 头、遮罩 Alpha 类型和同目录共享。不要对原始树、历史包或游戏目录运行；项目检查不是通用 CS2 限制。
+
+```bash
+node tools/preflight-import.mjs --self-test
+node tools/preflight-import.mjs ../staging/HarperMemorialLibrary HarperMemorialLibrary
+````
+
+命令只读：通过仅表示暂存结构满足本仓项目约定，未解码图像/验证 PNG CRC、未解析 FBX、未验证材质语义、Editor 或游戏。不能用于证明正式发布合格。
