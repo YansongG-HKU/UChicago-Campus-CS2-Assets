@@ -1,0 +1,5 @@
+# Regenstein R086 — recover one missing mid-distance roof vent
+
+The center roof vent exists in the main mesh as a base and cap (24 triangles), but is absent from LOD1. Copied those two mesh components onto a separate LOD1 candidate, extending only the bottom corners so they seat on the mid roof, whose plane is 115 mm lower than the donor base. The cap remains at 30.88 m. Main and far meshes, including the earlier far courtyard correction, were not changed. Main and mid reference the same five texture bytes; no map was edited.
+
+LOD1: 20,848 → 20,872 triangles. Sixteen hundred top-down samples in the vent footprint's neighborhood yielded 1,020 closer matches to the main mesh and no regressions. The exported single-mesh FBX reopened with no measured UV difference and at most 0.0112 mm position drift. The [height comparison](./regenstein-mid-roof-vent.jpg) is a view of probed mesh heights, not a daylight or game render. This local geometry fix still needs a matched appearance check; no asset bytes were pushed.
