@@ -1,0 +1,9 @@
+# Chicago library link — one reversible rounded receiver mockup
+
+The [visitor plan](https://guides.lib.uchicago.edu/visitors/visit) and [engineering paper, Fig. 6](https://proceedings.challengingglass.com/index.php/cgc/article/download/57/57/731#page=4) establish an angled approach and one curved junction on the Regenstein side. The chosen 25° trial is inferred from the schematic layout, not a measured campus bearing. The existing Mansueto deck top probes at 0.32 m in all three body tiers (85 probes per tier over 17 stations and five lateral samples in the main corridor). Use that datum for the prototype, not a second sloping bridge.
+
+Tested nine coarse placements with 15/25/35° approaches and 0.4/1.0/1.6 m setbacks from the trial wall reference plane. All excluded-body vertex samples stayed west of the reference plane, but several bridge endpoints did not. Selected 25° / 1.6 m for the visual mockup: endpoint remains about 0.64 m west of the reference plane across tiers. The semicircular receiver proxy and existing deck intentionally overlap about 2.38 m² in plan; the final joint must trim the overlapping surfaces rather than stack coplanar decks. This is a 5 mm grid area estimate; not a collision guarantee.
+
+From the approach, all 375 sampled rays per tier still hit the old receiving wall. Their hits fall inside the candidate portal envelope (wall-local laterals around center, ±2.5 m, heights 0.54–3.06 m); that is an aperture target, not a visible cut or a pathfinding test. Next perform a reversible local trim and wall cut on copies, confirm the shared sill, no duplicate cap surfaces, and protected outside-wall returns in all three tiers.
+
+[Overhead and low oblique model fit trial](regenstein-round-receiver-trial.jpg). Blue is the existing Mansueto mesh, amber the mockup, gray the unchanged Regenstein model. No source writes or binary transfer; model-stage evidence only. No Editor, game test or release.

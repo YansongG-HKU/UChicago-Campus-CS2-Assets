@@ -1,0 +1,9 @@
+# Regenstein–Mansueto link — offline model-stage acceptance
+
+![Reopened model, showing the external connection and the bounded interior transition](paired-connector-portable-model.jpg)
+
+The round receiver, approach collar, wall returns and short inner transition are consolidated at the existing Regenstein origin; the paired library candidates remain separate and unchanged. Opaque frames, stone and lining share a guarded four-cell texture atlas. Glazing has a separate mesh and its own maps. The modeled interior stops after a short open transition, not a reproduction of either library's interior. The illustrative lighting is Blender scene lighting, not an emissive or game lighting claim.
+
+Six actual FBX files reopened: opaque 1,096 / 928 / 768 triangles and glazing 208 / 176 / 160. All 30 companion PNGs decoded (five per opaque/glazing mesh), with no degenerate triangle or UV area under the defined thresholds. The twelve far trim vertices protruding up to 4.7 mm into the vestibule were clipped to the deck seam; the remainder was retained with sub-micrometre readback error. The final meshes opened from an independent sibling directory, with the FBX base-color and normal textures resolving to that directory; the relocated editable Blender file resolved its six relative image refs. Final mesh clearance checked 550 approach rays and 357 inner corridor rays per tier, with no hit. Prior deck join checks remain separate.
+
+**Offline model-stage only:** glass shader binding, pedestrian paths, asset import, in-game results, packaging and release have not been tested or carried out. See [the developer's asset overview](https://colossalorder.fi/news/development-diary-custom-assets/) for the separate editor steps. Evidence only; no model binaries or reference materials in this update.

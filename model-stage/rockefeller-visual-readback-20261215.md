@@ -1,0 +1,3 @@
+# Rockefeller R091 — Blender visual comparison
+
+[Open the six-panel contact sheet](rockefeller-lod-and-uv.jpg). All panels are actual Blender 4.3.2 Cycles renders with the source materials, a fixed daylight lighting rig and identical camera per row. Top: main, repaired LOD1, existing LOD2. Bottom: original and repaired LOD1 compared to main. The horizontal stretching below the window is substantially reduced; some diagonal tone variation remains in the LOD1 wall. Far window tracery is baked/simplified and still needs review at intended distances. No game or Editor interpretation is claimed. Source candidate and quantitative verification: [UV closure](rockefeller-r091-uv-closure-20261215.md).

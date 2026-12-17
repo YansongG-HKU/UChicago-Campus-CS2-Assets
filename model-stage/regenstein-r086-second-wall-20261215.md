@@ -1,0 +1,9 @@
+# Regenstein R086 | second far courtyard wall and return, 2026-12-15
+
+Follow-up to the [first wall check](regenstein-r086-wall-overlap-20261215.md). The left dark patch still visible after the first repair was traced on the exact 774-triangle candidate to a distinct shorter +X wall skin at x = -9.165099 m and its adjacent -Y return. Each has a confirmed coplanar taller carrier covering the same footprint. Only four additional shorter triangles were removed: original R086 polygon IDs 24, 226 on the side (314.43 m² overlapped) and 545, 645 on the half-metre return (14.00 m² overlapped). The first four deletions are retained. No roof cap, opening, silhouette or eave geometry is changed.
+
+[Fixed-camera original, previous and updated models](./regenstein-second-wall-comparison.jpg). A fixed 3-pixel sample of the formerly dark left ROI measured 434/434 points at max RGB ≤14 after the first repair, 1/434 after this one; all 434 brighten by at least five levels. No lighting or texture tweaks were applied for the before/after. This is a local visible result, not a claim that every overlapping surface has been addressed.
+
+Compared to exact original, 1,046,168 rays in eight directions show no hit/coverage changes and at most 0.073 mm numeric depth difference. The saved .blend was reopened; near/mid and studio meshes, 10 source packed images, retained far vertices, face ordering, UV, material, transforms and retained corner normals checked unchanged where applicable. Test-only FBX7400 reopened with 770 triangles, 0 zero-area; original 778 and first trial 774.
+
+Candidate blend SHA-256 `96c5c686c52cc05f06485aefc59edfc9b53899e419a37f9d10410b2e79d697ca`; test-only FBX `b16de3e613e9da1c887760c4192878ade7c745edbd84fc7a185ffb5e98577107`. Originals retained. No binary upload, Editor/game test, package, merge or release.

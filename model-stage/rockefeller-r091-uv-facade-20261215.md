@@ -1,0 +1,7 @@
+# Rockefeller Chapel R091 — source-matched facade UV transfer
+
+Follow-up to [the strip-chart candidate](rockefeller-r091-uv-strips-20261215.md). The stand-alone R091 source and both earlier candidates were preserved.
+
+- LOD1 triangle 9332 is a visible wall: 1,934 front-facing first hits across four sampled views, all on aligned main-tier surfaces within 5 mm. The near model splits the corresponding texture into two charts along a vertical seam. Replacing the collapsed UV triangle with three coplanar triangles along that seam retains the wall area and reproduces the original two chart mappings rather than stretching one across the seam.
+- Fresh Blender readback found all 46,468 other LOD1 face signatures (positions, UV, normals, material and smoothing) unchanged, plus identical main and far signatures and four packed image hashes. Across 626 exposed samples compared to the main model, maximum UV difference was 0.000000152 and maximum hit-location difference 0.031 mm. Temporary LOD1 FBX 7400 readback: 46,471 triangles, zero geometric degenerates, one collapsed UV triangle (original face 34312).
+- The remaining face was not a first hit in eight lateral diagnostic views; this is not proof that it is hidden from all useful views. No automatic removal or generic remap. Appearance acceptance remains open. Candidate BLEND SHA-256: `16f0f02dc6451e1821a9dfc1ea88072422d4caff554649973503c857960c1c1c`. No binaries uploaded, no asset Editor or game use.
