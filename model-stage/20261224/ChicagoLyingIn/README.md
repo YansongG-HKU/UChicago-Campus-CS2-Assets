@@ -1,0 +1,2 @@
+# ChicagoLyingIn exact recovered later source model-stage candidate
+Exact authorized user Library later December checkpoint+delta, 77 original+19 delta SHA records with exact 92 merged members. Body85151/24963/1382, Win886/886/884; 114208 dense +18592 strict all0, original source visible near34629/34629 and mid36243/36243 retained, one true hidden far group omitted. Original cloister delta preserved. SHA256 42385f016908d8203af1f24816c0839a8f70f159283bb67a3f9ea92e276f2d2e. All actual FBX portable and source bound. No game/Editor or package runtime approval.

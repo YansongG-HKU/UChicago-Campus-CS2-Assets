@@ -1,0 +1,2 @@
+# SaiehWoodlawn5750 exact recovered later source model-stage candidate
+Exact authorized user Library later checkpoint+delta 79 source+20 delta SHA records with 94 merged verified members. Body8967/4131/371 Win76/76/76; 9804 dense +1596 strict all0, genuine previous stair union corrected exact source and far maps preserved. SHA256 ad95e2aeadb936dde43e415d1d6108dd3ce360f8d795647653e54eab64e5171e. All actual FBX portable and source bound. No game/Editor or package runtime approval.
