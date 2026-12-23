@@ -1,0 +1,2 @@
+# WieboldtHall current recovered-source local dark backing V2
+Source-native window geometry and UV, original atlas and underlying architectural mass retained. Add only independent 3mm dark body backs where existing actual verification discovered unsupported or bright pane samples. Final exported actual Body/Win re-read and zero bright, unsupported, foreground or old ordinary emission probes (see proof). Reassemble archive parts and verify SHA256.  Source-specific model-stage candidate only; no claim of source latest equivalence, Editor or runtime approval.
