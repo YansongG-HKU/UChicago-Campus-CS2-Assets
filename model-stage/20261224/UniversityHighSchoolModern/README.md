@@ -1,0 +1,2 @@
+# UniversityHighSchoolModern source model stage candidate
+Body11360/4392/3552; Win1104/1104/3516. Original 200 missing far pane groups recovered with exact source-visible wall projection; 77352 dense far and24612 strict pass. Near/mid 78 actual original source frame hits each, confirmed 78/78 same source geometry and no new foreground; real source window frame preserved, rejected worse fragmentation. No Editor/game or complete repository claim. See archive source/proofs/manifests.

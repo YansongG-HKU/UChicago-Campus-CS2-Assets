@@ -1,0 +1,2 @@
+# LawClassroomAdministration-PARTIAL source model stage candidate
+PARTIAL SOURCE COVERAGE. Body7390/3910/1873, Win1440/1440/1494, original independent Wat2 per tier. 96228 dense/30618 strict for represented panes all zero; previous15 missing far groups:12 partially restored98.1–98.8%, one0.04%, two remain missing. Not a complete model; preserve actual source test and don't use as final source. No Editor/game or complete repository claim. See archive source/proofs/manifests.
