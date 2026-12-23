@@ -1,0 +1,3216 @@
+{
+  "scope": "Read-only historical Oct07 assembly layout and actual independent model coordinate compatibility review. Original later Oct13 assembly Blender files remain unrecovered; no claim of exact updated assembly acceptance. No models generated or modified. No geographic survey or Editor/game/pathfinding.",
+  "base_package": "Campus_Repaired_20261007_r1_08_assets.zip",
+  "base_package_sha256": "e0ff7a0d92f81d024fde430b78c5f475374c7822e4b9b7d3ab00a1751f00ad85",
+  "source_metadata_provenance": [
+    {
+      "path": "assets/Ida_Burton_Inspection/Ida_Burton_Inspection_Assembly/Ida_Burton_Inspection_Assembly.blend",
+      "bytes": 11834931,
+      "sha256": "fd3ed2bf3cc44287ca290151db711448c9705b5f0ec8c5f9717487809f004e1e",
+      "final_index_exact": false,
+      "final_stage": "layer2_20261013"
+    },
+    {
+      "path": "assets/Ida_Burton_Inspection/Ida_Burton_Inspection_Assembly/assembly_validation.json",
+      "bytes": 721,
+      "sha256": "64ad752a94d6869f28f38360bb8197f18ad22102150b254a8894a8492b6592bd",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/Ida_Burton_Inspection/Ida_Burton_Inspection_Assembly/independent_assembly_validation.json",
+      "bytes": 745,
+      "sha256": "0828fa9745de4fa350cac19d7b911dbc0cca80f3bdfb95d115d57d5702e14a66",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/Ida_Burton_Inspection/Ida_Burton_Inspection_Assembly/placement.json",
+      "bytes": 595,
+      "sha256": "d9e9d9cc3e680a6563e6a48d06e476ee96847712495eb0993a4eb520d860c653",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/LawQuadrangleAssembly/LawQuadrangleAssembly/documentation/assembly.json",
+      "bytes": 2344,
+      "sha256": "e92e5232e08fe85c8e1c3ac3d1162b3498482ad1cdd4c205245584a7b60b0235",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/LawQuadrangleAssembly/LawQuadrangleAssembly/documentation/assembly_anchor_checks.json",
+      "bytes": 893,
+      "sha256": "4c9a95cf2732b9c7da3e50a37c6ddaa8f2d912577f59d4ca742b456257e393c2",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/LawQuadrangleAssembly/LawQuadrangleAssembly/documentation/assembly_preview_source_hashes.json",
+      "bytes": 753,
+      "sha256": "925b4a58a77c1aa1bd2881a9378221fce6f254c138ed72c69d378facf2271a4c",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/LawQuadrangleAssembly/LawQuadrangleAssembly/documentation/assembly_source_record.json",
+      "bytes": 737,
+      "sha256": "11029b5457027fb08edff2ebb3fd4df63741701b848c4fc72462a58bb4b3b6de",
+      "final_index_exact": true,
+      "final_stage": "r1_unchanged"
+    },
+    {
+      "path": "assets/LawQuadrangleAssembly/LawQuadrangleAssembly/source/LawQuadrangleAssembly.blend",
+      "bytes": 654515,
+      "sha256": "9064acb5afd043f191f5bff2ca829cbc75e5d88b95ffaa8efc582c4aea42ee05",
+      "final_index_exact": false,
+      "final_stage": "layer2_20261013"
+    }
+  ],
+  "Ida_Burton_Inspection": {
+    "historical_original_placement": {
+      "purpose": "non-georeferenced inspection only",
+      "units": "m",
+      "placements": [
+        {
+          "asset": "IdaNoyesHall",
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "rotation_degrees": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "asset": "BurtonJudsonCourts",
+          "translation": [
+            145,
+            0,
+            0
+          ],
+          "rotation_degrees": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "campus_placement": false
+    },
+    "actual_original_transforms": {
+      "BurtonJudsonCourts": {
+        "triangles": 161305,
+        "object_location": [
+          145.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            145.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -49.01000213623047,
+          -36.404998779296875,
+          -7.1525572131747595e-09
+        ],
+        "local_bounds_max": [
+          48.77000045776367,
+          36.90999984741211,
+          30.899999618530273
+        ],
+        "world_bounds_min": [
+          95.98999786376953,
+          -36.404998779296875,
+          -7.1525572131747595e-09
+        ],
+        "world_bounds_max": [
+          193.77000427246094,
+          36.90999984741211,
+          30.899999618530273
+        ]
+      },
+      "BurtonJudsonCourts_LOD1": {
+        "triangles": 42255,
+        "object_location": [
+          145.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            145.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -49.01000213623047,
+          -36.404998779296875,
+          -7.1525572131747595e-09
+        ],
+        "local_bounds_max": [
+          48.77000045776367,
+          36.90999984741211,
+          30.899999618530273
+        ],
+        "world_bounds_min": [
+          95.98999786376953,
+          -36.404998779296875,
+          -7.1525572131747595e-09
+        ],
+        "world_bounds_max": [
+          193.77000427246094,
+          36.90999984741211,
+          30.899999618530273
+        ]
+      },
+      "BurtonJudsonCourts_LOD2": {
+        "triangles": 488,
+        "object_location": [
+          145.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            145.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -48.18000030517578,
+          -36.0,
+          0.0
+        ],
+        "local_bounds_max": [
+          48.0,
+          36.224998474121094,
+          30.899999618530273
+        ],
+        "world_bounds_min": [
+          96.81999969482422,
+          -36.0,
+          0.0
+        ],
+        "world_bounds_max": [
+          193.0,
+          36.224998474121094,
+          30.899999618530273
+        ]
+      },
+      "IdaNoyesHall": {
+        "triangles": 63040,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -37.14500045776367,
+          -29.950000762939453,
+          -7.1525572131747595e-09
+        ],
+        "local_bounds_max": [
+          37.14500045776367,
+          27.19999885559082,
+          24.43000030517578
+        ],
+        "world_bounds_min": [
+          -37.14500045776367,
+          -29.950000762939453,
+          -7.1525572131747595e-09
+        ],
+        "world_bounds_max": [
+          37.14500045776367,
+          27.19999885559082,
+          24.43000030517578
+        ]
+      },
+      "IdaNoyesHall_LOD1": {
+        "triangles": 18322,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -37.14500045776367,
+          -29.950000762939453,
+          -7.1525572131747595e-09
+        ],
+        "local_bounds_max": [
+          37.14500045776367,
+          27.19999885559082,
+          24.43000030517578
+        ],
+        "world_bounds_min": [
+          -37.14500045776367,
+          -29.950000762939453,
+          -7.1525572131747595e-09
+        ],
+        "world_bounds_max": [
+          37.14500045776367,
+          27.19999885559082,
+          24.43000030517578
+        ]
+      },
+      "IdaNoyesHall_LOD2": {
+        "triangles": 500,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -37.029998779296875,
+          -27.950000762939453,
+          0.0
+        ],
+        "local_bounds_max": [
+          37.029998779296875,
+          27.100000381469727,
+          24.299999237060547
+        ],
+        "world_bounds_min": [
+          -37.029998779296875,
+          -27.950000762939453,
+          0.0
+        ],
+        "world_bounds_max": [
+          37.029998779296875,
+          27.100000381469727,
+          24.299999237060547
+        ]
+      }
+    },
+    "candidate_frame_compatibility": {
+      "IdaNoyesHall": {
+        "main": {
+          "actual_original_historical_body_triangles": 63040,
+          "candidate_body_triangles": 63004,
+          "candidate_combined_triangles": 63208,
+          "candidate_named_model_hashes": {
+            "IdaNoyesHall.fbx": "7bdd4966790cf00fbd912da486f84085b97d4e0c542e6584c896bb83b59d6801",
+            "IdaNoyesHall_Win.fbx": "59309cfe412ca779eb0a2e0845301735967edc7fa49574721a36895c66e06531"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -7.1525572131747595e-09
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.43000030517578
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.430011749267578
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.430011749267578
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.3091669352593982e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5999,
+            "median": 4.684166242441279e-06,
+            "p95": 1.3529729085348666e-05,
+            "max": 0.018996456637978554
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5997,
+            "median": 4.498472662817221e-06,
+            "p95": 1.3486991520039737e-05,
+            "max": 0.018001556396484375
+          }
+        },
+        "_LOD1": {
+          "actual_original_historical_body_triangles": 18322,
+          "candidate_body_triangles": 18286,
+          "candidate_combined_triangles": 18490,
+          "candidate_named_model_hashes": {
+            "IdaNoyesHall_LOD1.fbx": "4e0c95addd0ddd43e7dd3d55b68ac4a4b6bdb449868d12d4a07bd311d8a7b160",
+            "IdaNoyesHall_LOD1_Win.fbx": "488d797930dc91ac2f7ce3d40f6b50c721caecadd05c81f2eab5628525863f6f"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -7.1525572131747595e-09
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.43000030517578
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.430011749267578
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -37.14500045776367,
+              -29.950000762939453,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.14500045776367,
+              27.19999885559082,
+              24.430011749267578
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.3091669352593982e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5988,
+            "median": 3.198720833097468e-06,
+            "p95": 1.415636502315465e-05,
+            "max": 0.02178013138473034
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5991,
+            "median": 3.31360342897824e-06,
+            "p95": 1.430511474609375e-05,
+            "max": 0.018001556396484375
+          }
+        },
+        "_LOD2": {
+          "actual_original_historical_body_triangles": 500,
+          "candidate_body_triangles": 1044,
+          "candidate_combined_triangles": 1264,
+          "candidate_named_model_hashes": {
+            "IdaNoyesHall_LOD2.fbx": "d664450e9225d5cb4d982610ca43d7111baab55be516a18178567c9282a29208",
+            "IdaNoyesHall_LOD2_Win.fbx": "d05ccdc1e427c03454ab615772d8d2f102e83c72c859936e0e0432a22d504e5f"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -37.029998779296875,
+              -27.950000762939453,
+              0.0
+            ],
+            [
+              37.029998779296875,
+              27.100000381469727,
+              24.299999237060547
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -37.029998779296875,
+              -27.970001220703125,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.029998779296875,
+              27.100006103515625,
+              24.300010681152344
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -37.029998779296875,
+              -27.970001220703125,
+              -1.3098821909807157e-05
+            ],
+            [
+              37.029998779296875,
+              27.100006103515625,
+              24.300010681152344
+            ]
+          ],
+          "local_bounds_max_delta_m": 0.020000457763671875,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 500,
+            "within_1cm": 500,
+            "median": 2.0370491711219074e-06,
+            "p95": 1.2695962050202038e-05,
+            "max": 0.00017573504010215402
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 1044,
+            "within_1cm": 500,
+            "median": 0.012007714249193668,
+            "p95": 2.281722915172577,
+            "max": 2.8371479511260986
+          }
+        }
+      },
+      "BurtonJudsonCourts": {
+        "main": {
+          "actual_original_historical_body_triangles": 161305,
+          "candidate_body_triangles": 161305,
+          "candidate_combined_triangles": 162372,
+          "candidate_named_model_hashes": {
+            "BurtonJudsonCourts.fbx": "bd927f304cfda30d2f6f173bd5328601b90e740b275ff79d89654cf99dd0fbf9",
+            "BurtonJudsonCourts_Win.fbx": "7a10e1d1178c8f3475c82950c3dca8c3a28d9a05e869e3776bc4528c1d201124"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              145.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            145,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -49.01000213623047,
+              -36.404998779296875,
+              -7.1525572131747595e-09
+            ],
+            [
+              48.77000045776367,
+              36.90999984741211,
+              30.899999618530273
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -49.01000213623047,
+              -36.404998779296875,
+              -1.19127598736668e-05
+            ],
+            [
+              48.77000045776367,
+              36.91000747680664,
+              30.899991989135742
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              95.98999786376953,
+              -36.404998779296875,
+              -1.19127598736668e-05
+            ],
+            [
+              193.77000045776367,
+              36.91000747680664,
+              30.899991989135742
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.1905607316453626e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5997,
+            "median": 4.074098342243815e-06,
+            "p95": 1.552469257148914e-05,
+            "max": 0.03770963102579117
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5998,
+            "median": 4.2649612623790745e-06,
+            "p95": 1.643705345486524e-05,
+            "max": 0.03770965710282326
+          }
+        },
+        "_LOD1": {
+          "actual_original_historical_body_triangles": 42255,
+          "candidate_body_triangles": 42255,
+          "candidate_combined_triangles": 43322,
+          "candidate_named_model_hashes": {
+            "BurtonJudsonCourts_LOD1.fbx": "2331ea148a45e83cc0557b162d846c2e444945d087a807f0f3c11b41812904e7",
+            "BurtonJudsonCourts_LOD1_Win.fbx": "33a4f11dec0b3078787442c9fa9be850f61f89d36e5c6a8f4eac4ee69de5ebc5"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              145.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            145,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -49.01000213623047,
+              -36.404998779296875,
+              -7.1525572131747595e-09
+            ],
+            [
+              48.77000045776367,
+              36.90999984741211,
+              30.899999618530273
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -49.01000213623047,
+              -36.404998779296875,
+              -1.19127598736668e-05
+            ],
+            [
+              48.77000045776367,
+              36.91000747680664,
+              30.899991989135742
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              95.98999786376953,
+              -36.404998779296875,
+              -1.19127598736668e-05
+            ],
+            [
+              193.77000045776367,
+              36.91000747680664,
+              30.899991989135742
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.1905607316453626e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5998,
+            "median": 3.84438408218557e-06,
+            "p95": 1.1483759408292826e-05,
+            "max": 0.037709690630435944
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 6000,
+            "median": 4.0531158447265625e-06,
+            "p95": 1.552469257148914e-05,
+            "max": 0.006008148193359375
+          }
+        },
+        "_LOD2": {
+          "actual_original_historical_body_triangles": 488,
+          "candidate_body_triangles": 3039,
+          "candidate_combined_triangles": 4260,
+          "candidate_named_model_hashes": {
+            "BurtonJudsonCourts_LOD2.fbx": "ad48c1154f398f646b19dc4aa0c23781612ac9c9e1662ef969fcb72a2b231481",
+            "BurtonJudsonCourts_LOD2_Win.fbx": "daae3aaef5578af6f1fb87bf2f57cc56c3aedbd17ff9a801542cf579b3cfb415"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              145.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            145,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -48.18000030517578,
+              -36.0,
+              0.0
+            ],
+            [
+              48.0,
+              36.224998474121094,
+              30.899999618530273
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -48.61800003051758,
+              -36.018001556396484,
+              -1.7869140719994903e-05
+            ],
+            [
+              48.39800262451172,
+              36.5780143737793,
+              30.899988174438477
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              96.38199996948242,
+              -36.018001556396484,
+              -1.7869140719994903e-05
+            ],
+            [
+              193.39800262451172,
+              36.5780143737793,
+              30.899988174438477
+            ]
+          ],
+          "local_bounds_max_delta_m": 0.4379997253417969,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 488,
+            "within_1cm": 488,
+            "median": 3.84438408218557e-06,
+            "p95": 1.71661376953125e-05,
+            "max": 0.0010690463241189718
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 3039,
+            "within_1cm": 511,
+            "median": 0.012004852294921875,
+            "p95": 1.5052211284637451,
+            "max": 2.3466501235961914
+          }
+        }
+      }
+    },
+    "actual_world_x_separation": {
+      "main": {
+        "historical_source_world_x_gap_m": 58.84499740600586,
+        "current_independent_candidate_world_x_gap_m": 58.84499740600586
+      },
+      "_LOD1": {
+        "historical_source_world_x_gap_m": 58.84499740600586,
+        "current_independent_candidate_world_x_gap_m": 58.84499740600586
+      },
+      "_LOD2": {
+        "historical_source_world_x_gap_m": 59.790000915527344,
+        "current_independent_candidate_world_x_gap_m": 59.35200119018555
+      }
+    },
+    "determination": "Coordinates compatible with the explicitly non-georeferenced historical inspection arrangement only. AABB separation ~58.845m confirms these are spaced independent inspection models, no claimed real campus adjacency or physical joint."
+  },
+  "LawQuadrangleAssembly": {
+    "historical_original_layout": {
+      "units": "metres",
+      "frame": "Local reconstruction frame; +X east, +Y north, +Z up. No surveyed campus coordinates.",
+      "assets": {
+        "LawClassroomAdministration": {
+          "translation_m": [
+            12.25,
+            26.75,
+            0
+          ],
+          "rotation_degrees": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "DAngeloLawLibrary": {
+          "translation_m": [
+            0,
+            0,
+            0
+          ],
+          "rotation_degrees": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "joints": [
+        {
+          "id": "west_hallway",
+          "owners": [
+            "LawClassroomAdministration",
+            "DAngeloLawLibrary"
+          ],
+          "local_positions_m": [
+            [
+              -33.25,
+              -31.75,
+              0
+            ],
+            [
+              -21,
+              -5,
+              0
+            ]
+          ],
+          "outward_normals": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "tangent": [
+            0,
+            1,
+            0
+          ],
+          "width_m": 10,
+          "height_m": 4.5,
+          "assembly_anchor_m": [
+            -21,
+            -5,
+            0
+          ]
+        },
+        {
+          "id": "east_hallway",
+          "owners": [
+            "LawClassroomAdministration",
+            "DAngeloLawLibrary"
+          ],
+          "local_positions_m": [
+            [
+              8.75,
+              -31.75,
+              0
+            ],
+            [
+              21,
+              -5,
+              0
+            ]
+          ],
+          "outward_normals": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "tangent": [
+            0,
+            1,
+            0
+          ],
+          "width_m": 10,
+          "height_m": 4.5,
+          "assembly_anchor_m": [
+            21,
+            -5,
+            0
+          ]
+        }
+      ],
+      "fit_tolerance_m": 0.01,
+      "fit_tolerance_status": "File-consistency target for deliberately authored joints, not a physical survey error bound.",
+      "ownership": "Classroom/admin asset owns low wings, integral circular Constitution Hall auditorium, north entrance corridor and pool setting. Library owns original tower, documented southern enlargement and short ground hallway shoulders. Separately mapped Kane Center and other neighbors are excluded."
+    },
+    "historical_original_anchor_checks": {
+      "checks": [
+        {
+          "joint": "west_hallway",
+          "world_anchors_m": [
+            [
+              -21.0,
+              -5.0,
+              0
+            ],
+            [
+              -21,
+              -5,
+              0
+            ]
+          ],
+          "anchor_error_m": 0.0,
+          "tangent_endpoint_errors_m": [
+            0.0,
+            0.0
+          ],
+          "normal_dot": -1,
+          "passed": true
+        },
+        {
+          "joint": "east_hallway",
+          "world_anchors_m": [
+            [
+              21.0,
+              -5.0,
+              0
+            ],
+            [
+              21,
+              -5,
+              0
+            ]
+          ],
+          "anchor_error_m": 0.0,
+          "tangent_endpoint_errors_m": [
+            0.0,
+            0.0
+          ],
+          "normal_dot": -1,
+          "passed": true
+        }
+      ],
+      "status": "Recorded rigid-anchor consistency passes; mesh fit is separately inspected in assembly proofs.",
+      "geographic_survey": false,
+      "nonuniform_scaling": false
+    },
+    "actual_original_transforms": {
+      "DAngeloLawLibrary": {
+        "triangles": 11634,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -21.690000534057617,
+          -21.625,
+          0.0
+        ],
+        "local_bounds_max": [
+          21.690000534057617,
+          22.65999984741211,
+          21.469999313354492
+        ],
+        "world_bounds_min": [
+          -21.690000534057617,
+          -21.625,
+          0.0
+        ],
+        "world_bounds_max": [
+          21.690000534057617,
+          22.65999984741211,
+          21.469999313354492
+        ]
+      },
+      "DAngeloLawLibrary_LOD1": {
+        "triangles": 3114,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -21.690000534057617,
+          -21.625,
+          0.0
+        ],
+        "local_bounds_max": [
+          21.690000534057617,
+          22.65999984741211,
+          21.469999313354492
+        ],
+        "world_bounds_min": [
+          -21.690000534057617,
+          -21.625,
+          0.0
+        ],
+        "world_bounds_max": [
+          21.690000534057617,
+          22.65999984741211,
+          21.469999313354492
+        ]
+      },
+      "DAngeloLawLibrary_LOD2": {
+        "triangles": 360,
+        "object_location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -21.450000762939453,
+          -21.5,
+          0.0
+        ],
+        "local_bounds_max": [
+          21.450000762939453,
+          22.65999984741211,
+          21.299999237060547
+        ],
+        "world_bounds_min": [
+          -21.450000762939453,
+          -21.5,
+          0.0
+        ],
+        "world_bounds_max": [
+          21.450000762939453,
+          22.65999984741211,
+          21.299999237060547
+        ]
+      },
+      "LawClassroomAdministration": {
+        "triangles": 5990,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -59.32500076293945,
+          -36.82500076293945,
+          0.0
+        ],
+        "local_bounds_max": [
+          59.826194763183594,
+          37.326194763183594,
+          8.099679946899414
+        ],
+        "world_bounds_min": [
+          -47.07500076293945,
+          -10.075000762939453,
+          0.0
+        ],
+        "world_bounds_max": [
+          72.0761947631836,
+          64.0761947631836,
+          8.099679946899414
+        ]
+      },
+      "LawClassroomAdministration_LOD1": {
+        "triangles": 2510,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -59.32500076293945,
+          -36.82500076293945,
+          0.0
+        ],
+        "local_bounds_max": [
+          59.826194763183594,
+          37.326194763183594,
+          8.099679946899414
+        ],
+        "world_bounds_min": [
+          -47.07500076293945,
+          -10.075000762939453,
+          0.0
+        ],
+        "world_bounds_max": [
+          72.0761947631836,
+          64.0761947631836,
+          8.099679946899414
+        ]
+      },
+      "LawClassroomAdministration_LOD1_Wat": {
+        "triangles": 2,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -32.75,
+          -3.25,
+          0.1599999964237213
+        ],
+        "local_bounds_max": [
+          8.25,
+          24.75,
+          0.1599999964237213
+        ],
+        "world_bounds_min": [
+          -20.5,
+          23.5,
+          0.1599999964237213
+        ],
+        "world_bounds_max": [
+          20.5,
+          51.5,
+          0.1599999964237213
+        ]
+      },
+      "LawClassroomAdministration_LOD2": {
+        "triangles": 338,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -59.275001525878906,
+          -36.775001525878906,
+          0.0
+        ],
+        "local_bounds_max": [
+          59.79999923706055,
+          37.29999923706055,
+          8.0
+        ],
+        "world_bounds_min": [
+          -47.025001525878906,
+          -10.025001525878906,
+          0.0
+        ],
+        "world_bounds_max": [
+          72.05000305175781,
+          64.05000305175781,
+          8.0
+        ]
+      },
+      "LawClassroomAdministration_LOD2_Wat": {
+        "triangles": 2,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -32.75,
+          -3.25,
+          0.1599999964237213
+        ],
+        "local_bounds_max": [
+          8.25,
+          24.75,
+          0.1599999964237213
+        ],
+        "world_bounds_min": [
+          -20.5,
+          23.5,
+          0.1599999964237213
+        ],
+        "world_bounds_max": [
+          20.5,
+          51.5,
+          0.1599999964237213
+        ]
+      },
+      "LawClassroomAdministration_Wat": {
+        "triangles": 2,
+        "object_location": [
+          12.25,
+          26.75,
+          0.0
+        ],
+        "rotation_euler_degrees": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            12.25
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            26.75
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "local_bounds_min": [
+          -32.75,
+          -3.25,
+          0.1599999964237213
+        ],
+        "local_bounds_max": [
+          8.25,
+          24.75,
+          0.1599999964237213
+        ],
+        "world_bounds_min": [
+          -20.5,
+          23.5,
+          0.1599999964237213
+        ],
+        "world_bounds_max": [
+          20.5,
+          51.5,
+          0.1599999964237213
+        ]
+      }
+    },
+    "candidate_frame_compatibility": {
+      "LawClassroomAdministration": {
+        "main": {
+          "actual_original_historical_body_triangles": 5990,
+          "candidate_body_triangles": 7390,
+          "candidate_combined_triangles": 8832,
+          "candidate_named_model_hashes": {
+            "LawClassroomAdministration.fbx": "58120c2033045a8a25b26cdd263cf68769acc95bc69fc764348ae5e9d10f88a4",
+            "LawClassroomAdministration_Win.fbx": "7636c4435f16f4f33a61bfc15288023346e5cacede3decd5de3734d4b2193228",
+            "LawClassroomAdministration_Wat.fbx": "2bd4cecf67324919df0b4ea84954c1f6ea3d2db41ba35778b22ce155b4de6aa4"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              12.25
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              26.75
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            12.25,
+            26.75,
+            0.0
+          ],
+          "original_local_bounds": [
+            [
+              -59.32500076293945,
+              -36.82500076293945,
+              0.0
+            ],
+            [
+              59.826194763183594,
+              37.326194763183594,
+              8.099679946899414
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -59.32500076293945,
+              -36.82500076293945,
+              -1.1974669178016484e-05
+            ],
+            [
+              59.826194763183594,
+              37.326194763183594,
+              8.099672317504883
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -47.07500076293945,
+              -10.075000762939453,
+              -1.1974669178016484e-05
+            ],
+            [
+              72.0761947631836,
+              64.0761947631836,
+              8.099672317504883
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.1974669178016484e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 5990,
+            "within_1cm": 5990,
+            "median": 3.0994415283203125e-06,
+            "p95": 1.3168198893254182e-05,
+            "max": 0.00442340224981308
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 4831,
+            "median": 5.245208740234375e-06,
+            "p95": 0.018001556396484375,
+            "max": 0.018021119758486748
+          }
+        },
+        "_LOD1": {
+          "actual_original_historical_body_triangles": 2510,
+          "candidate_body_triangles": 3910,
+          "candidate_combined_triangles": 5352,
+          "candidate_named_model_hashes": {
+            "LawClassroomAdministration_LOD1.fbx": "90d446badc567f8bae0f9f0cc70a4017d0e4293c0b857081ff260121f90aa81e",
+            "LawClassroomAdministration_LOD1_Win.fbx": "fd07c0cf75d9a9e7eacfe936abb19aa6bffde1b629b50056a492096af708d07e",
+            "LawClassroomAdministration_LOD1_Wat.fbx": "2d42e6a5f630b906196e41f720d88f42db6dbdb320848508d7f36b97e85731a4"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              12.25
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              26.75
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            12.25,
+            26.75,
+            0.0
+          ],
+          "original_local_bounds": [
+            [
+              -59.32500076293945,
+              -36.82500076293945,
+              0.0
+            ],
+            [
+              59.826194763183594,
+              37.326194763183594,
+              8.099679946899414
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -59.32500076293945,
+              -36.82500076293945,
+              -1.1974669178016484e-05
+            ],
+            [
+              59.826194763183594,
+              37.326194763183594,
+              8.099672317504883
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -47.07500076293945,
+              -10.075000762939453,
+              -1.1974669178016484e-05
+            ],
+            [
+              72.0761947631836,
+              64.0761947631836,
+              8.099672317504883
+            ]
+          ],
+          "local_bounds_max_delta_m": 1.1974669178016484e-05,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 2510,
+            "within_1cm": 2510,
+            "median": 2.8981056630073e-06,
+            "p95": 1.6716525351512246e-05,
+            "max": 0.00442340224981308
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 3910,
+            "within_1cm": 2470,
+            "median": 9.775161743164062e-06,
+            "p95": 0.018001578748226166,
+            "max": 0.018021119758486748
+          }
+        },
+        "_LOD2": {
+          "actual_original_historical_body_triangles": 338,
+          "candidate_body_triangles": 1959,
+          "candidate_combined_triangles": 3431,
+          "candidate_named_model_hashes": {
+            "LawClassroomAdministration_LOD2.fbx": "4815b3fc780023ed3ab15761d4da9932988d060318f583a65fc9a8eb9098c5f1",
+            "LawClassroomAdministration_LOD2_Win.fbx": "da3160729698f6c29a00777eda40bdb978bfe3dc748ceac5191c1cc0fbdf1fb9",
+            "LawClassroomAdministration_LOD2_Wat.fbx": "ca27109b0ba5691ef6190e28f2d5370edf2ca8b29815980597d9cc58b3189cc5"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              12.25
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              26.75
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            12.25,
+            26.75,
+            0.0
+          ],
+          "original_local_bounds": [
+            [
+              -59.275001525878906,
+              -36.775001525878906,
+              0.0
+            ],
+            [
+              59.79999923706055,
+              37.29999923706055,
+              8.0
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -59.29500198364258,
+              -36.79500198364258,
+              -2.3949338356032968e-05
+            ],
+            [
+              59.79999923706055,
+              37.29999923706055,
+              7.9999847412109375
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -47.04500198364258,
+              -10.045001983642578,
+              -2.3949338356032968e-05
+            ],
+            [
+              72.04999923706055,
+              64.04999923706055,
+              7.9999847412109375
+            ]
+          ],
+          "local_bounds_max_delta_m": 0.020000457763671875,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 338,
+            "within_1cm": 334,
+            "median": 1.9660499219753547e-06,
+            "p95": 0.00013677497918251902,
+            "max": 0.0410003662109375
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 1959,
+            "within_1cm": 571,
+            "median": 0.01850128173828125,
+            "p95": 0.021385416015982445,
+            "max": 0.5
+          }
+        }
+      },
+      "DAngeloLawLibrary": {
+        "main": {
+          "actual_original_historical_body_triangles": 11634,
+          "candidate_body_triangles": 11634,
+          "candidate_combined_triangles": 14346,
+          "candidate_named_model_hashes": {
+            "DAngeloLawLibrary.fbx": "75ee497830b3a485315a3434e06ed390a2f403738f3013f8688344d3b9ef4060",
+            "DAngeloLawLibrary_Win.fbx": "4a9351c49a4c1f49e2511733680389239a490dc7fe73e78e76c3b34b1a84eee6"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              0.0
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.469999313354492
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              -7.383565389318392e-06
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.470003128051758
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              -7.383565389318392e-06
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.470003128051758
+            ]
+          ],
+          "local_bounds_max_delta_m": 7.383565389318392e-06,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5990,
+            "median": 5.069023700343678e-06,
+            "p95": 0.0010005516232922673,
+            "max": 0.010602819733321667
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 6000,
+            "within_1cm": 5999,
+            "median": 4.862803962168982e-06,
+            "p95": 0.001000269316136837,
+            "max": 0.010094237513840199
+          }
+        },
+        "_LOD1": {
+          "actual_original_historical_body_triangles": 3114,
+          "candidate_body_triangles": 3114,
+          "candidate_combined_triangles": 5826,
+          "candidate_named_model_hashes": {
+            "DAngeloLawLibrary_LOD1.fbx": "7d080cb9f18a75d94aed3579bab147e112879723608ccca9584779c0b0fe3d25",
+            "DAngeloLawLibrary_LOD1_Win.fbx": "e9d48ac928bb63b8185fced8536c817d8510b153178d48ca90f1070d11b9e5ca"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              0.0
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.469999313354492
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              -7.383565389318392e-06
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.470003128051758
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -21.690000534057617,
+              -21.625,
+              -7.383565389318392e-06
+            ],
+            [
+              21.690000534057617,
+              22.65999984741211,
+              21.470003128051758
+            ]
+          ],
+          "local_bounds_max_delta_m": 7.383565389318392e-06,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 3114,
+            "within_1cm": 3096,
+            "median": 6.8770432335441e-06,
+            "p95": 0.001003732706885785,
+            "max": 0.010602819733321667
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 3114,
+            "within_1cm": 3113,
+            "median": 6.760333690181142e-06,
+            "p95": 0.0010037112515419722,
+            "max": 0.010094237513840199
+          }
+        },
+        "_LOD2": {
+          "actual_original_historical_body_triangles": 360,
+          "candidate_body_triangles": 1889,
+          "candidate_combined_triangles": 3288,
+          "candidate_named_model_hashes": {
+            "DAngeloLawLibrary_LOD2.fbx": "05b6ae24dd76791d1395d5001fb4062c2cdd27ccc454a6b4c462e7aaf1d60b1d",
+            "DAngeloLawLibrary_LOD2_Win.fbx": "170f77472c96637307f878460635bcacaea88e8cd4066d90ee877b555920c883"
+          },
+          "actual_source_object_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "candidate_translation_to_historical_layout_m": [
+            0,
+            0,
+            0
+          ],
+          "original_local_bounds": [
+            [
+              -21.450000762939453,
+              -21.5,
+              0.0
+            ],
+            [
+              21.450000762939453,
+              22.65999984741211,
+              21.299999237060547
+            ]
+          ],
+          "candidate_combined_local_bounds": [
+            [
+              -21.46910285949707,
+              -21.520000457763672,
+              -1.9007642549695447e-05
+            ],
+            [
+              21.46910285949707,
+              22.65999984741211,
+              21.300006866455078
+            ]
+          ],
+          "candidate_combined_world_bounds": [
+            [
+              -21.46910285949707,
+              -21.520000457763672,
+              -1.9007642549695447e-05
+            ],
+            [
+              21.46910285949707,
+              22.65999984741211,
+              21.300006866455078
+            ]
+          ],
+          "local_bounds_max_delta_m": 0.020000457763671875,
+          "actual_source_to_candidate_mesh_distance": {
+            "samples": 360,
+            "within_1cm": 355,
+            "median": 4.046097274112981e-06,
+            "p95": 1.4858469512546445e-05,
+            "max": 0.8333339691162109
+          },
+          "actual_candidate_opaque_to_old_mesh_distance": {
+            "samples": 1889,
+            "within_1cm": 404,
+            "median": 0.01399993896484375,
+            "p95": 0.5119991302490234,
+            "max": 2.1000003814697266
+          }
+        }
+      }
+    },
+    "actual_old_and_later_independent_joint_surfaces": {
+      "main": {
+        "historical_base08": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 1.9896258436347125e-06,
+          "max_pair_surface_gap_m": 1.9896258986561915e-06,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 2.9802322387695312e-08,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.3749999701976776
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 2.9802322387695312e-08
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 2.9802322387695312e-08,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.3749999701976776
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 2.9802322387695312e-08
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            }
+          ]
+        },
+        "later_independent_candidate": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 0.0009994514985010028,
+          "max_pair_surface_gap_m": 0.00099949067278979,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 5.364418029785156e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.375000536441803
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.00099945068359375,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.000999450683594,
+                    -5.0,
+                    0.3749997913837433
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0009994509613020174
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 0.9999999403953552,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -4.999999523162842,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 7.633119025740598e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999523162842,
+                    0.37500059604644775
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0009994508000090718,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.000999450683594,
+                    -4.999999523162842,
+                    0.3750002086162567
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.000999450758686073
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 9.5367431640625e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999046325684,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 9.5367431640625e-07
+            }
+          ]
+        }
+      },
+      "_LOD1": {
+        "historical_base08": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 1.9896258436347125e-06,
+          "max_pair_surface_gap_m": 1.9896258986561915e-06,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 2.9802322387695312e-08,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.3749999701976776
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 2.9802322387695312e-08
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 2.9802322387695312e-08,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.3749999701976776
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 2.9802322387695312e-08
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            }
+          ]
+        },
+        "later_independent_candidate": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 0.0009994514985010028,
+          "max_pair_surface_gap_m": 0.00099949067278979,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 5.364418029785156e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.375000536441803
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.00099945068359375,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.000999450683594,
+                    -5.0,
+                    0.3749997913837433
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0009994509613020174
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 0.9999999403953552,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -4.999999523162842,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 7.633119025740598e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999523162842,
+                    0.37500059604644775
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0009994508000090718,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.000999450683594,
+                    -4.999999523162842,
+                    0.3750002086162567
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.000999450758686073
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 9.5367431640625e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999046325684,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 9.5367431640625e-07
+            }
+          ]
+        }
+      },
+      "_LOD2": {
+        "historical_base08": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 4.76837158203125e-07,
+          "max_pair_surface_gap_m": 7.152557373046875e-07,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.000000476837158,
+                    0.375
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.000000476837158,
+                    0.375
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.375
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 0.0
+            }
+          ]
+        },
+        "later_independent_candidate": {
+          "samples": 76,
+          "both_surface_within_1cm": 76,
+          "both_expected_normals_dot_ge_0_95": 76,
+          "max_surface_error_m": 7.262967301358003e-06,
+          "max_pair_surface_gap_m": 7.088693975123647e-06,
+          "center_anchor_checks": [
+            {
+              "joint": "west",
+              "slab": "sill",
+              "anchor": [
+                -21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 4.172325134277344e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.3749995827674866
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 2.086162567138672e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    0.3749997913837433
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 2.086162567138672e-07
+            },
+            {
+              "joint": "west",
+              "slab": "header",
+              "anchor": [
+                -21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 0.0,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -5.0,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 0.9999999403953552,
+                  "actual_nearest_point": [
+                    -21.0,
+                    -4.999999523162842,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "east",
+              "slab": "sill",
+              "anchor": [
+                21.0,
+                -5.0,
+                0.375
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 2.086162567138672e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -5.0,
+                    0.3750002086162567
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 5.20475168741541e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999523162842,
+                    0.3750002086162567
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            },
+            {
+              "joint": "east",
+              "slab": "header",
+              "anchor": [
+                21.0,
+                -5.0,
+                4.3
+              ],
+              "hits": [
+                {
+                  "asset": "LawClassroomAdministration",
+                  "dist": 4.76837158203125e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999523162842,
+                    4.300000190734863
+                  ]
+                },
+                {
+                  "asset": "DAngeloLawLibrary",
+                  "dist": 9.5367431640625e-07,
+                  "surface_normal_dot_expected": 1.0,
+                  "actual_nearest_point": [
+                    21.0,
+                    -4.999999046325684,
+                    4.300000190734863
+                  ]
+                }
+              ],
+              "actual_distance_between_nearest_surfaces_m": 4.76837158203125e-07
+            }
+          ]
+        }
+      }
+    },
+    "determination": "Actual candidate entities retain compatible local frame; using exact historical rigid translations, all 76 sampled sill/header structural contacts per tier lie within the author 1cm target and both facing surface normals oppose, so historical two-joint model layout is mechanically compatible at tested surfaces. No all-angle mesh/collision, path, game or updated assembly source acceptance."
+  }
+}
