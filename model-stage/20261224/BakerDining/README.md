@@ -1,0 +1,2 @@
+# Baker Dining historical model-stage native room windows and raised grass
+Source exact historic, not asserted latest. Body3830/622/230; Win28/28/28; Gra60/60/60, totals3918/710/318. 9 actual sanitized FBX readback, UV/normals equality, 5208 dense + strict probes all passed, no old ordinary emission. Includes model-only assets and evidence. SHA256 2713b9ed1d80ad895a07af38840081977eb03b42f380440db38c55a5e72b49d8. No Editor/game/release approval.
