@@ -1,0 +1,2 @@
+# FosterHall-BeecherHall
+Historical original-source model-stage candidate only. Reassemble parts in numerical order as one ZIP and verify SHA-256 in manifest. Actual Main/LOD1/LOD2 and independent material-free native windows have been re-read; no game, Editor, or release verification. Two independent Women's Quadrangle source buildings, original shared coordinates and intentional building joints preserved.
