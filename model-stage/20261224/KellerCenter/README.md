@@ -1,0 +1,2 @@
+# KellerCenter dense native window backing local revision
+Original source-native pane geometry/UV and maps preserved. Add 3mm dark local body backing at actual unsupported or bright source windows. 43 barycentric probes per triangle and separate actual UV and geometry roundtrip; zero unsupported/foreground/bright/old emission. Independent original _Gls preserved, distinct native-window overlap test zero. Source-specific model-stage candidate only, no Editor/game or latest equivalence claim.

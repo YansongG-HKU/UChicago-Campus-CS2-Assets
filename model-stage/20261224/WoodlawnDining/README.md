@@ -1,0 +1,2 @@
+# WoodlawnDining dense native window backing local revision
+Original source-native pane geometry/UV and maps preserved. Add 3mm dark local body backing at actual unsupported or bright source windows. 43 barycentric probes per triangle and separate actual UV and geometry roundtrip; zero unsupported/foreground/bright/old emission. Independent _Gra230 each source preserved; 1610 actual support samples per tier all pass. Source-specific model-stage candidate only, no Editor/game or latest equivalence claim.
