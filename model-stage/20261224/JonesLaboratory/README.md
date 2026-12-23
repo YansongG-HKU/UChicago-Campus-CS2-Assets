@@ -1,0 +1,2 @@
+# JonesLaboratory source-specific model-only portable archive
+Actual source-native Body/Win geometry, standard UV, physical backing and material checks; revised local dark backing, 43-point dense actual support/material checks. Seven numerical edge slivers removed (7.4988e-6m², fraction of source native UV 7.68e-9), corresponding backing removed; all final 43-point checks pass. Model-stage only, no Editor/game, no latest source equivalence. Verify manifest hashes.
