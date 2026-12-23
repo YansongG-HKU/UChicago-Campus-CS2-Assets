@@ -1,0 +1,2 @@
+# HenryHindsLaboratory actual source model stage
+Body33442/10354/720; Win304/304/338; 40678 dense samples zero; exact duplicate source Gls boxes removed only where semantically native room glazing overlaps, 24 triangles of two independent true entrance glazing boxes retained near/mid and no native intersections. No Editor, game, placement or latest equivalence claim; verify archive SHA from manifest.
