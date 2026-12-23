@@ -1,0 +1,2 @@
+# QuadrangleClub exact source local native model stage
+Body26258/8914/889, Win139/139/139. Original real four source recessed window openings and actual Main source wall/arch components used in LOD1. Near/mid exact geometry and room UV; actual 5977 each dense 43 samples zero, source visibility direction simulation no loss at 37,530 directions for near/mid and 840 source sample points×27 directions for far. Actual sanitized FBX geometry/UV/material reread equality. No Editor/game runtime approval or absolute visibility claim.

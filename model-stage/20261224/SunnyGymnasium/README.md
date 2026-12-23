@@ -1,0 +1,2 @@
+# SunnyGymnasium exact source local native model stage
+Body35975/7295/967 Win516/516/557. All 19 original numeric narrow source slivers supported by minimal 20–50µm deep planar backing precision corrections, one zero-area generated body face removed. Actual 43-point check 22188/22188/23951 all0; strict actual V6 far geometry passed. Original pane geometry/UV unchanged. Actual sanitized FBX geometry/UV/material reread equality. No Editor/game runtime approval or absolute visibility claim.
