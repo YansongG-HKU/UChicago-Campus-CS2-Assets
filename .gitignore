@@ -29,3 +29,7 @@ __pycache__/
 Thumbs.db
 /.local-work/
 /.local-cache/
+
+# Small review deltas and one self-contained offline trial, no source trees.
+!candidates/three-campus-portable/patches/*.zip
+!candidates/three-campus-portable/pilot/BakerDining.zip
