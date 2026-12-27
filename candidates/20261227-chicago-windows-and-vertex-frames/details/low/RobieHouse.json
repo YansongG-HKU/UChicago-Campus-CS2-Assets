@@ -1,0 +1,230 @@
+{
+ "asset": "Chicago/RobieHouse",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 60160,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 37.6119,
+   "after_m": 37.6119,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0044,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.21,
+   "changed_m": 0.0044,
+   "worst_view_example": {
+    "az_deg": 180.0,
+    "run_m": 0.07,
+    "from_xy": [
+     -6.8892,
+     2.45
+    ],
+    "to_xy": [
+     -6.8892,
+     0.2982
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 37.6119,
+   "after_m": 37.6119,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.2056,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.35,
+   "before_m": 37.6206,
+   "after_m": 37.6119,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0394,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0613,
+   "changed_m": 0.0481,
+   "worst_view_example": {
+    "az_deg": 180.0,
+    "run_m": 0.14,
+    "from_xy": [
+     -6.7492,
+     2.3854
+    ],
+    "to_xy": [
+     -6.7492,
+     0.2982
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 37.45,
+   "after_m": 37.45,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0306,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.5294,
+   "changed_m": 0.0306,
+   "worst_view_example": {
+    "az_deg": 180.0,
+    "run_m": 0.14,
+    "from_xy": [
+     -6.7492,
+     2.3854
+    ],
+    "to_xy": [
+     -6.7492,
+     0.2982
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 34.9256,
+   "after_m": 34.9256,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.1356,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 2.5769,
+   "changed_m": 0.1356,
+   "worst_view_example": {
+    "az_deg": 292.5,
+    "run_m": 0.07,
+    "from_xy": [
+     -12.267,
+     -6.4008
+    ],
+    "to_xy": [
+     -11.1872,
+     -5.9535
+    ]
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 37.6119,
+   "after_m": 37.5944,
+   "lost_m": 0.1663,
+   "gained_m": 0.1488,
+   "receded_over_1m": 1.3475,
+   "advanced_over_1m": 0.0788,
+   "over_25cm_m": 1.7456,
+   "changed_m": 1.7413,
+   "worst_view_example": {
+    "az_deg": 225.0,
+    "run_m": 3.01,
+    "from_xy": [
+     -20.3392,
+     3.4688
+    ],
+    "to_xy": [
+     -17.1706,
+     0.3001
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 37.6119,
+   "after_m": 37.5944,
+   "lost_m": 0.1663,
+   "gained_m": 0.1488,
+   "receded_over_1m": 1.3475,
+   "advanced_over_1m": 0.0788,
+   "over_25cm_m": 1.7456,
+   "changed_m": 1.7413,
+   "worst_view_example": {
+    "az_deg": 225.0,
+    "run_m": 3.01,
+    "from_xy": [
+     -20.3392,
+     3.4688
+    ],
+    "to_xy": [
+     -17.1706,
+     0.3001
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 37.6119,
+   "after_m": 37.5944,
+   "lost_m": 0.1663,
+   "gained_m": 0.1488,
+   "receded_over_1m": 1.3519,
+   "advanced_over_1m": 0.0788,
+   "over_25cm_m": 2.3363,
+   "changed_m": 1.7456,
+   "worst_view_example": {
+    "az_deg": 225.0,
+    "run_m": 3.01,
+    "from_xy": [
+     -20.3392,
+     3.4688
+    ],
+    "to_xy": [
+     -17.1706,
+     0.3001
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 37.45,
+   "after_m": 37.5244,
+   "lost_m": 0.0613,
+   "gained_m": 0.1356,
+   "receded_over_1m": 1.0194,
+   "advanced_over_1m": 0.0656,
+   "over_25cm_m": 2.9488,
+   "changed_m": 1.2819,
+   "worst_view_example": {
+    "az_deg": 157.5,
+    "run_m": 2.45,
+    "from_xy": [
+     -19.2586,
+     2.6041
+    ],
+    "to_xy": [
+     -19.985,
+     0.8504
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 34.9256,
+   "after_m": 35.0263,
+   "lost_m": 0.0,
+   "gained_m": 0.1006,
+   "receded_over_1m": 0.3806,
+   "advanced_over_1m": 0.0438,
+   "over_25cm_m": 5.2588,
+   "changed_m": 0.525,
+   "worst_view_example": {
+    "az_deg": 225.0,
+    "run_m": 1.75,
+    "from_xy": [
+     -19.5007,
+     1.7393
+    ],
+    "to_xy": [
+     -18.6118,
+     0.8504
+    ]
+   }
+  }
+ ]
+}

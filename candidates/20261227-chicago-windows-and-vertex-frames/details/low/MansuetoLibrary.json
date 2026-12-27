@@ -1,0 +1,204 @@
+{
+ "asset": "Chicago/MansuetoLibrary",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 91840,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 63.7263,
+   "after_m": 63.7263,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.135,
+   "before_m": 63.7263,
+   "after_m": 63.7263,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.35,
+   "before_m": 63.0656,
+   "after_m": 62.9475,
+   "lost_m": 0.1181,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0306,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.35,
+   "changed_m": 0.1488,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.14,
+    "from_xy": [
+     -21.4682,
+     -24.2621
+    ],
+    "to_xy": null
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 42.9888,
+   "after_m": 32.4931,
+   "lost_m": 10.6794,
+   "gained_m": 0.1838,
+   "receded_over_1m": 7.2538,
+   "advanced_over_1m": 0.2844,
+   "over_25cm_m": 8.1681,
+   "changed_m": 18.4013,
+   "worst_view_example": {
+    "az_deg": 22.5,
+    "run_m": 1.19,
+    "from_xy": [
+     34.7822,
+     -7.8013
+    ],
+    "to_xy": null
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 40.0925,
+   "after_m": 29.4569,
+   "lost_m": 10.8894,
+   "gained_m": 0.2538,
+   "receded_over_1m": 7.7963,
+   "advanced_over_1m": 0.1969,
+   "over_25cm_m": 8.3081,
+   "changed_m": 19.1363,
+   "worst_view_example": {
+    "az_deg": 337.5,
+    "run_m": 1.4,
+    "from_xy": [
+     -1.0069,
+     -25.1892
+    ],
+    "to_xy": null
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 63.7263,
+   "after_m": 63.735,
+   "lost_m": 0.0,
+   "gained_m": 0.0088,
+   "receded_over_1m": 0.0219,
+   "advanced_over_1m": 0.0088,
+   "over_25cm_m": 0.1838,
+   "changed_m": 0.0394,
+   "worst_view_example": {
+    "az_deg": 45.0,
+    "run_m": 0.07,
+    "from_xy": [
+     -33.4673,
+     -17.6718
+    ],
+    "to_xy": [
+     -32.7105,
+     -18.4286
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 63.7263,
+   "after_m": 63.63,
+   "lost_m": 0.0963,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0963,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 2.3625,
+   "changed_m": 0.1925,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 0.21,
+    "from_xy": [
+     3.9517,
+     -28.0408
+    ],
+    "to_xy": [
+     1.0785,
+     -28.0408
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 62.9475,
+   "after_m": 62.9913,
+   "lost_m": 0.0175,
+   "gained_m": 0.0613,
+   "receded_over_1m": 0.035,
+   "advanced_over_1m": 0.0394,
+   "over_25cm_m": 0.4156,
+   "changed_m": 0.1531,
+   "worst_view_example": {
+    "az_deg": 180.0,
+    "run_m": 0.21,
+    "from_xy": [
+     -1.9892,
+     10.1962
+    ],
+    "to_xy": [
+     -1.9892,
+     27.9803
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 32.4931,
+   "after_m": 60.2438,
+   "lost_m": 0.1225,
+   "gained_m": 27.8731,
+   "receded_over_1m": 0.0919,
+   "advanced_over_1m": 27.7113,
+   "over_25cm_m": 28.1225,
+   "changed_m": 55.7988,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 1.75,
+    "from_xy": null,
+    "to_xy": [
+     -24.6808,
+     -21.3099
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 29.4569,
+   "after_m": 57.1681,
+   "lost_m": 0.1925,
+   "gained_m": 27.9038,
+   "receded_over_1m": 0.1225,
+   "advanced_over_1m": 24.9988,
+   "over_25cm_m": 25.83,
+   "changed_m": 53.2175,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 1.75,
+    "from_xy": null,
+    "to_xy": [
+     -24.6808,
+     -19.528
+    ]
+   }
+  }
+ ]
+}

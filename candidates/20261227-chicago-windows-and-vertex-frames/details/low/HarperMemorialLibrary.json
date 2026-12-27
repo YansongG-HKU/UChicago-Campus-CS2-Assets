@@ -1,0 +1,227 @@
+{
+ "asset": "Chicago/HarperMemorialLibrary",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 99200,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 1.925,
+   "after_m": 1.925,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.135,
+   "before_m": 66.9769,
+   "after_m": 66.9769,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 1.0019,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 5.7488,
+   "changed_m": 1.0019,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.42,
+    "from_xy": [
+     -9.28,
+     -10.2172
+    ],
+    "to_xy": [
+     -10.6494,
+     -9.65
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 66.9813,
+   "after_m": 66.9813,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.9275,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 5.2675,
+   "changed_m": 0.9275,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.42,
+    "from_xy": [
+     -9.28,
+     -10.2172
+    ],
+    "to_xy": [
+     -10.6494,
+     -9.65
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 67.1213,
+   "after_m": 67.1125,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 1.0631,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 27.2869,
+   "changed_m": 1.0719,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.42,
+    "from_xy": [
+     -9.28,
+     -10.2172
+    ],
+    "to_xy": [
+     -10.6494,
+     -9.65
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 67.1213,
+   "after_m": 67.1125,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 1.0719,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 9.3494,
+   "changed_m": 1.0806,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.42,
+    "from_xy": [
+     -9.28,
+     -10.2172
+    ],
+    "to_xy": [
+     -10.6494,
+     -9.65
+    ]
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 1.925,
+   "after_m": 65.6775,
+   "lost_m": 0.0088,
+   "gained_m": 63.7613,
+   "receded_over_1m": 0.9581,
+   "advanced_over_1m": 0.9581,
+   "over_25cm_m": 1.9163,
+   "changed_m": 65.6863,
+   "worst_view_example": {
+    "az_deg": 22.5,
+    "run_m": 83.23,
+    "from_xy": null,
+    "to_xy": [
+     4.0288,
+     -9.65
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 66.9769,
+   "after_m": 65.6775,
+   "lost_m": 1.2994,
+   "gained_m": 0.0,
+   "receded_over_1m": 7.7963,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 11.5631,
+   "changed_m": 9.0956,
+   "worst_view_example": {
+    "az_deg": 225.0,
+    "run_m": 7.07,
+    "from_xy": [
+     -1.3817,
+     12.7248
+    ],
+    "to_xy": [
+     1.6931,
+     9.65
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 66.9813,
+   "after_m": 65.6775,
+   "lost_m": 1.3038,
+   "gained_m": 0.0,
+   "receded_over_1m": 6.7638,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 11.2481,
+   "changed_m": 8.0675,
+   "worst_view_example": {
+    "az_deg": 135.0,
+    "run_m": 7.07,
+    "from_xy": [
+     1.0933,
+     12.42
+    ],
+    "to_xy": [
+     -1.6767,
+     9.65
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 67.1125,
+   "after_m": 65.6775,
+   "lost_m": 1.435,
+   "gained_m": 0.0,
+   "receded_over_1m": 6.6631,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 19.9413,
+   "changed_m": 8.0981,
+   "worst_view_example": {
+    "az_deg": 135.0,
+    "run_m": 7.07,
+    "from_xy": [
+     1.0933,
+     12.42
+    ],
+    "to_xy": [
+     -1.6767,
+     9.65
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 67.1125,
+   "after_m": 65.6775,
+   "lost_m": 1.435,
+   "gained_m": 0.0,
+   "receded_over_1m": 6.6063,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 15.8025,
+   "changed_m": 8.0413,
+   "worst_view_example": {
+    "az_deg": 135.0,
+    "run_m": 7.07,
+    "from_xy": [
+     1.0933,
+     12.42
+    ],
+    "to_xy": [
+     -1.6767,
+     9.65
+    ]
+   }
+  }
+ ]
+}
