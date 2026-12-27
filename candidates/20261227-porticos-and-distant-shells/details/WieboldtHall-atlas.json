@@ -1,0 +1,103 @@
+{
+ "original_faces": 988,
+ "reduced_faces": 500,
+ "same_triangle_count": 494,
+ "atlas": {
+  "charts": 213,
+  "extent": [
+   1106,
+   1107
+  ],
+  "repair": 0,
+  "metrics": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 1.1168121666363391e-05
+  },
+  "small_reallocated": 0,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 1.0013580322265639e-05
+  },
+  "final": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 1.1168121666363391e-05
+  }
+ },
+ "reproject": {
+  "samples": 680355,
+  "original_triangle_samples": 679627,
+  "nearest_fallback": 0,
+  "distance_m_p50_p90_p99_max": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "source_distant_fraction": 0.0,
+  "source_opposed_fraction": 0.0,
+  "minimum_texels": 8,
+  "padding": 7,
+  "roles": {
+   "BaseColor": {
+    "sha": "44f6c8e1a89d655002ad0f8e03f572ac38c8f2605793ca3a62222d052ee2cb4b",
+    "delta_bytes": -172902,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "ControlMask": {
+    "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+    "delta_bytes": 0,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "MaskMap": {
+    "sha": "8516e109d99cd46e10b66050ef7affc4598b9ec2e5be8fe22d6fcc6fbe06f853",
+    "delta_bytes": 13968,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "Normal": {
+    "sha": "3c338cabfba7448a39594acad7cf67b027f55fb347c5ee89e3fd34d4fe56fb38",
+    "delta_bytes": 129327,
+    "original_size": 1024,
+    "side": 1024
+   },
+   "Emissive": {
+    "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+    "delta_bytes": 0,
+    "original_size": 1024,
+    "side": 1024
+   }
+  }
+ },
+ "model": {
+  "before": 988,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 973,
+   "multiple_owners": 13,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 137,
+   "multiple_owners": 13,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "8820102ba9cf53c4c595e6717900be6eadf71d0dae7beef64beaa84d000388cb",
+  "after_sha": "dfdfc6826f9f38123ff03271d4d08d10fed4997395ce3784a84b71e5a094f783",
+  "delta_bytes": -18592
+ }
+}
