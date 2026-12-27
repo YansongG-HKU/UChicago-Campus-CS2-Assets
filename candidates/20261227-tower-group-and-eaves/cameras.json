@@ -1,0 +1,348 @@
+{
+ "Chicago/HutchinsonCommons": {
+  "outside": {
+   "eye": [
+    0.52,
+    -1,
+    0.34
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 868,
+   "center": [
+    -5.7925004959106445,
+    31.0000057220459,
+    10.724992752075195
+   ],
+   "scale": 43.72479957580567
+  },
+  "roof": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "scale": 24.0,
+   "center": [
+    -13.0,
+    24.0,
+    14.930000305175781
+   ],
+   "eye": [
+    -0.41,
+    -1,
+    0.241
+   ],
+   "size": 826
+  },
+  "jamb": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1"
+   ],
+   "scale": 12.5,
+   "center": [
+    -5.800000190734863,
+    23.0,
+    7.0
+   ],
+   "eye": [
+    0.391,
+    -1,
+    0.144
+   ],
+   "size": 749
+  }
+ },
+ "Chicago/MandelHall": {
+  "outside": {
+   "eye": [
+    0.6,
+    -1,
+    0.4
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 868,
+   "center": [
+    13.707498550415039,
+    -21.999998092651367,
+    11.700005531311035
+   ],
+   "scale": 47.36714944839478
+  },
+  "entry": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "center": [
+    13.708000183105469,
+    -40.0,
+    9.989999771118164
+   ],
+   "scale": 32.0,
+   "eye": [
+    0.39,
+    -1,
+    0.15
+   ],
+   "size": 879
+  },
+  "south": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "center": [
+    17.700000762939453,
+    -4.0,
+    8.0
+   ],
+   "scale": 34.0,
+   "eye": [
+    0.94,
+    0.47,
+    0.52
+   ],
+   "size": 848,
+   "neighbours": {
+    "ReynoldsClubhouse": 0
+   }
+  }
+ },
+ "Chicago/MitchellTower": {
+  "elevation": {
+   "center": [
+    17.70800018310547,
+    35.0,
+    19.3799991607666
+   ],
+   "scale": 55.0,
+   "eye": [
+    1,
+    0.35,
+    0.045
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 880
+  },
+  "canopy": {
+   "center": [
+    17.70800018310547,
+    35.0,
+    30.0
+   ],
+   "scale": 26.6,
+   "eye": [
+    0.4,
+    1,
+    -0.04
+   ],
+   "frames": [
+    "old1",
+    "old2",
+    "new2"
+   ],
+   "size": 790
+  },
+  "entry": {
+   "center": [
+    17.70800018310547,
+    35.0,
+    6.300000190734863
+   ],
+   "scale": 18.0,
+   "eye": [
+    1,
+    0.12,
+    0.032
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 856
+  },
+  "group": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "scale": 107.0,
+   "center": [
+    0.699999988079071,
+    1.0,
+    13.899999618530273
+   ],
+   "size": 1020,
+   "eye": [
+    0.8,
+    0.61,
+    0.52
+   ],
+   "neighbours": {
+    "HutchinsonCommons": 0,
+    "ReynoldsClubhouse": 0,
+    "MandelHall": 0
+   }
+  },
+  "north": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "scale": 47.0,
+   "center": [
+    13.0,
+    32.0,
+    12.899999618530273
+   ],
+   "size": 876,
+   "eye": [
+    -0.72,
+    -0.57,
+    0.53
+   ],
+   "neighbours": {
+    "HutchinsonCommons": 0,
+    "ReynoldsClubhouse": 0,
+    "MandelHall": 0
+   }
+  },
+  "mixed": {
+   "frames": [
+    "new0",
+    "new1",
+    "new2"
+   ],
+   "scale": 56.0,
+   "center": [
+    13.0,
+    31.700000762939453,
+    14.300000190734863
+   ],
+   "size": 878,
+   "eye": [
+    0.97,
+    0.24,
+    0.48
+   ],
+   "neighbours": {
+    "HutchinsonCommons": 1,
+    "ReynoldsClubhouse": 2,
+    "MandelHall": 1
+   }
+  }
+ },
+ "Chicago/ReynoldsClubhouse": {
+  "outside": {
+   "eye": [
+    -1,
+    -0.5,
+    0.42
+   ],
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "size": 868,
+   "center": [
+    16.314998626708984,
+    13.000004768371582,
+    8.774993896484375
+   ],
+   "scale": 39.59182571411133
+  },
+  "dormer": {
+   "frames": [
+    "old0",
+    "new0",
+    "old1",
+    "new1",
+    "old2",
+    "new2"
+   ],
+   "scale": 14.0,
+   "center": [
+    20.600000381469727,
+    25.5,
+    13.5
+   ],
+   "eye": [
+    0.6,
+    0.71,
+    0.38
+   ],
+   "size": 817
+  },
+  "porch": {
+   "frames": [
+    "old0",
+    "old2",
+    "new0",
+    "new2"
+   ],
+   "scale": 18.0,
+   "center": [
+    9.0,
+    13.449999809265137,
+    5.300000190734863
+   ],
+   "eye": [
+    -1,
+    -0.4,
+    0.27
+   ],
+   "size": 796
+  }
+ }
+}

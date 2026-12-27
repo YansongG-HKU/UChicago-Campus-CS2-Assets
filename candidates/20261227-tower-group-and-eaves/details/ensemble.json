@@ -1,0 +1,6477 @@
+{
+ "scope": "Four opaque FBX bodies, group metres. Nominal joint plane counts at 60 stations per tier and the 196 exterior first hits per tier at the previous closeout location. Offsets are perpendicular to the exterior rays at -1 mm and +1 mm. Rectangular perimeter casts at +25 mm, -25 mm and +650 mm from 1.5 m outside the nominal wall. Tower, Commons, Clubhouse, Hall. No CS2.",
+ "levels": [
+  {
+   "tier": 0,
+   "assets": {
+    "MitchellTower": {
+     "original": "24523517ba4655e18b997c5076f920ad5b7b11c53f7308afbbe375638065f948",
+     "candidate": "12e279946d4616dad515f80483547b06277b67c690530402fecb8bed31e83f35"
+    },
+    "HutchinsonCommons": {
+     "original": "b0991eb5322c0dd234e8e2d434e2dc656fae2db8eb61d88f4043db210acade5b",
+     "candidate": "52657a3566493feb5eb873fd1dbe9df405e4063ca0095732ea5418e666d4b1b2"
+    },
+    "ReynoldsClubhouse": {
+     "original": "577ee210134aa761421e5c4959ea9c7fde3efb1e83e33b08a6d14e169cb8b519",
+     "candidate": "7567b56a0e7026a473a546b613b05f866c45708876b84ae7e2b71ef4e59588ee"
+    },
+    "MandelHall": {
+     "original": "e1d0476184e1a610cc147c15521057ea2e403c8fe05d40669b1bd880488b46ed",
+     "candidate": "c94c7fb04918512fc4909df0cafd36ecae5c84be0e1fb7ce8800da98e72625ec"
+    }
+   },
+   "before": {
+    "hit_counts": [
+     0,
+     17,
+     43
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 13.8778918,
+       "opposed": 102.7347535
+      },
+      "single": 1,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 103.7007535
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 22.234,
+       "opposed": 58.5094854
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        0.1
+       ],
+       [
+        17.7075,
+        30.0,
+        2.0
+       ],
+       [
+        17.7075,
+        30.0,
+        5.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 63.1994501
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 7.478,
+       "opposed": 75.0046242
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 75.0046242
+     }
+    }
+   },
+   "after": {
+    "hit_counts": [
+     0,
+     20,
+     40
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 102.7347535
+      },
+      "single": 1,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 102.7347535
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 58.5094134
+      },
+      "single": 11,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 58.5094134
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 74.8991742
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 74.8991742
+     }
+    }
+   },
+   "prior_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 7,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      126
+     ]
+    ]
+   },
+   "history_offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       119
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       21
+      ],
+      [
+       3,
+       126
+      ]
+     ]
+    }
+   ],
+   "offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       119
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       21
+      ],
+      [
+       3,
+       126
+      ]
+     ]
+    }
+   ],
+   "prior_ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 70
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 40
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 69
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 40
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "prior_eave": {
+    "rays": 174048,
+    "roof_hits": 0,
+    "no_hit": 174048,
+    "rear": 0
+   },
+   "current_eave": {
+    "rays": 174048,
+    "roof_hits": 174048,
+    "no_hit": 0,
+    "rear": 0
+   },
+   "candidate_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 0,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      126
+     ]
+    ]
+   },
+   "max_first_depth_shift_m": 0.0,
+   "prior_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 1.9350013732910156,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 1.9350013732910156,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    }
+   ],
+   "candidate_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 3.3499982357025146,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 3.3500020503997803,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "assets": {
+    "MitchellTower": {
+     "original": "53a4c6012783b4f4892d12f51cca5ad991748453ffbbeadf6ac00d354d9ccde1",
+     "candidate": "2ec87aad3c0ba0aba254d83a82fda1293aa51d3f26655110804cbfb4867748a7"
+    },
+    "HutchinsonCommons": {
+     "original": "153b45370ae48be696ab00a9ad88e07fe110b241023d190da6080c10ee5d4ddc",
+     "candidate": "d57e0412373d6c63c0b9c74d102edd527200929ee3d5fb8793c8596a11604f68"
+    },
+    "ReynoldsClubhouse": {
+     "original": "2925d2bb9f9eaf2af0cb1bbd51fd8f8eeec7a0e03769ef498b702df33f16a856",
+     "candidate": "0d7646ec07bc49c0c7c0f5e56b2e1755fcc191ccb9be644d1f867703aaafba62"
+    },
+    "MandelHall": {
+     "original": "58629b5b612d60c84d3b0a37a7c0eeffa106f13333981577ed91736000fafd09",
+     "candidate": "89990b404568a2a8b64fb6fdd7d4c8c6119d1837c724c765196c5c9bbbc84046"
+    }
+   },
+   "before": {
+    "hit_counts": [
+     0,
+     17,
+     43
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 13.883458,
+       "opposed": 102.7646075
+      },
+      "single": 1,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 103.7306075
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 22.234,
+       "opposed": 58.5313174
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        0.1
+       ],
+       [
+        17.7075,
+        30.0,
+        2.0
+       ],
+       [
+        17.7075,
+        30.0,
+        5.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 63.2183629
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 7.478,
+       "opposed": 75.0130971
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 75.0130971
+     }
+    }
+   },
+   "after": {
+    "hit_counts": [
+     0,
+     20,
+     40
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 102.7646075
+      },
+      "single": 1,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 102.7646075
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 58.5312454
+      },
+      "single": 11,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 58.5312454
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 74.9076471
+      },
+      "single": 8,
+      "missed": [],
+      "doubled": [
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 74.9076471
+     }
+    }
+   },
+   "prior_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 0,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      126
+     ]
+    ]
+   },
+   "history_offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       119
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       21
+      ],
+      [
+       3,
+       126
+      ]
+     ]
+    }
+   ],
+   "offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       119
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       21
+      ],
+      [
+       3,
+       126
+      ]
+     ]
+    }
+   ],
+   "prior_ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 70
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 70
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 70
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 70
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "prior_eave": {
+    "rays": 174048,
+    "roof_hits": 0,
+    "no_hit": 174048,
+    "rear": 0
+   },
+   "current_eave": {
+    "rays": 174048,
+    "roof_hits": 174048,
+    "no_hit": 0,
+    "rear": 0
+   },
+   "candidate_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 0,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      126
+     ]
+    ]
+   },
+   "max_first_depth_shift_m": 1.0,
+   "prior_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 1.9350013732910156,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 1.9350013732910156,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    }
+   ],
+   "candidate_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 3.3499982357025146,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 3.3500020503997803,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    }
+   ]
+  },
+  {
+   "tier": 2,
+   "assets": {
+    "MitchellTower": {
+     "original": "4fcac0da47e604dabc9823e242c6f05ffebf4084a087c162e4f552c93474b446",
+     "candidate": "0435905df383f7e79d8198b55dea544e9c030426c79d76b4c387bb7f22b14a3d"
+    },
+    "HutchinsonCommons": {
+     "original": "1c783160abbf062701021b935c9beb6dc6795e36795b305743bd7d1c00aff6be",
+     "candidate": "5bea32df8e956a58e9cee0aa76005a12aca8827dfeb14ce8313b05e729a2e825"
+    },
+    "ReynoldsClubhouse": {
+     "original": "273b2c06ef09a6693453e01c3bf1e2095a7cf3fed6ec1926c23bf8baba9ae5f5",
+     "candidate": "cb741547a49b0ac1951e53080cbfebff4423a275b1912bc8d8eb57fefc7dac21"
+    },
+    "MandelHall": {
+     "original": "bd39591a2459e1a387d88739d6441dfc41271e38a0fd86be87a49a99d6d16710",
+     "candidate": "110d97b9e325a937e9d9b304d33ad874cbc60f03f1b93b2bb46e96b721ebec49"
+    }
+   },
+   "before": {
+    "hit_counts": [
+     0,
+     0,
+     60
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 26.430704,
+       "opposed": 158.0625641
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        2.0
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 158.0625641
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 28.0262857,
+       "opposed": 134.7847601
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        2.0
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        0.1
+       ],
+       [
+        16.1075,
+        30.0,
+        2.0
+       ],
+       [
+        16.1075,
+        30.0,
+        5.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        0.1
+       ],
+       [
+        17.7075,
+        30.0,
+        2.0
+       ],
+       [
+        17.7075,
+        30.0,
+        5.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        0.1
+       ],
+       [
+        19.3075,
+        30.0,
+        2.0
+       ],
+       [
+        19.3075,
+        30.0,
+        5.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        2.0
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 135.8887601
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 158.3999295
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        13.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        13.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        13.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        13.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 158.3999295
+     }
+    }
+   },
+   "after": {
+    "hit_counts": [
+     0,
+     0,
+     60
+    ],
+    "seams": {
+     "MitchellTower-HutchinsonCommons": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 156.1928528
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        12.7075,
+        38.2,
+        0.1
+       ],
+       [
+        12.7075,
+        38.2,
+        2.0
+       ],
+       [
+        12.7075,
+        38.2,
+        5.0
+       ],
+       [
+        12.7075,
+        38.2,
+        13.0
+       ],
+       [
+        12.7075,
+        36.6,
+        0.1
+       ],
+       [
+        12.7075,
+        36.6,
+        2.0
+       ],
+       [
+        12.7075,
+        36.6,
+        5.0
+       ],
+       [
+        12.7075,
+        36.6,
+        13.0
+       ],
+       [
+        12.7075,
+        35.0,
+        0.1
+       ],
+       [
+        12.7075,
+        35.0,
+        2.0
+       ],
+       [
+        12.7075,
+        35.0,
+        5.0
+       ],
+       [
+        12.7075,
+        35.0,
+        13.0
+       ],
+       [
+        12.7075,
+        33.4,
+        0.1
+       ],
+       [
+        12.7075,
+        33.4,
+        2.0
+       ],
+       [
+        12.7075,
+        33.4,
+        5.0
+       ],
+       [
+        12.7075,
+        33.4,
+        13.0
+       ],
+       [
+        12.7075,
+        31.8,
+        0.1
+       ],
+       [
+        12.7075,
+        31.8,
+        2.0
+       ],
+       [
+        12.7075,
+        31.8,
+        5.0
+       ],
+       [
+        12.7075,
+        31.8,
+        13.0
+       ]
+      ],
+      "plane_common_m2": 156.1928528
+     },
+     "MitchellTower-ReynoldsClubhouse": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 134.6909919
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        14.5075,
+        30.0,
+        0.1
+       ],
+       [
+        14.5075,
+        30.0,
+        2.0
+       ],
+       [
+        14.5075,
+        30.0,
+        5.0
+       ],
+       [
+        14.5075,
+        30.0,
+        9.0
+       ],
+       [
+        16.1075,
+        30.0,
+        0.1
+       ],
+       [
+        16.1075,
+        30.0,
+        2.0
+       ],
+       [
+        16.1075,
+        30.0,
+        5.0
+       ],
+       [
+        16.1075,
+        30.0,
+        9.0
+       ],
+       [
+        17.7075,
+        30.0,
+        0.1
+       ],
+       [
+        17.7075,
+        30.0,
+        2.0
+       ],
+       [
+        17.7075,
+        30.0,
+        5.0
+       ],
+       [
+        17.7075,
+        30.0,
+        9.0
+       ],
+       [
+        19.3075,
+        30.0,
+        0.1
+       ],
+       [
+        19.3075,
+        30.0,
+        2.0
+       ],
+       [
+        19.3075,
+        30.0,
+        5.0
+       ],
+       [
+        19.3075,
+        30.0,
+        9.0
+       ],
+       [
+        20.9075,
+        30.0,
+        0.1
+       ],
+       [
+        20.9075,
+        30.0,
+        2.0
+       ],
+       [
+        20.9075,
+        30.0,
+        5.0
+       ],
+       [
+        20.9075,
+        30.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 134.6909919
+     },
+     "ReynoldsClubhouse-MandelHall": {
+      "orientation_m2": {
+       "same": 0.0,
+       "opposed": 158.28
+      },
+      "single": 0,
+      "missed": [],
+      "doubled": [
+       [
+        13.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        13.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        13.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        13.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        15.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        15.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        17.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        17.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        19.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        19.7075,
+        -4.0,
+        9.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        0.1
+       ],
+       [
+        21.7075,
+        -4.0,
+        2.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        5.0
+       ],
+       [
+        21.7075,
+        -4.0,
+        9.0
+       ]
+      ],
+      "plane_common_m2": 158.28
+     }
+    }
+   },
+   "prior_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 0,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      42
+     ],
+     [
+      3,
+      105
+     ]
+    ]
+   },
+   "history_offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       49
+      ],
+      [
+       3,
+       98
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       49
+      ],
+      [
+       3,
+       98
+      ]
+     ]
+    }
+   ],
+   "offsets": [
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       28
+      ],
+      [
+       3,
+       119
+      ]
+     ]
+    },
+    {
+     "rays": 196,
+     "misses": 0,
+     "rear": 0,
+     "first": [
+      [
+       0,
+       49
+      ],
+      [
+       2,
+       21
+      ],
+      [
+       3,
+       126
+      ]
+     ]
+    }
+   ],
+   "prior_ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 70
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 70
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "ground": [
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 495,
+      "base": {
+       "contact": 495,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 495,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 795,
+      "base": {
+       "contact": 795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 1845,
+      "base": {
+       "contact": 1845,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1845,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1695,
+      "base": {
+       "contact": 1695,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1695,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 595,
+      "base": {
+       "contact": 595,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 595,
+       "rear": 0
+      }
+     }
+    ],
+    [
+     {
+      "axis": 0,
+      "sign": -1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 0,
+      "sign": 1,
+      "rays": 1795,
+      "base": {
+       "contact": 1795,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 1795,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": -1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     },
+     {
+      "axis": 1,
+      "sign": 1,
+      "rays": 995,
+      "base": {
+       "contact": 995,
+       "rear": 0
+      },
+      "below": {
+       "contact": 0,
+       "rear": 0
+      },
+      "wall": {
+       "contact": 995,
+       "rear": 0
+      }
+     }
+    ]
+   ],
+   "prior_eave": {
+    "rays": 174048,
+    "roof_hits": 174048,
+    "no_hit": 0,
+    "rear": 0
+   },
+   "current_eave": {
+    "rays": 174048,
+    "roof_hits": 174048,
+    "no_hit": 0,
+    "rear": 0
+   },
+   "candidate_exterior": {
+    "rays": 196,
+    "misses": 0,
+    "rear": 0,
+    "first": [
+     [
+      0,
+      49
+     ],
+     [
+      2,
+      21
+     ],
+     [
+      3,
+      126
+     ]
+    ]
+   },
+   "max_first_depth_shift_m": 7.43183136,
+   "prior_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 2.0,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 11297,
+     "min_depth": 2.0,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 6161
+    }
+   ],
+   "candidate_blocking": [
+    {
+     "positive_axis": 0,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 3.0,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    },
+    {
+     "positive_axis": 1,
+     "door_samples": 11297,
+     "blocked_10cm_or_more": 0,
+     "min_depth": 2.9999985694885254,
+     "window_samples": 6161,
+     "blocked_window_10cm_or_more": 0
+    }
+   ]
+  }
+ ],
+ "adjacent_levels": [
+  {
+   "levels": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hit_counts": [
+    0,
+    20,
+    40
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 102.7347535
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 102.7347535
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 58.5094134
+     },
+     "single": 11,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 58.5094134
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 74.8991742
+     },
+     "single": 8,
+     "missed": [],
+     "doubled": [
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 74.8991742
+    }
+   }
+  },
+  {
+   "levels": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "hit_counts": [
+    0,
+    20,
+    40
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 102.7646075
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 102.7646075
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 58.5094134
+     },
+     "single": 11,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 58.5094134
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 74.8991742
+     },
+     "single": 8,
+     "missed": [],
+     "doubled": [
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 74.8991742
+    }
+   }
+  },
+  {
+   "levels": [
+    0,
+    2,
+    2,
+    0
+   ],
+   "hit_counts": [
+    0,
+    13,
+    47
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 151.5286951
+     },
+     "single": 0,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       2.0
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 151.5286951
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 114.8140879
+     },
+     "single": 9,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       2.0
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       2.0
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 114.8140879
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 111.3558039
+     },
+     "single": 4,
+     "missed": [],
+     "doubled": [
+      [
+       13.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 111.3558039
+    }
+   }
+  },
+  {
+   "levels": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "hit_counts": [
+    0,
+    20,
+    40
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 102.7347535
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 102.7347535
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 58.5312454
+     },
+     "single": 11,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 58.5312454
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 74.9076471
+     },
+     "single": 8,
+     "missed": [],
+     "doubled": [
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 74.9076471
+    }
+   }
+  },
+  {
+   "levels": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_counts": [
+    0,
+    20,
+    40
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 102.7646075
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 102.7646075
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 58.5312454
+     },
+     "single": 11,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 58.5312454
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 74.9076471
+     },
+     "single": 8,
+     "missed": [],
+     "doubled": [
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 74.9076471
+    }
+   }
+  },
+  {
+   "levels": [
+    1,
+    2,
+    2,
+    1
+   ],
+   "hit_counts": [
+    0,
+    13,
+    47
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 151.5298522
+     },
+     "single": 0,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       2.0
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 151.5298522
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 114.8359198
+     },
+     "single": 9,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       2.0
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       2.0
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 114.8359198
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 111.4085622
+     },
+     "single": 4,
+     "missed": [],
+     "doubled": [
+      [
+       13.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 111.4085622
+    }
+   }
+  },
+  {
+   "levels": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "hit_counts": [
+    0,
+    7,
+    53
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 104.484742
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 104.484742
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 78.48
+     },
+     "single": 2,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       0.1
+      ],
+      [
+       16.1075,
+       30.0,
+       2.0
+      ],
+      [
+       16.1075,
+       30.0,
+       5.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       0.1
+      ],
+      [
+       17.7075,
+       30.0,
+       2.0
+      ],
+      [
+       17.7075,
+       30.0,
+       5.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       0.1
+      ],
+      [
+       19.3075,
+       30.0,
+       2.0
+      ],
+      [
+       19.3075,
+       30.0,
+       5.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 78.48
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 98.88
+     },
+     "single": 4,
+     "missed": [],
+     "doubled": [
+      [
+       13.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       13.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       13.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 98.88
+    }
+   }
+  },
+  {
+   "levels": [
+    2,
+    1,
+    1,
+    2
+   ],
+   "hit_counts": [
+    0,
+    7,
+    53
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 104.514596
+     },
+     "single": 1,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 104.514596
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 78.48
+     },
+     "single": 2,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       0.1
+      ],
+      [
+       16.1075,
+       30.0,
+       2.0
+      ],
+      [
+       16.1075,
+       30.0,
+       5.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       0.1
+      ],
+      [
+       17.7075,
+       30.0,
+       2.0
+      ],
+      [
+       17.7075,
+       30.0,
+       5.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       0.1
+      ],
+      [
+       19.3075,
+       30.0,
+       2.0
+      ],
+      [
+       19.3075,
+       30.0,
+       5.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 78.48
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 98.88
+     },
+     "single": 4,
+     "missed": [],
+     "doubled": [
+      [
+       13.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       13.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       13.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 98.88
+    }
+   }
+  },
+  {
+   "levels": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "hit_counts": [
+    0,
+    0,
+    60
+   ],
+   "seams": {
+    "MitchellTower-HutchinsonCommons": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 156.1928528
+     },
+     "single": 0,
+     "missed": [],
+     "doubled": [
+      [
+       12.7075,
+       38.2,
+       0.1
+      ],
+      [
+       12.7075,
+       38.2,
+       2.0
+      ],
+      [
+       12.7075,
+       38.2,
+       5.0
+      ],
+      [
+       12.7075,
+       38.2,
+       13.0
+      ],
+      [
+       12.7075,
+       36.6,
+       0.1
+      ],
+      [
+       12.7075,
+       36.6,
+       2.0
+      ],
+      [
+       12.7075,
+       36.6,
+       5.0
+      ],
+      [
+       12.7075,
+       36.6,
+       13.0
+      ],
+      [
+       12.7075,
+       35.0,
+       0.1
+      ],
+      [
+       12.7075,
+       35.0,
+       2.0
+      ],
+      [
+       12.7075,
+       35.0,
+       5.0
+      ],
+      [
+       12.7075,
+       35.0,
+       13.0
+      ],
+      [
+       12.7075,
+       33.4,
+       0.1
+      ],
+      [
+       12.7075,
+       33.4,
+       2.0
+      ],
+      [
+       12.7075,
+       33.4,
+       5.0
+      ],
+      [
+       12.7075,
+       33.4,
+       13.0
+      ],
+      [
+       12.7075,
+       31.8,
+       0.1
+      ],
+      [
+       12.7075,
+       31.8,
+       2.0
+      ],
+      [
+       12.7075,
+       31.8,
+       5.0
+      ],
+      [
+       12.7075,
+       31.8,
+       13.0
+      ]
+     ],
+     "plane_common_m2": 156.1928528
+    },
+    "MitchellTower-ReynoldsClubhouse": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 134.6909919
+     },
+     "single": 0,
+     "missed": [],
+     "doubled": [
+      [
+       14.5075,
+       30.0,
+       0.1
+      ],
+      [
+       14.5075,
+       30.0,
+       2.0
+      ],
+      [
+       14.5075,
+       30.0,
+       5.0
+      ],
+      [
+       14.5075,
+       30.0,
+       9.0
+      ],
+      [
+       16.1075,
+       30.0,
+       0.1
+      ],
+      [
+       16.1075,
+       30.0,
+       2.0
+      ],
+      [
+       16.1075,
+       30.0,
+       5.0
+      ],
+      [
+       16.1075,
+       30.0,
+       9.0
+      ],
+      [
+       17.7075,
+       30.0,
+       0.1
+      ],
+      [
+       17.7075,
+       30.0,
+       2.0
+      ],
+      [
+       17.7075,
+       30.0,
+       5.0
+      ],
+      [
+       17.7075,
+       30.0,
+       9.0
+      ],
+      [
+       19.3075,
+       30.0,
+       0.1
+      ],
+      [
+       19.3075,
+       30.0,
+       2.0
+      ],
+      [
+       19.3075,
+       30.0,
+       5.0
+      ],
+      [
+       19.3075,
+       30.0,
+       9.0
+      ],
+      [
+       20.9075,
+       30.0,
+       0.1
+      ],
+      [
+       20.9075,
+       30.0,
+       2.0
+      ],
+      [
+       20.9075,
+       30.0,
+       5.0
+      ],
+      [
+       20.9075,
+       30.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 134.6909919
+    },
+    "ReynoldsClubhouse-MandelHall": {
+     "orientation_m2": {
+      "same": 0.0,
+      "opposed": 158.28
+     },
+     "single": 0,
+     "missed": [],
+     "doubled": [
+      [
+       13.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       13.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       13.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       13.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       15.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       15.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       17.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       17.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       19.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       19.7075,
+       -4.0,
+       9.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       0.1
+      ],
+      [
+       21.7075,
+       -4.0,
+       2.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       5.0
+      ],
+      [
+       21.7075,
+       -4.0,
+       9.0
+      ]
+     ],
+     "plane_common_m2": 158.28
+    }
+   }
+  }
+ ]
+}
