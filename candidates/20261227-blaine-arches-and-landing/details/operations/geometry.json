@@ -1,0 +1,233 @@
+{
+ "data": [
+  {
+   "body": {
+    "before": 63921,
+    "after": 64021,
+    "removed": 2731,
+    "added": 2831,
+    "before_topology": {
+     "open_edges": 7407,
+     "multiple_owners": 843,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 5001,
+     "multiple_owners": 843,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "1edff185275ac8967eb9785ca406b6a89179adde7bc87380bfc27129380d5a59",
+    "after_sha": "9f379f8052d1140947e96253af3b51cab6fc545a36302391f123defe3c63fff1",
+    "delta_bytes": -1081312
+   },
+   "added_spandrels": 56,
+   "patch_area_m2": 2.265277390524028,
+   "seating": {
+    "dormer": 4,
+    "small": 8,
+    "end": 4,
+    "side": 6,
+    "tower": 16,
+    "arch": 2,
+    "rosettes": 3,
+    "pipe": 4,
+    "buried_in_shaft": 2
+   },
+   "replaced_individual_supports": 1470,
+   "residual_m": 3.337860107421875e-06
+  },
+  {
+   "body": {
+    "before": 23409,
+    "after": 24853,
+    "removed": 5687,
+    "added": 7131,
+    "before_topology": {
+     "open_edges": 11895,
+     "multiple_owners": 197,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 308
+    },
+    "after_topology": {
+     "open_edges": 5801,
+     "multiple_owners": 55,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "63e607f8e652dabd2cb621663cf493fd415615223b68a24cdff93f39a140f967",
+    "after_sha": "7724df09674fb88536fce5c55591ceb4ea5ee31ed1e2a7309bb9c3dc439bb208",
+    "delta_bytes": -359120
+   },
+   "added_spandrels": 56,
+   "patch_area_m2": 4.953681511173755,
+   "seating": {
+    "frames": 204,
+    "dormer": 4,
+    "small": 8,
+    "end": 4,
+    "side": 6,
+    "tower": 18,
+    "arch": 2,
+    "rosettes": 3,
+    "returns": 6
+   },
+   "replaced_individual_supports": 1470,
+   "residual_m": 6.67572021484375e-06
+  }
+ ],
+ "windows": {
+  "layers": [
+   {
+    "before": 1470,
+    "after": 1269,
+    "removed": 1470,
+    "added": 1269,
+    "before_topology": {
+     "open_edges": 1934,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 1727,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "decaad2746c9e47b6c1b4a9df49f3dac680274b5defed17dddda34bbfc95b92d",
+    "after_sha": "37afb9441bb7c49eb57def19a0bd4a8ed0057598a0689a53fc1d8705e3811bc5",
+    "delta_bytes": -7392
+   },
+   {
+    "before": 1470,
+    "after": 1269,
+    "removed": 1470,
+    "added": 1269,
+    "before_topology": {
+     "open_edges": 1934,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 1727,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "14bf686e0f8f608bb39e54510e65afe48f7432a3433755a9bddec6186024c136",
+    "after_sha": "7644e1e95be549912466d71a4307b2c79dc066c3616fbe3ff2535cbe3f0f1dc8",
+    "delta_bytes": -7392
+   },
+   {
+    "before": 1462,
+    "after": 1269,
+    "removed": 1462,
+    "added": 1269,
+    "before_topology": {
+     "open_edges": 2034,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "after_topology": {
+     "open_edges": 1727,
+     "multiple_owners": 0,
+     "wrong_pair": 0,
+     "repeated_triangles": 0,
+     "collapsed_edges": 0
+    },
+    "before_sha": "b92ef9efb2c82ea0352d9a52371fc063304365a39f59e4fe3ae24072cf8be1bd",
+    "after_sha": "2d5ed70c8084dc5ce7f502e9b1fb0fcac5b70fd12eb7ba2f058e68928a6583fc",
+    "delta_bytes": -8464
+   }
+  ],
+  "methods": {
+   "recessed_lights": 18,
+   "removed_internal": [
+    0,
+    2,
+    64,
+    66,
+    68,
+    108,
+    110,
+    112,
+    114,
+    116,
+    216,
+    218,
+    220,
+    222,
+    294,
+    296,
+    428,
+    436,
+    444,
+    452,
+    460,
+    468,
+    722,
+    739,
+    909,
+    1232,
+    1249
+   ],
+   "fans": [
+    [
+     548,
+     4.21396683103481e-08
+    ],
+    [
+     569,
+     3.224617173280819e-08
+    ],
+    [
+     620,
+     3.2170167196809984e-08
+    ],
+    [
+     790,
+     2.9001281820484337e-08
+    ],
+    [
+     926,
+     2.477515614884851e-08
+    ],
+    [
+     960,
+     2.7433777471941312e-08
+    ],
+    [
+     1062,
+     1.529825621737757e-08
+    ],
+    [
+     1130,
+     1.2501056911862207e-08
+    ],
+    [
+     1147,
+     2.6832935429155214e-08
+    ],
+    [
+     1181,
+     2.9702941883869016e-08
+    ]
+   ],
+   "adjusted_corner_count": 6,
+   "max_edge_change": 3.592832183840766e-05
+  }
+ }
+}
