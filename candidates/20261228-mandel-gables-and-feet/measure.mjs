@@ -997,6 +997,19 @@ function file35(f,trial=false){
  assert(shaFile(bytes)===meta[f],'wrong file '+f)
  return bytes
 }
+function standardTail(d,doc){
+ let end=doc.nodes.at(-1).end,at=end+(doc.version>=7500?25:13),base=at+20,pad=16-base%16
+ assert(d.length===base+pad+140&&u32(d,d.length-140)===doc.version,'FBX padding')
+ assert(d.subarray(end,at).every(x=>x===0)&&d[at]===250&&d[at+1]===188&&d[at+15]===126)
+ assert(d.subarray(at+16,d.length-140).every(x=>x===0),'footer fill')
+ return pad
+}
+function verifyPad35(bytes,doc,f){
+ let row=report.footer_revision.files.find(t=>t.file===f)
+ let pad=standardTail(bytes,doc),start=bytes.length-140-pad
+ assert(row&&pad===row.pad&&row.first_pad_index===start&&doc.nodes.at(-1).end===row.body_end)
+ assert(shaFile(bytes.subarray(0,start))===row.unchanged_prefix_sha256&&shaFile(bytes.subarray(-140))===row.last_140_sha256)
+}
 function source35(l,layer='',trial=false){
  const f=report.base+['','_LOD1','_LOD2'][l]+layer+'.fbx'
  const bytes=file35(f,trial),sha=shaFile(bytes)
@@ -1009,6 +1022,7 @@ function source35(l,layer='',trial=false){
  let m=oriented33({...records[0],bytes,ref,sha,f})
  assert(shaFile(new Uint8Array(new Float32Array(m.q).buffer))===expected&&m.t.length===3*ref.triangles,'array '+f)
  check35(images34(m),ref.images,'image names')
+ if(w)verifyPad35(bytes,records[0].doc,f)
  if(w)check35(geoaudit33(m),w,'model '+f)
  return m
 }
