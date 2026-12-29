@@ -1,0 +1,114 @@
+{
+ "export": {
+  "before": 500,
+  "after": 500,
+  "removed": 500,
+  "added": 500,
+  "before_topology": {
+   "open_edges": 8,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 14,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "74b6efdff33eaa47bf1e87e3b17a0efb1eb4fa1eb1716cb5362d3eaedb2bb680",
+  "after_sha": "c753e9f3a646dbd266c8aac081ac883846eb446bff7dfc3637080e17c8da16bc",
+  "delta_bytes": 3216
+ },
+ "facade": {
+  "left": {
+   "steel_base_glass": [
+    36565,
+    36428,
+    303487
+   ],
+   "pixels": [
+    348,
+    51
+   ],
+   "border": 7
+  },
+  "right": {
+   "steel_base_glass": [
+    36565,
+    36428,
+    303487
+   ],
+   "pixels": [
+    348,
+    51
+   ],
+   "border": 7
+  },
+  "roof": {
+   "steel_base_glass": [
+    36844,
+    0,
+    438100
+   ],
+   "pixels": [
+    348,
+    68
+   ],
+   "border": 7
+  },
+  "end": {
+   "steel_base_glass": [
+    14362,
+    16268,
+    73050
+   ],
+   "pixels": [
+    76,
+    58
+   ],
+   "border": 7
+  }
+ },
+ "contact": [
+  {
+   "projected_separation_m": 0.001,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  },
+  {
+   "projected_separation_m": 0.055,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  }
+ ],
+ "topology": {
+  "open_edges": 14,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "planes": {
+  "same": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "pairs": []
+  },
+  "opposed": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "pairs": []
+  }
+ },
+ "back_pixels": 0,
+ "grid": 4
+}
