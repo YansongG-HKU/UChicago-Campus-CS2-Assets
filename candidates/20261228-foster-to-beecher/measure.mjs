@@ -2106,77 +2106,7 @@ function high127(m){
  let h=limits(m.p)[1][2]
  return planes(m).filter(f=>f.xyz.some(p=>p[2]>h-.0005)).slice(0,180)
 }
-function opposed129(m,remove,prec=.000004){
- let C=contact11(m).examples.filter(([i,j,s])=>s==='opposite'&&!remove.has(i)&&!remove.has(j))
- let wanted=new Set(C.flatMap(q=>q.slice(0,2))),G=patchGroups12(m,wanted)
- let parts=[...new Set(G.values())]
- for(let [i,j] of C){
-    let a=G.get(i),b=G.get(j)
-    if(a===b)continue
-    a.hit.add(b);b.hit.add(a)
- }
- let rep=new Map(),tally={pairs:C.length,polygons:parts.length,duos:parts.filter(a=>a.other).length,originals:0,after:0,removed_m2:0,rescue:0,rescueArea:0,maxU:0,tiny:0}
- for(let w of parts){
-   if(!w.hit.size)continue
-   let {a,b,i,sg,points}=w
-   let area=P=>P.slice(2).reduce((v,p,j)=>v+Math.hypot(...cross(sub(P[j+1].p,P[0].p),sub(p.p,P[0].p)))/2,0)
-   function cut(P,u,v){
-      let x=u.p,y=v.p,da=y[a]-x[a],db=y[b]-x[b],s=sg/Math.hypot(da,db)
-      const d=p=>((p[b]-x[b])*da-(p[a]-x[a])*db)*s
-      let left=[],right=[],D=P.map(q=>d(q.p)).map(r=>Math.abs(r)<prec?0:r)
-      if(D.every(x=>x>=0))return [P,[]]
-      if(D.every(x=>x<=0))return [[],P]
-      for(let j=0;j<P.length;j++){
-        let r=(j+1)%P.length,A=P[j],B=P[r]
-        if(D[j]<=0)right.push(A)
-        if(D[j]>=0)left.push(A)
-        if(D[j]*D[r]>=0)continue
-        let t=D[j]/(D[j]-D[r])
-        let q={p:plus(A.p,sub(B.p,A.p),t),uv:plus(A.uv,sub(B.uv,A.uv),t)}
-        left.push(q);right.push(q)
-      }
-      return [left,right]
-   }
-   function minus(P,Q){
-      let R=P,off=[]
-      for(let j=0;j<Q.length;j++){
-         let [inside,outside]=cut(R,Q[j],Q[(j+1)%Q.length])
-         if(inside.length<3)return [P]
-         R=inside
-         if(outside.length>2)off.push(outside)
-      }
-      if(area(R)<1.e-11)return [P]
-      return off
-   }
-   let work=[points]
-   for(let q of w.hit)work=work.flatMap(P=>minus(P,[...q.points].reverse()))
-   let next=[]
-   for(let P of work){
-     let L=area(P)
-     if(L<1.0e-9){tally.tiny+=L;continue}
-     let T=tri8(P,w.f.n,w.sign,'trim')
-     if(!T){T=adjust93(P,w.f.n,w.sign,'trim');if(T){tally.rescue++;tally.rescueArea+=L;tally.maxU=Math.max(tally.maxU,T.delta)}}
-     if(!T){
-        let base=P.reduce((s,q)=>add(s,q.uv),[0,0]).map(v=>v/P.length)
-        let offset=[0,0]
-        outer:for(let k of [1,2,3,4,6,8,15])for(let d of [0,-1,1,-2,2])for(let e of [0,-1,1,-2,2]){
-          let f=[d/8192,e/8192],v=P.map(q=>({p:q.p,uv:add(plus(base,sub(q.uv,base),k),f)}))
-          if(v.some(q=>q.uv.some(x=>x<0||x>1)))continue
-          T=tri8(v,w.f.n,w.sign,'trim')
-          if(T){tally.maxU=Math.max(tally.maxU,...v.map((q,j)=>Math.hypot(...sub(q.uv,P[j].uv))));break outer}
-        }
-        tally.rescue++;tally.rescueArea+=L
-        if(!T&&L<=.0000001){tally.tiny+=L;continue}if(!T)throw Error('trim '+w.ix+' '+JSON.stringify([L,P]))
-     }
-     next.push(...T.out)
-   }
-   tally.originals+=w.other?2:1;tally.after+=next.length
-   tally.removed_m2+=w.area-work.reduce((a,P)=>a+area(P),0)
-   rep.set(w.f.f,next)
-   if(w.other)rep.set(w.other.f,[])
- }
- return {rep,tally}
-}
+
 function samples127(n,src,a,b){
  let top=swatch127(src,high127(a))
  // Separate zones receive the sampled colour and material properties of their source pieces.
