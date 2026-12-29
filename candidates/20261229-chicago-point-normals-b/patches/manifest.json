@@ -1,0 +1,889 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Chicago/HaskellHall": {
+      "base": "HaskellHall",
+      "original": {
+        "HaskellHall.fbx": "2f2770a2cc61e661d0b9ce87e5fd74b3ac9da00bdce39de84f33667221bcc143",
+        "HaskellHall_BaseColor.png": "a092782c5146814212dae4b9466c17b906fdd056e4b1c0a4dd5dd21fa9ff8937",
+        "HaskellHall_ControlMask.png": "38b71c678d03e6d720929c80dabeb72fdd0c8d2b2c1d04cd54f64713cbdb8f7d",
+        "HaskellHall_Emissive.png": "5a1be6ec9486690a689ff972137b9662f5f81f8197b18c75b9128635d0275a87",
+        "HaskellHall_LOD1.fbx": "55cc57f19b8433c7fbcb1611710d84e64834822dd370e57a32bf7131a836039c",
+        "HaskellHall_LOD1_Win.fbx": "57a0e1123cd5cb408392252b6d114dfe9e49f378098c1c2c2d2215343455449b",
+        "HaskellHall_LOD2.fbx": "4273fe32736b6b3c6a0600c481380f2fc1173c2c0efa4f2cacef854138586806",
+        "HaskellHall_LOD2_BaseColor.png": "55092fceae38a3a7332f5a5d42aa1d54a04b2d197d8f0349ce17ab6e9a948213",
+        "HaskellHall_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "HaskellHall_LOD2_Emissive.png": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+        "HaskellHall_LOD2_MaskMap.png": "e8c714078c390e7e1d2db634ca3c360d97287f6a873d4e47d092c19a7e841d7a",
+        "HaskellHall_LOD2_Normal.png": "a58d4b4afd67c9d1669a72453843f5d4455b6376757afa79876171fdbab2a934",
+        "HaskellHall_LOD2_Win.fbx": "e208f6e1cd3935e56979dfd23fb8d7324aacdccbe785d2d01091e7123f12a27c",
+        "HaskellHall_MaskMap.png": "195f48a6d1fc48ebbf65e19fd9fb9b9986ec9b6a7588044107074f79cdd07a61",
+        "HaskellHall_Normal.png": "7e0de16ed90b0ff48562bb81f7de189175d49097570dcaa75bcb7bce4bb143c2",
+        "HaskellHall_Win.fbx": "356375499d2565ee0adc4e84801b83aec856901b2634c4de504404876fdcc40c",
+        "settings.json": "b64b2d290f9c2818cedad05b89839680cbc2e0bdd4ac9fb269edd2b8762742d4"
+      },
+      "final": {
+        "HaskellHall.fbx": "d323e8157d949e8595983c8934c79b55ccbe8225e4f2d297cc3ba141d6b05ef8",
+        "HaskellHall_BaseColor.png": "a092782c5146814212dae4b9466c17b906fdd056e4b1c0a4dd5dd21fa9ff8937",
+        "HaskellHall_ControlMask.png": "38b71c678d03e6d720929c80dabeb72fdd0c8d2b2c1d04cd54f64713cbdb8f7d",
+        "HaskellHall_Emissive.png": "5a1be6ec9486690a689ff972137b9662f5f81f8197b18c75b9128635d0275a87",
+        "HaskellHall_LOD1.fbx": "fa7c84fd97418cc0b8f6b0d97b7eaeebe5fe78fa8505888812770470bbde983c",
+        "HaskellHall_LOD1_Win.fbx": "57a0e1123cd5cb408392252b6d114dfe9e49f378098c1c2c2d2215343455449b",
+        "HaskellHall_LOD2.fbx": "7a1f3050f701c0d43adcf71aed4c104b27fb1c5abd22b83b973a85c2cce9859c",
+        "HaskellHall_LOD2_BaseColor.png": "fd5dffe00f8a80bcf0d388bb120c60f02fe7d9d8786c0c56859ac130a5e76964",
+        "HaskellHall_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "HaskellHall_LOD2_Emissive.png": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+        "HaskellHall_LOD2_MaskMap.png": "8e06280406ee390d3b1740c89a78e957dcb423971b38cafbfe8ee882bd8542e9",
+        "HaskellHall_LOD2_Normal.png": "b45ddf9ff2bd8a41d4dbe55bfe43b9f8862b4df8e15b8b2f7ef115f18e910ad1",
+        "HaskellHall_LOD2_Win.fbx": "6f068482132924960e20d6dde9521fabeb4c1ef3d75d5601c677170748cf9e43",
+        "HaskellHall_MaskMap.png": "195f48a6d1fc48ebbf65e19fd9fb9b9986ec9b6a7588044107074f79cdd07a61",
+        "HaskellHall_Normal.png": "7e0de16ed90b0ff48562bb81f7de189175d49097570dcaa75bcb7bce4bb143c2",
+        "HaskellHall_Win.fbx": "356375499d2565ee0adc4e84801b83aec856901b2634c4de504404876fdcc40c",
+        "settings.json": "b64b2d290f9c2818cedad05b89839680cbc2e0bdd4ac9fb269edd2b8762742d4"
+      },
+      "patches": {
+        "HaskellHall.fbx": {
+          "delta_bytes": 81971,
+          "delta_sha256": "ba921380b622631192ebf94390f024adfaecd5bc95342493b18c92ad5e13f04f",
+          "bytes": 1050108
+        },
+        "HaskellHall_LOD1.fbx": {
+          "delta_bytes": 63876,
+          "delta_sha256": "1c725de5b2cd4205d539fd6afb33ee1193a766d4ae1a93bdc8bfcf56ab8d1554",
+          "bytes": 512428
+        },
+        "HaskellHall_LOD2.fbx": {
+          "delta_bytes": 18350,
+          "delta_sha256": "f1798801c9c4d46768a4500c030db4c38ab9fc965e535b8ed03b615909af6976",
+          "bytes": 41132
+        },
+        "HaskellHall_LOD2_BaseColor.png": {
+          "delta_bytes": 118578,
+          "delta_sha256": "8024d81e05dac995065b4cedbc348e273fd0d372451fac6dd60d2cefab63b97e",
+          "bytes": 569483
+        },
+        "HaskellHall_LOD2_MaskMap.png": {
+          "delta_bytes": 2531,
+          "delta_sha256": "18245e1df6017dfe8ed20504475cc52af3e81b0f23301b558131c26402db52db",
+          "bytes": 6887
+        },
+        "HaskellHall_LOD2_Normal.png": {
+          "delta_bytes": 1303,
+          "delta_sha256": "75a071f40f1fc0c2af5b8d50f6f7ed5e2f77a36ca418937061c0417c2d2492cf",
+          "bytes": 26904
+        },
+        "HaskellHall_LOD2_Win.fbx": {
+          "delta_bytes": 19385,
+          "delta_sha256": "06d0ae4b22d7b866ab302df8e182d26494827ddf99516bf2c45b90641e636bb8",
+          "bytes": 19372
+        }
+      },
+      "removed": []
+    },
+    "Chicago/HenryHindsLaboratory": {
+      "base": "HenryHindsLaboratory",
+      "original": {
+        "HenryHindsLaboratory.fbx": "728031a70d20352f8b5570244c97d1ec8405a8b974cf336cfdcde53405f2a656",
+        "HenryHindsLaboratory_BaseColor.png": "c454eb4a6a4546c9483718617a99d97f46cf9ab38b008adf93c05d71328ef224",
+        "HenryHindsLaboratory_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "HenryHindsLaboratory_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "HenryHindsLaboratory_Gls.fbx": "e9f4f75c79f4b338beb5060db7b85c05ea7f2c1e085ecef7405f55e2d6c23411",
+        "HenryHindsLaboratory_LOD1.fbx": "4b4a8b4ed6c0547c1ad6491eec0a9fda71c91a016f6e8c9bdad46e8613859acb",
+        "HenryHindsLaboratory_LOD1_Gls.fbx": "00f87a64fea5777c55ccea1e7c2d1050ac5f381251d5929fede762c604d199e7",
+        "HenryHindsLaboratory_LOD1_Win.fbx": "e0834350316ee5abed4ff35c77191b22c61fc590fa6de5a256540033de36db81",
+        "HenryHindsLaboratory_LOD2.fbx": "25aa3ce9e232b27ff3c34a67cd96dda98fdc1bb3554d35ca70fc80e70d18e72a",
+        "HenryHindsLaboratory_LOD2_BaseColor.png": "e8887e5399db2c62ad92728efdf7b8d4bc893de11bc11626b91b6c735ee45fa9",
+        "HenryHindsLaboratory_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "HenryHindsLaboratory_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "HenryHindsLaboratory_LOD2_MaskMap.png": "e0a0bb53cc28c496de919c62ea3ea7e4a203bb81b6386e40020ec13e3d94d744",
+        "HenryHindsLaboratory_LOD2_Normal.png": "3a711168708995bfbf9e7f9c5e0d85a7ee0d7b43553f7a48a36bc94027b5540a",
+        "HenryHindsLaboratory_LOD2_Win.fbx": "9dd1236f4fcf22bd04db6d7e65162b70ee96d4be07b7e19879d0b8d996d2eeb0",
+        "HenryHindsLaboratory_MaskMap.png": "a2a0a2075ecd3a5d8a6590d07900e569eee82605629aaee7d2b9dfee760fe2f5",
+        "HenryHindsLaboratory_Normal.png": "75816749e294a20857431ab00ef098ae02a4716d08f14ebc9c1b0f883f580b13",
+        "HenryHindsLaboratory_Win.fbx": "a1199a496b548fd7c679ca4bad5e76e810377a35e5b283aa83ebf8dc2b938d03",
+        "settings.json": "b58e1af6e39fb306b7c6241020dd1a017a815a658e1756246e799b60a77d647f"
+      },
+      "final": {
+        "HenryHindsLaboratory.fbx": "31d0eba953c41ef6dd714cce311d53968fd2ddbcbab27a002af9fac325beba37",
+        "HenryHindsLaboratory_BaseColor.png": "c454eb4a6a4546c9483718617a99d97f46cf9ab38b008adf93c05d71328ef224",
+        "HenryHindsLaboratory_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "HenryHindsLaboratory_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "HenryHindsLaboratory_Gls.fbx": "e9f4f75c79f4b338beb5060db7b85c05ea7f2c1e085ecef7405f55e2d6c23411",
+        "HenryHindsLaboratory_LOD1.fbx": "4e8c9dde2946083326f691c5c5efa30da2765bd5fbf2b035cfb948330576d93d",
+        "HenryHindsLaboratory_LOD1_Gls.fbx": "00f87a64fea5777c55ccea1e7c2d1050ac5f381251d5929fede762c604d199e7",
+        "HenryHindsLaboratory_LOD1_Win.fbx": "e0834350316ee5abed4ff35c77191b22c61fc590fa6de5a256540033de36db81",
+        "HenryHindsLaboratory_LOD2.fbx": "50f443ef931beee54b955ee6e9cf0f896bc2a223d42a8551ec6c270182cf36f5",
+        "HenryHindsLaboratory_LOD2_BaseColor.png": "e8887e5399db2c62ad92728efdf7b8d4bc893de11bc11626b91b6c735ee45fa9",
+        "HenryHindsLaboratory_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "HenryHindsLaboratory_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "HenryHindsLaboratory_LOD2_MaskMap.png": "e0a0bb53cc28c496de919c62ea3ea7e4a203bb81b6386e40020ec13e3d94d744",
+        "HenryHindsLaboratory_LOD2_Normal.png": "3a711168708995bfbf9e7f9c5e0d85a7ee0d7b43553f7a48a36bc94027b5540a",
+        "HenryHindsLaboratory_LOD2_Win.fbx": "9dd1236f4fcf22bd04db6d7e65162b70ee96d4be07b7e19879d0b8d996d2eeb0",
+        "HenryHindsLaboratory_MaskMap.png": "a2a0a2075ecd3a5d8a6590d07900e569eee82605629aaee7d2b9dfee760fe2f5",
+        "HenryHindsLaboratory_Normal.png": "75816749e294a20857431ab00ef098ae02a4716d08f14ebc9c1b0f883f580b13",
+        "HenryHindsLaboratory_Win.fbx": "a1199a496b548fd7c679ca4bad5e76e810377a35e5b283aa83ebf8dc2b938d03",
+        "settings.json": "b58e1af6e39fb306b7c6241020dd1a017a815a658e1756246e799b60a77d647f"
+      },
+      "patches": {
+        "HenryHindsLaboratory.fbx": {
+          "delta_bytes": 6025,
+          "delta_sha256": "d3ad535d9bbb424e98ec3337d132baf778bd2e8187c46fac58bb185cea383e7e",
+          "bytes": 777804
+        },
+        "HenryHindsLaboratory_LOD1.fbx": {
+          "delta_bytes": 5869,
+          "delta_sha256": "b324db3946f13d290ff645c1a91c15a09c7ccf122c417e1e224a45c4afed577a",
+          "bytes": 269900
+        },
+        "HenryHindsLaboratory_LOD2.fbx": {
+          "delta_bytes": 5488,
+          "delta_sha256": "e94a100322777cd6f0d2643028fec4de89346ab0fce852941683d194c129b781",
+          "bytes": 31484
+        }
+      },
+      "removed": []
+    },
+    "Chicago/JonesLaboratory": {
+      "base": "JonesLaboratory",
+      "original": {
+        "JonesLaboratory.fbx": "9d618726c0e9d3f3086c4b4b736a0c058eaf2672fd25abf888951f887307b163",
+        "JonesLaboratory_BaseColor.png": "facc2d225efce6c4a6aa34276d1edeb2a9dd8a2a10326d93a10525ea984798e8",
+        "JonesLaboratory_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "JonesLaboratory_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "JonesLaboratory_LOD1.fbx": "f7ca6ca2f6573043513fea0cf3cde80bb0305c5abe94c8e264c53ae5d378fd42",
+        "JonesLaboratory_LOD1_Win.fbx": "42f10b0e1f19fd95661ebacf57353eb07074d84d0747c4fc3618861fbeb9e19b",
+        "JonesLaboratory_LOD2.fbx": "2be7d278be07206ad5cad8ae2533b3d6d400ddcac427c4ab9c105bceb0aad931",
+        "JonesLaboratory_LOD2_BaseColor.png": "a9c40b22ddab9567131a9896989f898572b7b12a11da3c6213fd80a5928c54e3",
+        "JonesLaboratory_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "JonesLaboratory_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "JonesLaboratory_LOD2_MaskMap.png": "4e63aadc1247ccd7a82ca6793f9dc931294729c370c98768e179695cd78a571f",
+        "JonesLaboratory_LOD2_Normal.png": "95333e61370ea4f32bbea77186481e242224c6ccd42fc5ed1793f30397f20b75",
+        "JonesLaboratory_LOD2_Win.fbx": "7e65d6ff8b410f992ceca5827b4abbf9f8362e3f902b7819be82d68a0b5d7462",
+        "JonesLaboratory_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "JonesLaboratory_Normal.png": "9d25c0c656567bdc8065d3f1bc59f736681ed788a73eeece38f9363dc021cd9b",
+        "JonesLaboratory_Win.fbx": "7b50602fea74ac7ec6d33127dffc19de6aba002d558647234d187e217845249a",
+        "settings.json": "b547f92140acb3235128db0ea89d876d8708d0b70ce83f745508d0495c8b7aa6"
+      },
+      "final": {
+        "JonesLaboratory.fbx": "8f5356fd7a5bdee36ce2b4db8119b73368f6b3fa7ba5d6dcacc09f5a4fbbdcbb",
+        "JonesLaboratory_BaseColor.png": "e066fb01421e5a516271005c93129714bd04073f101ebf7928165811b92edc75",
+        "JonesLaboratory_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "JonesLaboratory_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "JonesLaboratory_LOD1.fbx": "5d3b31e1a6bcdf4a6f412994aa6aefca1100fa0315b166d77cdd89df5dfa21f7",
+        "JonesLaboratory_LOD1_Win.fbx": "dd6169648be7dd784e5a272a1d08b4b5c94c529f051b9d9ae9518c9b04c46acb",
+        "JonesLaboratory_LOD2.fbx": "eed4508e61b94d285c802067a6940dbb48872d7bb2314e25ad2bf3ac144b086d",
+        "JonesLaboratory_LOD2_BaseColor.png": "9cf8e74eb2ec789d2f953b876b85b3d46d21c836830783162ebf155823a55790",
+        "JonesLaboratory_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "JonesLaboratory_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "JonesLaboratory_LOD2_MaskMap.png": "1dbdf2761ba75f1afa5e291091cbc1c0eb796d3c8e22fd192ab2965481aafd08",
+        "JonesLaboratory_LOD2_Normal.png": "4c28afb47269f11a02a053363912edb41a6aea1553fbcf5b84b06da0f3277f8c",
+        "JonesLaboratory_LOD2_Win.fbx": "3b771e0be3aed9aac65876ad82c9dd16a2581ea7e49d7d8e767b90de143c54fb",
+        "JonesLaboratory_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "JonesLaboratory_Normal.png": "9d25c0c656567bdc8065d3f1bc59f736681ed788a73eeece38f9363dc021cd9b",
+        "JonesLaboratory_Win.fbx": "6c35272820e8f7fb9d4afd7c58ca0933cb2aaf6c9975018868b50e829c45fd82",
+        "settings.json": "b547f92140acb3235128db0ea89d876d8708d0b70ce83f745508d0495c8b7aa6"
+      },
+      "patches": {
+        "JonesLaboratory.fbx": {
+          "delta_bytes": 817582,
+          "delta_sha256": "49e9dd146116d30459ee876d88c32cd1fc92d2f2f7591c175627684ce975b313",
+          "bytes": 1396364
+        },
+        "JonesLaboratory_BaseColor.png": {
+          "delta_bytes": 1143955,
+          "delta_sha256": "1ca708a14c9464e16e0569b512c3b04b6b984b590918b272689b66bd7f4a9755",
+          "bytes": 1143914
+        },
+        "JonesLaboratory_LOD1.fbx": {
+          "delta_bytes": 190551,
+          "delta_sha256": "207f89795fd75d9ec6e7ce53357b82bce35d7025def72ca77ef674f8583db3b1",
+          "bytes": 361772
+        },
+        "JonesLaboratory_LOD1_Win.fbx": {
+          "delta_bytes": 7054,
+          "delta_sha256": "ddfa95184aabbbc1ebd23d2f944d86696d9d545bb53c9ef36303ba9d0aed4c6e",
+          "bytes": 22396
+        },
+        "JonesLaboratory_LOD2.fbx": {
+          "delta_bytes": 11436,
+          "delta_sha256": "229868c71bde5bb6a26d7a38104e182904cb5f262fe32b76c18f0b741c3b2503",
+          "bytes": 27564
+        },
+        "JonesLaboratory_LOD2_BaseColor.png": {
+          "delta_bytes": 159657,
+          "delta_sha256": "a676c2af47a8528c276dcb60d6f8fda4f57e7b7b1705e765f57a4ce1fd6d2e63",
+          "bytes": 159637
+        },
+        "JonesLaboratory_LOD2_ControlMask.png": {
+          "delta_bytes": 58,
+          "delta_sha256": "e3fbc751d55cd57376797303d83c4095f7677873d2c6ea2ef2fa4a3a42bf4f4f",
+          "bytes": 1096
+        },
+        "JonesLaboratory_LOD2_MaskMap.png": {
+          "delta_bytes": 14250,
+          "delta_sha256": "2f9255a5083c1b2bfaa7546f2e87c2049716cee017365047ea4d7bd4252b9470",
+          "bytes": 14235
+        },
+        "JonesLaboratory_LOD2_Normal.png": {
+          "delta_bytes": 78258,
+          "delta_sha256": "12f79a6bb87a7ac2055622aa152a51f155d2d9b05d953020df13f49bb6835319",
+          "bytes": 78241
+        },
+        "JonesLaboratory_LOD2_Win.fbx": {
+          "delta_bytes": 11451,
+          "delta_sha256": "13f0ea1c674eee707dff63f470e9bc413ce2c31a99eebde6545e47826cf1d376",
+          "bytes": 23260
+        },
+        "JonesLaboratory_Win.fbx": {
+          "delta_bytes": 7047,
+          "delta_sha256": "1b6dc582fa94aa001148e97ad98e2ca4590ef6f51e6f690457504a200b7b36d8",
+          "bytes": 22380
+        }
+      },
+      "removed": []
+    },
+    "Chicago/KellyHall": {
+      "base": "KellyHall",
+      "original": {
+        "KellyHall.fbx": "d4bdb83dc78a2d9b5e8c21476286395dffc04172aa632dd59e830791105f9558",
+        "KellyHall_BaseColor.png": "212db73c6c23a76c229f498680c36262fc3b366ad6933109752d0d2ec4f06a1b",
+        "KellyHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "KellyHall_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "KellyHall_LOD1.fbx": "4a2802e65158b2d1e149f35135c6abcd8f17b6fe63224a5e203dba8590f16c26",
+        "KellyHall_LOD1_Win.fbx": "33d3a55efdf95a0c665848396bff79ce8e42e0741d1c55733a22d0bb4e8a05cc",
+        "KellyHall_LOD2.fbx": "737a003420bbefa45724839160e5992426864b926bf0ce93888f0bb609dea0ba",
+        "KellyHall_LOD2_BaseColor.png": "b1da0a42d7c21cf5196d8d727a7481ce5970fe9a20af1645adfbe3fc4d48e251",
+        "KellyHall_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "KellyHall_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "KellyHall_LOD2_MaskMap.png": "91550e78232063a3c23655b4d0fad5376ad1af1ad7d9efe31e8c007d5544f0c6",
+        "KellyHall_LOD2_Normal.png": "82342bf7275f7bbf7bcf63a3e4d2e35b6f5dccb162c97918126e818f8eeebcde",
+        "KellyHall_LOD2_Win.fbx": "0e4f7b2330ecbd725f6b5e9d6bdb4f2afa2db5da43d3abb7b97f00aa6e371044",
+        "KellyHall_MaskMap.png": "d1bdbda6e3077e752c4d284ef0fbbce59d286e13e94d2f89c2a645681e1a012b",
+        "KellyHall_Normal.png": "57273bbfc349c2ba0a37daf273d80399a2198268198794d0e4296c11efa4b666",
+        "KellyHall_Win.fbx": "cd032d641f9f24f2e6b7773a70da1714f36e16d6ea327c9b96e913c4399310b8",
+        "settings.json": "7d4ef282dfb5e0b872fd3d3e2921b33285bc7bc61fccbc6b166d5f3e199a9133"
+      },
+      "final": {
+        "KellyHall.fbx": "800fe12089568b3a4a0239d60279a878e7d82d58dd6270ab6bb2094a29e9fa22",
+        "KellyHall_BaseColor.png": "212db73c6c23a76c229f498680c36262fc3b366ad6933109752d0d2ec4f06a1b",
+        "KellyHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "KellyHall_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "KellyHall_LOD1.fbx": "00dab5dbde47dbc54f406b197d3e13522a9c38f5ce6609daedaa2fac1374517e",
+        "KellyHall_LOD1_Win.fbx": "11344f053ae52f2885432dee320c15f39b769b3ca17719855326aa43134c07af",
+        "KellyHall_LOD2.fbx": "d2d51d45afff05b6b312028e67ce3f1680b046db7b44087f7ed8cafc3f7b35cc",
+        "KellyHall_LOD2_BaseColor.png": "c8164c74be36f604c2e2b9f43eae486f157cb5d001010e5edd012e9f8a94fdb9",
+        "KellyHall_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "KellyHall_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "KellyHall_LOD2_MaskMap.png": "7d9d34462c5272b012dce660c9afc9fda85502ea009b16ea6ee6250103eb5696",
+        "KellyHall_LOD2_Normal.png": "d26b36660e9fb5be8b2040996453fa8d6cff3c50d5e5f2f32566e67fcfa6119f",
+        "KellyHall_LOD2_Win.fbx": "2bcaf3e69b271d2ed5edd7da7749fea3a000cdf7fbd2ead229bac7f2fddf6119",
+        "KellyHall_MaskMap.png": "d1bdbda6e3077e752c4d284ef0fbbce59d286e13e94d2f89c2a645681e1a012b",
+        "KellyHall_Normal.png": "57273bbfc349c2ba0a37daf273d80399a2198268198794d0e4296c11efa4b666",
+        "KellyHall_Win.fbx": "486a73cd143423592233aca9ea4251531131e0c1b14cef29ea5f6268ab451569",
+        "settings.json": "7d4ef282dfb5e0b872fd3d3e2921b33285bc7bc61fccbc6b166d5f3e199a9133"
+      },
+      "patches": {
+        "KellyHall.fbx": {
+          "delta_bytes": 287221,
+          "delta_sha256": "69cac7307129f8f08b407e43c488549d274bad922dcfecdc62051d93fc786c5b",
+          "bytes": 1258060
+        },
+        "KellyHall_LOD1.fbx": {
+          "delta_bytes": 466434,
+          "delta_sha256": "8c47622f8c804c34efda086df983a4580cb78b56c857769e3904fbe4507f0758",
+          "bytes": 466412
+        },
+        "KellyHall_LOD1_Win.fbx": {
+          "delta_bytes": 17817,
+          "delta_sha256": "bf1c61845a30e948d7374c2deebc3d8e8751623cb5080c990237e912a30c7a13",
+          "bytes": 17804
+        },
+        "KellyHall_LOD2.fbx": {
+          "delta_bytes": 44569,
+          "delta_sha256": "7c397d7b09e763ac7be7ef847f7b2cc9e6e123af7371bb97f4d26fcdf7da0b97",
+          "bytes": 44556
+        },
+        "KellyHall_LOD2_BaseColor.png": {
+          "delta_bytes": 168119,
+          "delta_sha256": "8de0db9e84ff181a41c54d6507d84ec6487c9e1125a235d919b211d086f9b2b8",
+          "bytes": 168103
+        },
+        "KellyHall_LOD2_MaskMap.png": {
+          "delta_bytes": 3188,
+          "delta_sha256": "b6d14f52edc1a19672fe9bcc36f941c97a6b3175f4e64a5902aa6d3b1f27ec90",
+          "bytes": 3175
+        },
+        "KellyHall_LOD2_Normal.png": {
+          "delta_bytes": 28528,
+          "delta_sha256": "a65b3c7989099457f37f04679fd3b08eeab744c307a872ad4590eba236913396",
+          "bytes": 28515
+        },
+        "KellyHall_LOD2_Win.fbx": {
+          "delta_bytes": 17881,
+          "delta_sha256": "ee1b6352f083e016599396f07a9b16309bc27c2c84212697215d0951e9317bea",
+          "bytes": 17868
+        },
+        "KellyHall_Win.fbx": {
+          "delta_bytes": 17817,
+          "delta_sha256": "c73bdb2f0d64a8f9b67b26e53c5e7e89421ab51b7092364110030a0b59419c75",
+          "bytes": 17804
+        }
+      },
+      "removed": []
+    },
+    "Chicago/KentChemicalLaboratory": {
+      "base": "KentChemicalLaboratory",
+      "original": {
+        "KentChemicalLaboratory.fbx": "36a18162ec2b9d3c6ad3630104d0cb228baf4529e36d3413d63a2b2d194ad8ac",
+        "KentChemicalLaboratory_BaseColor.png": "aee886ae86801f9ecdb72d82e46e915191af437b82f8d29a4625a7e73a2ad531",
+        "KentChemicalLaboratory_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "KentChemicalLaboratory_Emissive.png": "a21fc6563767b9be14d9d2af9d1c418c9e172af3cd6e5eb0fc1bced68afcea4f",
+        "KentChemicalLaboratory_LOD1.fbx": "f7f37882a0ff8a1d72320265fdf1b6252f042d4bb2714caf158157099decf5c3",
+        "KentChemicalLaboratory_LOD2.fbx": "d0be1244413204956fbb9fe9ab8282c9f3b7c65242281e9f21dc99ca432f8b30",
+        "KentChemicalLaboratory_LOD2_BaseColor.png": "197bbb06a49119b82c7319ca43b5f64118618360c3e2b2d59458b7f472ba6116",
+        "KentChemicalLaboratory_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "KentChemicalLaboratory_LOD2_Emissive.png": "80fd10bb40634f8de84b77eddbbfb1bab65e4fe77a71231ecce29206888fdacc",
+        "KentChemicalLaboratory_LOD2_MaskMap.png": "e927f3c021e54be0a48246adf431b0bec2d3e089d96c8bf76409aee8f4fc3ae7",
+        "KentChemicalLaboratory_LOD2_Normal.png": "76341816e3cfe5dd66b9352d3a80eca2bd643c533615bd164bcc5d6c12cc1a3c",
+        "KentChemicalLaboratory_MaskMap.png": "34e2b20d5b79ce5a9ca8aca4823c402c04de425da18c588f77364e2a59137773",
+        "KentChemicalLaboratory_Normal.png": "e6895e33a8fe8380355e808a1f9d220569559ebab7106343286f0f403fff1681",
+        "settings.json": "927546d716e4a44e1a59bbd924ca915c471b8b064f232accf841e5758015ffb0"
+      },
+      "final": {
+        "KentChemicalLaboratory.fbx": "9c54aa8b8e1818645d88ac4159fcb584d9689a02c94a91d66b04308b2267837f",
+        "KentChemicalLaboratory_BaseColor.png": "aee886ae86801f9ecdb72d82e46e915191af437b82f8d29a4625a7e73a2ad531",
+        "KentChemicalLaboratory_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "KentChemicalLaboratory_Emissive.png": "a21fc6563767b9be14d9d2af9d1c418c9e172af3cd6e5eb0fc1bced68afcea4f",
+        "KentChemicalLaboratory_LOD1.fbx": "da36cb8831f20c86206ba9f510f97a89c835bec0b5dafd1c9948399520dc0092",
+        "KentChemicalLaboratory_LOD2.fbx": "7b46fdb6d8baa7828599be4233823e7943b0919b2e369b0d2e0502b384703901",
+        "KentChemicalLaboratory_LOD2_BaseColor.png": "434368db708606d697cc37339e876ef3910dbe5cdd34896f7c7ade851d194c36",
+        "KentChemicalLaboratory_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "KentChemicalLaboratory_LOD2_Emissive.png": "4734c2b05d5bf6c56514c7be39fa5a4960efbb02940fa8518b29f791050d6d1d",
+        "KentChemicalLaboratory_LOD2_MaskMap.png": "0b0859d21d91d30fc5f5633c141953e2a24d79fa1e2c286d16928e4992a7e2ed",
+        "KentChemicalLaboratory_LOD2_Normal.png": "17e0b3f3f3ebb354cf173f91610de6171a9856c1c03d5821e68dce2a83e4b643",
+        "KentChemicalLaboratory_MaskMap.png": "34e2b20d5b79ce5a9ca8aca4823c402c04de425da18c588f77364e2a59137773",
+        "KentChemicalLaboratory_Normal.png": "e6895e33a8fe8380355e808a1f9d220569559ebab7106343286f0f403fff1681",
+        "settings.json": "927546d716e4a44e1a59bbd924ca915c471b8b064f232accf841e5758015ffb0"
+      },
+      "patches": {
+        "KentChemicalLaboratory.fbx": {
+          "delta_bytes": 1424942,
+          "delta_sha256": "1708ea3132f43956ce4bfb5d7b66f1c54d9523b13e1e13210c80f7722d5744d3",
+          "bytes": 3314380
+        },
+        "KentChemicalLaboratory_LOD1.fbx": {
+          "delta_bytes": 409822,
+          "delta_sha256": "964d55be4c270cb6998ea32e639039f54f225a3da5ee7c508172b0d950e4265a",
+          "bytes": 673772
+        },
+        "KentChemicalLaboratory_LOD2.fbx": {
+          "delta_bytes": 24360,
+          "delta_sha256": "4db93b63d528825039d331b8ccd699d798190c90ef33d6065ea66c79091aa88f",
+          "bytes": 46700
+        },
+        "KentChemicalLaboratory_LOD2_BaseColor.png": {
+          "delta_bytes": 659197,
+          "delta_sha256": "9b6dfc5257bc85a46f06e993bc235e37976cac931552934a49e3a20ef4c92c80",
+          "bytes": 659165
+        },
+        "KentChemicalLaboratory_LOD2_ControlMask.png": {
+          "delta_bytes": 101,
+          "delta_sha256": "33262ca9aefea452fa1f7b1b5ad9375ef8484ab7af560978f554f78456015c0f",
+          "bytes": 4144
+        },
+        "KentChemicalLaboratory_LOD2_Emissive.png": {
+          "delta_bytes": 97660,
+          "delta_sha256": "810c605d6ed10a666cb90b1d9c44ec5fc91f4bad84695c79b55377d5b1f56f2e",
+          "bytes": 99796
+        },
+        "KentChemicalLaboratory_LOD2_MaskMap.png": {
+          "delta_bytes": 56725,
+          "delta_sha256": "295192989300599e0a12c9ad96022f10be23382656b68e78cb723cb2571fc4f7",
+          "bytes": 57647
+        },
+        "KentChemicalLaboratory_LOD2_Normal.png": {
+          "delta_bytes": 178343,
+          "delta_sha256": "0ff4f57d4d46576e500946a83805b7467a1b9915559f8d0881be63906df8511a",
+          "bytes": 178323
+        }
+      },
+      "removed": []
+    },
+    "Chicago/LawClassroomAdministration": {
+      "base": "LawClassroomAdministration",
+      "original": {
+        "LawClassroomAdministration.fbx": "5d5f1c03244d358aaeda73a446699e5572524969c161db78a82d79854f52735e",
+        "LawClassroomAdministration_BaseColor.png": "8b06fcbf319721b0ad509e2fd07c6ca474a484d765209e777d2c386c07801765",
+        "LawClassroomAdministration_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "LawClassroomAdministration_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "LawClassroomAdministration_LOD1.fbx": "1cc29a7e25715b1ffa0a75ff2c9ff7998a03fcf52abab0b785ac4804f22333d6",
+        "LawClassroomAdministration_LOD1_Wat.fbx": "fe6f1d831f1dbd3598dd7bccbc796c0548b860c14a567cb8b0f5cf854f4900ac",
+        "LawClassroomAdministration_LOD1_Win.fbx": "7bf9a60a97bc20b7fa29c367d4057e48acd29d341406e28cba61ade3ea69d3c3",
+        "LawClassroomAdministration_LOD2.fbx": "311f818b0504c1dfa04bed61d3a6632f131f4e5ff64ce267140c317d3fba9278",
+        "LawClassroomAdministration_LOD2_BaseColor.png": "c1a438530c127b7bfdbb1cd4731d473a29b59afd95c4d5c1ee519356f366aefe",
+        "LawClassroomAdministration_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "LawClassroomAdministration_LOD2_Emissive.png": "4a4f41b9c6ada65be339cc1fc4ab7d05bbb7f4d2a78d68119e78b046525b3d95",
+        "LawClassroomAdministration_LOD2_MaskMap.png": "a55223d6a25fefb647d6e8a508d1ef5302a50ca377796b996dcbf48bc488dc28",
+        "LawClassroomAdministration_LOD2_Normal.png": "eaeb4433c8ca3399cd3f4858c32827f9b4bb53a017ffe1c90a2d0dbaa2191c7a",
+        "LawClassroomAdministration_LOD2_Wat.fbx": "26c80c16574638625e32b2f67752ad4a3f2426d7d8e01463cb35a1273fc080d6",
+        "LawClassroomAdministration_LOD2_Win.fbx": "864fb50c7b513d588a0cb559f4eda6a2796f24f82042b3e1ca425d8c2674ef76",
+        "LawClassroomAdministration_MaskMap.png": "4664dc6c944b7e6cf7d1a81eea1c03b52024e683d0afb4f3e373bf5ec8c5ce41",
+        "LawClassroomAdministration_Normal.png": "31de26341afa524095b5d66ed73d391bcba7d300854ae1a9db3da33a47e59f1d",
+        "LawClassroomAdministration_Wat.fbx": "2f8e8cc9cf434b1a7e2ce67c965b1342e5d4b06421fd719016d6835ffb194f1b",
+        "LawClassroomAdministration_Win.fbx": "7894ef402fc9392577a574352f5cf63008eca3764ed3024531556a34891c7581",
+        "settings.json": "a153ad098cc23954ee69e9690cef34c7dacca37b4a55195d241894ecfd610630"
+      },
+      "final": {
+        "LawClassroomAdministration.fbx": "3d4faef2d2dd5847df84e781154034b31202a03ffb48446b5dadee8b95a7601c",
+        "LawClassroomAdministration_BaseColor.png": "8b06fcbf319721b0ad509e2fd07c6ca474a484d765209e777d2c386c07801765",
+        "LawClassroomAdministration_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "LawClassroomAdministration_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "LawClassroomAdministration_LOD1.fbx": "1b61b28f8a28b4803828954723e9b4a1a92a3674c1a95c91afd6836e265eb3f6",
+        "LawClassroomAdministration_LOD1_Wat.fbx": "fe6f1d831f1dbd3598dd7bccbc796c0548b860c14a567cb8b0f5cf854f4900ac",
+        "LawClassroomAdministration_LOD1_Win.fbx": "559e0ef9f14d5245d97b05e4ab1d754e3ca0423ff6b7a9817bd9b32c1efb76ad",
+        "LawClassroomAdministration_LOD2.fbx": "cce0627e84657270cc10732aea4eb020ade4ba2d8d3c67eaf94ef33b16fd815a",
+        "LawClassroomAdministration_LOD2_BaseColor.png": "eab6abbe8ea64f44e683b225380a4a35a287c1c6649d658db20d91babec7ba6d",
+        "LawClassroomAdministration_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "LawClassroomAdministration_LOD2_Emissive.png": "e38572990ec27c872c762e20d8956e80355c9ad6ec83c4565b6bcfd918e279d4",
+        "LawClassroomAdministration_LOD2_MaskMap.png": "5e127e41802902c02ed3bd2b1f4995c95c9354f181eee035d0c259d344fd65a3",
+        "LawClassroomAdministration_LOD2_Normal.png": "2a3bdc298f9ea2884d71f9f3862977547ebca5e3742e53e395bd49e99ea7fca8",
+        "LawClassroomAdministration_LOD2_Wat.fbx": "26c80c16574638625e32b2f67752ad4a3f2426d7d8e01463cb35a1273fc080d6",
+        "LawClassroomAdministration_LOD2_Win.fbx": "c22ad25199fe744a683d71e3b9784786c9e523e29f60dda68fb6c7d22bf4ac52",
+        "LawClassroomAdministration_MaskMap.png": "4664dc6c944b7e6cf7d1a81eea1c03b52024e683d0afb4f3e373bf5ec8c5ce41",
+        "LawClassroomAdministration_Normal.png": "31de26341afa524095b5d66ed73d391bcba7d300854ae1a9db3da33a47e59f1d",
+        "LawClassroomAdministration_Wat.fbx": "2f8e8cc9cf434b1a7e2ce67c965b1342e5d4b06421fd719016d6835ffb194f1b",
+        "LawClassroomAdministration_Win.fbx": "bed217e88c2843ca3e353437f7b4d84376ef79c5501ad4b5a66c2f8a0a53785f",
+        "settings.json": "a153ad098cc23954ee69e9690cef34c7dacca37b4a55195d241894ecfd610630"
+      },
+      "patches": {
+        "LawClassroomAdministration.fbx": {
+          "delta_bytes": 75590,
+          "delta_sha256": "2db98c5153e1cf4e6544ee0d100045cf6ce727043fefd320b4ccc01a573cc098",
+          "bytes": 213660
+        },
+        "LawClassroomAdministration_LOD1.fbx": {
+          "delta_bytes": 46339,
+          "delta_sha256": "216eb0c3933c604474162c8c9fa0940a79f42f64301d3cc58e2c8209eeb28971",
+          "bytes": 152572
+        },
+        "LawClassroomAdministration_LOD1_Win.fbx": {
+          "delta_bytes": 21759,
+          "delta_sha256": "b59818144abb94511ac51173e82e089708a25bd0fba7f3bc0798dbe10ad73b47",
+          "bytes": 40764
+        },
+        "LawClassroomAdministration_LOD2.fbx": {
+          "delta_bytes": 22190,
+          "delta_sha256": "77d62f6d8c10379780bfe98e09e556f943421562a2fdc158afb56781da3a2924",
+          "bytes": 39420
+        },
+        "LawClassroomAdministration_LOD2_BaseColor.png": {
+          "delta_bytes": 50443,
+          "delta_sha256": "578459cb42b8a31ffc0038fcd0d3362a53aa89cd12f6620187616987f2b07fb4",
+          "bytes": 50430
+        },
+        "LawClassroomAdministration_LOD2_Emissive.png": {
+          "delta_bytes": 7352,
+          "delta_sha256": "78b7b6cecd138da16e29787601fcc5a185f94e33ebf4fdad59acb4e21b070cc5",
+          "bytes": 7339
+        },
+        "LawClassroomAdministration_LOD2_MaskMap.png": {
+          "delta_bytes": 19542,
+          "delta_sha256": "5b3f1cb57f01a29b97d36110f89255fa2aaff65beebde0eb6b6a5432508938a7",
+          "bytes": 19529
+        },
+        "LawClassroomAdministration_LOD2_Normal.png": {
+          "delta_bytes": 12864,
+          "delta_sha256": "5a07a22144eb55a647ad8214daa952641571711d1b5730ce65dde16a48338895",
+          "bytes": 12851
+        },
+        "LawClassroomAdministration_LOD2_Win.fbx": {
+          "delta_bytes": 40489,
+          "delta_sha256": "3c27561100b7ec8eb8e9b0a68683b5e736b01bad00855438258694db0a44295e",
+          "bytes": 40476
+        },
+        "LawClassroomAdministration_Win.fbx": {
+          "delta_bytes": 21750,
+          "delta_sha256": "6065d55fea906ea1f43fc85296aeb30b5d59f9bb591e4c95f6f1232bce43386a",
+          "bytes": 40748
+        }
+      },
+      "removed": []
+    },
+    "Chicago/MaxPalevskyCentral": {
+      "base": "MaxPalevskyCentral",
+      "original": {
+        "MaxPalevskyCentral.fbx": "cd981853fa2eeab790e36b197df6d5250c148fd28087a3ee46921c5d0f263146",
+        "MaxPalevskyCentral_BaseColor.png": "ec717d29166e14c10183590fc5690061f3fb6f6d7bfabf06d3b7f03c36502860",
+        "MaxPalevskyCentral_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyCentral_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyCentral_LOD1.fbx": "6b747487612a2aae74b4d8dedf98ba3e294fefef9a2489c1bd7989e95d246319",
+        "MaxPalevskyCentral_LOD1_Win.fbx": "dbf41a09942771dc701aeda40d41100fcf7802e3de604abeefe7e1e78060d78e",
+        "MaxPalevskyCentral_LOD2.fbx": "82d337bc28af7e18b7bc815407573da5610936235c95e1503e7768eef3aaa4c1",
+        "MaxPalevskyCentral_LOD2_BaseColor.png": "f5c9c36370259b0e590fdea4ecbe70d0d7197371cd93d5a03f508a072b7e9fe8",
+        "MaxPalevskyCentral_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyCentral_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyCentral_LOD2_MaskMap.png": "d825d3b85861c31233792e127ea808dc3ab3741e3096593e1b3162ac49c0bc4f",
+        "MaxPalevskyCentral_LOD2_Normal.png": "b6837562f6c3ac96dbe9fff1ffe71d74985ae5a62d027a83327346a0660d98db",
+        "MaxPalevskyCentral_LOD2_Win.fbx": "ad842dafb10417a537c6a5b02bbfd779f5c01bb83102fd8c2d2b83e231c7945e",
+        "MaxPalevskyCentral_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyCentral_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyCentral_Win.fbx": "f441d9a6567503f090fe22cba6ae7e93d77a445241f6340bed1feef0b63728fb",
+        "settings.json": "c6d674905b5e00742bd899f8b28a2f7f3d7e10169aa4ee942fddd08b511545cf"
+      },
+      "final": {
+        "MaxPalevskyCentral.fbx": "f52ed79f9a0ab4ab7ecd6015e17996a5cfd3c8104fc95c29aea8ac777f560885",
+        "MaxPalevskyCentral_BaseColor.png": "ec717d29166e14c10183590fc5690061f3fb6f6d7bfabf06d3b7f03c36502860",
+        "MaxPalevskyCentral_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyCentral_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyCentral_LOD1.fbx": "27a0379219f4aeff2e0c852eab29a2243da60db3af1c3c84e4c980f479fa04ea",
+        "MaxPalevskyCentral_LOD1_Win.fbx": "dbf41a09942771dc701aeda40d41100fcf7802e3de604abeefe7e1e78060d78e",
+        "MaxPalevskyCentral_LOD2.fbx": "c4386523c5afb16f604ce8e7a2b91dea04826873e81f35d69881781b67556a97",
+        "MaxPalevskyCentral_LOD2_BaseColor.png": "f5c9c36370259b0e590fdea4ecbe70d0d7197371cd93d5a03f508a072b7e9fe8",
+        "MaxPalevskyCentral_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyCentral_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyCentral_LOD2_MaskMap.png": "d825d3b85861c31233792e127ea808dc3ab3741e3096593e1b3162ac49c0bc4f",
+        "MaxPalevskyCentral_LOD2_Normal.png": "b6837562f6c3ac96dbe9fff1ffe71d74985ae5a62d027a83327346a0660d98db",
+        "MaxPalevskyCentral_LOD2_Win.fbx": "ad842dafb10417a537c6a5b02bbfd779f5c01bb83102fd8c2d2b83e231c7945e",
+        "MaxPalevskyCentral_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyCentral_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyCentral_Win.fbx": "f441d9a6567503f090fe22cba6ae7e93d77a445241f6340bed1feef0b63728fb",
+        "settings.json": "c6d674905b5e00742bd899f8b28a2f7f3d7e10169aa4ee942fddd08b511545cf"
+      },
+      "patches": {
+        "MaxPalevskyCentral.fbx": {
+          "delta_bytes": 5592,
+          "delta_sha256": "763223ce2dd1db3028874bf7b1e39f594b783ff1000677a106350ca91ee9add5",
+          "bytes": 522124
+        },
+        "MaxPalevskyCentral_LOD1.fbx": {
+          "delta_bytes": 5429,
+          "delta_sha256": "7eda6855ae5a1317f1c31d74e859478794a638ed0e2867a17dec98b9452aec8f",
+          "bytes": 125084
+        },
+        "MaxPalevskyCentral_LOD2.fbx": {
+          "delta_bytes": 5321,
+          "delta_sha256": "1dc041a7c69d10221e9be9e10dad997c1f86040ca7e681543f03d145a9a6f00a",
+          "bytes": 32140
+        }
+      },
+      "removed": []
+    },
+    "Chicago/MaxPalevskyEast": {
+      "base": "MaxPalevskyEast",
+      "original": {
+        "MaxPalevskyEast.fbx": "262d240733ea2a9cba37acb1981a5ca50e4cc60e3e3231a0a4c7dc28af4eea4a",
+        "MaxPalevskyEast_BaseColor.png": "34e22cf71b739374d445f9911042aad5fb22726ec9ea5dc8a10a9e0826500dee",
+        "MaxPalevskyEast_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyEast_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyEast_LOD1.fbx": "d02de42a57c68f052b289bbe66ae90a041c05768bfb358414a43a0b103101f59",
+        "MaxPalevskyEast_LOD1_Win.fbx": "9cf47075f9f9d7248e3b927d020cc1fcc7d3c5ef7559a37ca0554bd9792cd874",
+        "MaxPalevskyEast_LOD2.fbx": "86d28cd7fbd0f842cf13ad13a9edac1eb19e78754279b0ca97d276ec69c35918",
+        "MaxPalevskyEast_LOD2_BaseColor.png": "236a8f6ba13ba1c93f0e95f3366c488a715ff5479f162919159cd49216df661d",
+        "MaxPalevskyEast_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyEast_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyEast_LOD2_MaskMap.png": "e79606388993163bf80c00365bd5cae609a5c931f07ca5c02d1dbb906001a0bd",
+        "MaxPalevskyEast_LOD2_Normal.png": "9dc3a618394f4050b9bf550665a0037d3668056fa185b303c28f8d8528f6d486",
+        "MaxPalevskyEast_LOD2_Win.fbx": "660fe68c64d90974334777754ffb679d34b87bed1f9aa4398a8b1322f93e8c75",
+        "MaxPalevskyEast_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyEast_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyEast_Win.fbx": "b2eae9643d954c91dd53f6a09d8deb9d86bdf0ebd83a479bf3fdb7a3f451b232",
+        "settings.json": "92f5634cea94728c3543af7a79f9e261458935bb4099455da9ec97f4e669f7fc"
+      },
+      "final": {
+        "MaxPalevskyEast.fbx": "d4ccc0b3b5b20fc0996d1ae8582ea3051aa963f929951dd2a8529343cac7a354",
+        "MaxPalevskyEast_BaseColor.png": "34e22cf71b739374d445f9911042aad5fb22726ec9ea5dc8a10a9e0826500dee",
+        "MaxPalevskyEast_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyEast_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyEast_LOD1.fbx": "e3d88524871fd7559bd9f032fa4b56567fcafde1c4dfebb59c4251d16ced5e18",
+        "MaxPalevskyEast_LOD1_Win.fbx": "9cf47075f9f9d7248e3b927d020cc1fcc7d3c5ef7559a37ca0554bd9792cd874",
+        "MaxPalevskyEast_LOD2.fbx": "37850a364ec609dec19d9fc6a17d5d44d0c338ef82fd19893435942887366231",
+        "MaxPalevskyEast_LOD2_BaseColor.png": "236a8f6ba13ba1c93f0e95f3366c488a715ff5479f162919159cd49216df661d",
+        "MaxPalevskyEast_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyEast_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyEast_LOD2_MaskMap.png": "e79606388993163bf80c00365bd5cae609a5c931f07ca5c02d1dbb906001a0bd",
+        "MaxPalevskyEast_LOD2_Normal.png": "9dc3a618394f4050b9bf550665a0037d3668056fa185b303c28f8d8528f6d486",
+        "MaxPalevskyEast_LOD2_Win.fbx": "660fe68c64d90974334777754ffb679d34b87bed1f9aa4398a8b1322f93e8c75",
+        "MaxPalevskyEast_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyEast_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyEast_Win.fbx": "b2eae9643d954c91dd53f6a09d8deb9d86bdf0ebd83a479bf3fdb7a3f451b232",
+        "settings.json": "92f5634cea94728c3543af7a79f9e261458935bb4099455da9ec97f4e669f7fc"
+      },
+      "patches": {
+        "MaxPalevskyEast.fbx": {
+          "delta_bytes": 5416,
+          "delta_sha256": "875652e4a945a1ba13732a531079bf14f87b2363974a43faee4b322f808a0b3f",
+          "bytes": 850348
+        },
+        "MaxPalevskyEast_LOD1.fbx": {
+          "delta_bytes": 5270,
+          "delta_sha256": "92a7d526c05d657b85705cbaa915d4add0402e90849d1016d968534abc7558e3",
+          "bytes": 167420
+        },
+        "MaxPalevskyEast_LOD2.fbx": {
+          "delta_bytes": 7033,
+          "delta_sha256": "8d9493ebe9c25ca27198907443823318a7322bca0089b4aafa696fb969725a2c",
+          "bytes": 39180
+        }
+      },
+      "removed": []
+    },
+    "Chicago/MaxPalevskyWest": {
+      "base": "MaxPalevskyWest",
+      "original": {
+        "MaxPalevskyWest.fbx": "55786406d9466efcfc2776a904f093c8f1684f4c8f12cba025154dc723e710ce",
+        "MaxPalevskyWest_BaseColor.png": "c6397c44f445a32de938e7089b1f94f3ade11a4bdd1179f4449d4bb8d4ac6f7d",
+        "MaxPalevskyWest_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyWest_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyWest_LOD1.fbx": "98c379ac2984d9234c601b6c903128e62372f39e9e846de3cd0310b1b89ad99e",
+        "MaxPalevskyWest_LOD1_Win.fbx": "b8f8bfd9eaf72c3d42d39793f0fd534f615d52243b1ce7aa18c7331c7e0be8ca",
+        "MaxPalevskyWest_LOD2.fbx": "eef322a85fe75165ec63bac869b8c7469181c3b9f0ef2c37b17ff75de7bef129",
+        "MaxPalevskyWest_LOD2_BaseColor.png": "c223e306f390bb34e41070574130615b9c3179e177dd78faaf01617cb25935df",
+        "MaxPalevskyWest_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyWest_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyWest_LOD2_MaskMap.png": "d825d3b85861c31233792e127ea808dc3ab3741e3096593e1b3162ac49c0bc4f",
+        "MaxPalevskyWest_LOD2_Normal.png": "b6837562f6c3ac96dbe9fff1ffe71d74985ae5a62d027a83327346a0660d98db",
+        "MaxPalevskyWest_LOD2_Win.fbx": "c328c7d3c8015338a895d580072a1f4b31e1f24965f18f2f63141a21b97c8e81",
+        "MaxPalevskyWest_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyWest_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyWest_Win.fbx": "2f59955697393a6c9114146ff57573bcbc67efa657098770da2cd01acecc4dd3",
+        "settings.json": "dd399b1821ff8ddb61f3fd2678e7df85e4356d339d2c239ff88d53836db35d45"
+      },
+      "final": {
+        "MaxPalevskyWest.fbx": "ebffaeaa118a6b11c2a81275473f882333c1e4f17da3ac4fcab995a0c5698225",
+        "MaxPalevskyWest_BaseColor.png": "c6397c44f445a32de938e7089b1f94f3ade11a4bdd1179f4449d4bb8d4ac6f7d",
+        "MaxPalevskyWest_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "MaxPalevskyWest_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "MaxPalevskyWest_LOD1.fbx": "2fc4de2ff5e60d3b436a5ed5b7f150d328ff53c88e705a6296795687663ff94b",
+        "MaxPalevskyWest_LOD1_Win.fbx": "b8f8bfd9eaf72c3d42d39793f0fd534f615d52243b1ce7aa18c7331c7e0be8ca",
+        "MaxPalevskyWest_LOD2.fbx": "90fe1b4546e15047bbbefb9670af430bb34d7c651e336f584a5778dca578b5e0",
+        "MaxPalevskyWest_LOD2_BaseColor.png": "c223e306f390bb34e41070574130615b9c3179e177dd78faaf01617cb25935df",
+        "MaxPalevskyWest_LOD2_ControlMask.png": "074065f07e35265d9695cced0f42844dbb02e5766c4ed185d0a372b2d033b093",
+        "MaxPalevskyWest_LOD2_Emissive.png": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+        "MaxPalevskyWest_LOD2_MaskMap.png": "d825d3b85861c31233792e127ea808dc3ab3741e3096593e1b3162ac49c0bc4f",
+        "MaxPalevskyWest_LOD2_Normal.png": "b6837562f6c3ac96dbe9fff1ffe71d74985ae5a62d027a83327346a0660d98db",
+        "MaxPalevskyWest_LOD2_Win.fbx": "c328c7d3c8015338a895d580072a1f4b31e1f24965f18f2f63141a21b97c8e81",
+        "MaxPalevskyWest_MaskMap.png": "bc87fc2cac2b793f431641b0857e96cbf06f23ba0806a68d344f043c08f371cf",
+        "MaxPalevskyWest_Normal.png": "01c80f0c2cc03481be11f53fb1c449147540bd3614f6661b00bdcd35c0447338",
+        "MaxPalevskyWest_Win.fbx": "2f59955697393a6c9114146ff57573bcbc67efa657098770da2cd01acecc4dd3",
+        "settings.json": "dd399b1821ff8ddb61f3fd2678e7df85e4356d339d2c239ff88d53836db35d45"
+      },
+      "patches": {
+        "MaxPalevskyWest.fbx": {
+          "delta_bytes": 5401,
+          "delta_sha256": "4675a4c383a23a4428b919c0c8cf342268a98998f8ddf091a7869667c6e75a9f",
+          "bytes": 696636
+        },
+        "MaxPalevskyWest_LOD1.fbx": {
+          "delta_bytes": 5269,
+          "delta_sha256": "b54342aed36214d83f184138036e9a67155fc2fb773b0ae9703a5e8c483a4a4a",
+          "bytes": 147052
+        },
+        "MaxPalevskyWest_LOD2.fbx": {
+          "delta_bytes": 5169,
+          "delta_sha256": "899571904ba9a7474179e2d6519c10d7f3effe010ce98768cba81da044f40a3e",
+          "bytes": 36684
+        }
+      },
+      "removed": []
+    },
+    "Chicago/QuadrangleClub": {
+      "base": "QuadrangleClub",
+      "original": {
+        "QuadrangleClub.fbx": "f5d19ae3e2f394f799fe446256050b61f4a751fdfff499b25b1a9c7a0c30781b",
+        "QuadrangleClub_BaseColor.png": "5f787f8f16f430233041fd10722795972e4b7b856f461485cc5cb61dfa56cdc0",
+        "QuadrangleClub_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "QuadrangleClub_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "QuadrangleClub_LOD1.fbx": "5499cac39f95177df0ae650e20804db899115ac04963729da689e2814a028249",
+        "QuadrangleClub_LOD1_Win.fbx": "406c5a9688337d4dfb655dd76a890de2aeb2281c5121548a1ff54b9603331959",
+        "QuadrangleClub_LOD2.fbx": "1f4828cd969a855afa51f848b61897976976508707bb0062c0ef2c73ac0e209d",
+        "QuadrangleClub_LOD2_BaseColor.png": "b1459d90a7fd290073fa493ef08d480a9df2ab9c6d237190bf3115b6f4ebe2f4",
+        "QuadrangleClub_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "QuadrangleClub_LOD2_Emissive.png": "7d19f6850a172d05b17e93d435e071802a07fa14276743aaf6a81ee17ea51c0f",
+        "QuadrangleClub_LOD2_MaskMap.png": "11379dca20c83243ad14d8593dc7c1156ea1d9bd80b17a81f82fc07154b81ba9",
+        "QuadrangleClub_LOD2_Normal.png": "8b3d59cb813869cc2c46d72712859284f52fd07e83140809b85ad1fc65ae01c8",
+        "QuadrangleClub_LOD2_Win.fbx": "d3e3341178653d2e23bcdb248a29ae6a2d3af117bd650ad9210a7196c4618748",
+        "QuadrangleClub_MaskMap.png": "97b262d51b2d612f5132946e637464b385168950b2f4581c025dae33d6c35757",
+        "QuadrangleClub_Normal.png": "d5cff9f019a27b0ad838ad9db24c8052e330b6ffea6f42fb14c48ef8ec81dd07",
+        "QuadrangleClub_Win.fbx": "96eadd6f7c5d645adef619a900923076ceb6f00ff98f875f0d4491144bf8d067",
+        "settings.json": "2f65a58b63e596b1656baa12dc8d1447adbe0a3ab00f8e0add5bec65941b34e6"
+      },
+      "final": {
+        "QuadrangleClub.fbx": "6dc98de89f9649cb19ead8bd9432b103a1ee1fefc1c4476db4aaea6bf18b250a",
+        "QuadrangleClub_BaseColor.png": "5f787f8f16f430233041fd10722795972e4b7b856f461485cc5cb61dfa56cdc0",
+        "QuadrangleClub_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "QuadrangleClub_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "QuadrangleClub_LOD1.fbx": "115698ceb69e1c544ade14a9716c930d1649c5596b57b3bc5a53118065452371",
+        "QuadrangleClub_LOD1_Win.fbx": "406c5a9688337d4dfb655dd76a890de2aeb2281c5121548a1ff54b9603331959",
+        "QuadrangleClub_LOD2.fbx": "fcd353bc0390818927f9fb3350496c10258daaa945f2d9dcdc7172ab293b9c75",
+        "QuadrangleClub_LOD2_BaseColor.png": "b1459d90a7fd290073fa493ef08d480a9df2ab9c6d237190bf3115b6f4ebe2f4",
+        "QuadrangleClub_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "QuadrangleClub_LOD2_Emissive.png": "7d19f6850a172d05b17e93d435e071802a07fa14276743aaf6a81ee17ea51c0f",
+        "QuadrangleClub_LOD2_MaskMap.png": "11379dca20c83243ad14d8593dc7c1156ea1d9bd80b17a81f82fc07154b81ba9",
+        "QuadrangleClub_LOD2_Normal.png": "8b3d59cb813869cc2c46d72712859284f52fd07e83140809b85ad1fc65ae01c8",
+        "QuadrangleClub_LOD2_Win.fbx": "d3e3341178653d2e23bcdb248a29ae6a2d3af117bd650ad9210a7196c4618748",
+        "QuadrangleClub_MaskMap.png": "97b262d51b2d612f5132946e637464b385168950b2f4581c025dae33d6c35757",
+        "QuadrangleClub_Normal.png": "d5cff9f019a27b0ad838ad9db24c8052e330b6ffea6f42fb14c48ef8ec81dd07",
+        "QuadrangleClub_Win.fbx": "96eadd6f7c5d645adef619a900923076ceb6f00ff98f875f0d4491144bf8d067",
+        "settings.json": "2f65a58b63e596b1656baa12dc8d1447adbe0a3ab00f8e0add5bec65941b34e6"
+      },
+      "patches": {
+        "QuadrangleClub.fbx": {
+          "delta_bytes": 8026,
+          "delta_sha256": "5546602fd04211108e0074ac7a6f755307a055c14b6ef3df365b9a1b50612e5e",
+          "bytes": 1094172
+        },
+        "QuadrangleClub_LOD1.fbx": {
+          "delta_bytes": 8001,
+          "delta_sha256": "ef1305a10216b7201959c2296f3642cbf6af2dd7f73429de99ed5ef938f567ec",
+          "bytes": 439004
+        },
+        "QuadrangleClub_LOD2.fbx": {
+          "delta_bytes": 8972,
+          "delta_sha256": "10f53c591164063340566d03ef6928ddee644a4aea86491c2087ccc32b6419ae",
+          "bytes": 55244
+        }
+      },
+      "removed": []
+    },
+    "Chicago/RGGEast": {
+      "base": "RGGEast",
+      "original": {
+        "RGGEast.fbx": "95bfa592ebebce62511331ecc309e96df3f42b7939f53dc865ff9d42b82c610c",
+        "RGGEast_BaseColor.png": "d4cc0bb52d19ba4cf5f644cbcaa95d27325fd122f7d0c30d92908ab13b0a87c1",
+        "RGGEast_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "RGGEast_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "RGGEast_Gra.fbx": "1e04bbc82a8f123cadaf08529c4f66dea947172b66e771af90892d3f5dce69d2",
+        "RGGEast_LOD1.fbx": "fc8bee1ba99ba5b918ee2d019f0499d28978c650e3cf64dc765709e12675ef45",
+        "RGGEast_LOD1_Gra.fbx": "6cb6139c8dc97d42e399931a5a2b9dec5e1a577b7c763e1b08e3931505cd7991",
+        "RGGEast_LOD1_Win.fbx": "3a281ffe9eeac3ca4fe67a7aa1f9e651c8bb0acc47254b4fdd029c42ad1e965f",
+        "RGGEast_LOD2.fbx": "797dba02064113b0bd0ebcecf3fd9ddd491c21f72477d3c954183c5e0e0c3b68",
+        "RGGEast_LOD2_BaseColor.png": "185983a80b8edca34e1753122c4ef854cc817fab2983cdf8359f03e2aa182af0",
+        "RGGEast_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "RGGEast_LOD2_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "RGGEast_LOD2_Gra.fbx": "0a5d2234b20e772638eaa44dba7549e5abe3bfcbd81e7e0d5c25aabdc20cbe6d",
+        "RGGEast_LOD2_MaskMap.png": "678aa826e71752a6dd7787c0ca1b1a1e394c59be4298ea0899fb16179a40de3c",
+        "RGGEast_LOD2_Normal.png": "a49951146d356bf4202b1ea48006664ab3910c9e34bbca356a5e9edb29401663",
+        "RGGEast_LOD2_Win.fbx": "04f37a2d14b36f0430abea26075f61d3a3a67e2bad5ad82dc691c0f35726cb4e",
+        "RGGEast_MaskMap.png": "5133b4bd54440027619dc417a3f862fc1a2c637e46d3f73b2a0fc6e9ab591dad",
+        "RGGEast_Normal.png": "84eced14513a380f2641c510e76b5bf772d090dbf4bfdcd95f8ca82cb059882a",
+        "RGGEast_Win.fbx": "9f9b4c2f13a5dae8e5940a56fa9139871ca1f14aa1da030d534056fe8da26cd9",
+        "settings.json": "e2169f8a1bbb21fac86b2b6f1d10fa8a20ca01d19fee1045c77afca8d5f5ea9f"
+      },
+      "final": {
+        "RGGEast.fbx": "8f0f59d4f7bbe1c0512429c096443c0f5424d65d8a6aec8d64e1581faa90d2b5",
+        "RGGEast_BaseColor.png": "d4cc0bb52d19ba4cf5f644cbcaa95d27325fd122f7d0c30d92908ab13b0a87c1",
+        "RGGEast_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "RGGEast_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "RGGEast_Gra.fbx": "92333c47587c0c38a6e3484a2b31bec08930e41b74117199ff729bb2bcfbfbf3",
+        "RGGEast_LOD1.fbx": "fc8bee1ba99ba5b918ee2d019f0499d28978c650e3cf64dc765709e12675ef45",
+        "RGGEast_LOD1_Gra.fbx": "f3e721436f73efa808c1207ae85b5522945068e4704ce7c2c77bc85bf976f6ed",
+        "RGGEast_LOD1_Win.fbx": "0b62df80834846cc8d496b3271d681c148f09a812f39499381998a465815a0af",
+        "RGGEast_LOD2.fbx": "797dba02064113b0bd0ebcecf3fd9ddd491c21f72477d3c954183c5e0e0c3b68",
+        "RGGEast_LOD2_BaseColor.png": "185983a80b8edca34e1753122c4ef854cc817fab2983cdf8359f03e2aa182af0",
+        "RGGEast_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "RGGEast_LOD2_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "RGGEast_LOD2_Gra.fbx": "9bfd127c1559b73d7138b43cb9326576f10a56940b2627260bcfe735b9b9d57f",
+        "RGGEast_LOD2_MaskMap.png": "678aa826e71752a6dd7787c0ca1b1a1e394c59be4298ea0899fb16179a40de3c",
+        "RGGEast_LOD2_Normal.png": "a49951146d356bf4202b1ea48006664ab3910c9e34bbca356a5e9edb29401663",
+        "RGGEast_LOD2_Win.fbx": "f57d480458d0a34504f28ef73ca64a5e55476776a5d0240de357361fb3404c48",
+        "RGGEast_MaskMap.png": "5133b4bd54440027619dc417a3f862fc1a2c637e46d3f73b2a0fc6e9ab591dad",
+        "RGGEast_Normal.png": "84eced14513a380f2641c510e76b5bf772d090dbf4bfdcd95f8ca82cb059882a",
+        "RGGEast_Win.fbx": "0189491a5e0fe6188bcc278cab7843b7b604647ec2206a8bef63f532ee3005d2",
+        "settings.json": "e2169f8a1bbb21fac86b2b6f1d10fa8a20ca01d19fee1045c77afca8d5f5ea9f"
+      },
+      "patches": {
+        "RGGEast.fbx": {
+          "delta_bytes": 11610,
+          "delta_sha256": "078ed9d07bda4ec6cae9c63617a66b3bdbeef13227751e1e2b56da5b80a8465d",
+          "bytes": 1533676
+        },
+        "RGGEast_Gra.fbx": {
+          "delta_bytes": 42441,
+          "delta_sha256": "9a377e5c4e3c152f9d15e9db98766f957a9c143e3756802ea0d8f8053f6b18da",
+          "bytes": 42428
+        },
+        "RGGEast_LOD1_Gra.fbx": {
+          "delta_bytes": 42441,
+          "delta_sha256": "0bcce1136ba676c7854bafe6ee7482f9e2f0fd74c73c20db56d214784a36a3cc",
+          "bytes": 42428
+        },
+        "RGGEast_LOD1_Win.fbx": {
+          "delta_bytes": 69241,
+          "delta_sha256": "b870ebfb8172933c561a96e1ce5b838d8956fabec3cca8774ccba29190e9b7bd",
+          "bytes": 69228
+        },
+        "RGGEast_LOD2_Gra.fbx": {
+          "delta_bytes": 42489,
+          "delta_sha256": "25871f9a90d00efad8badbfb79d76642482570848987d3e1a9c85dc0ce1fb3a4",
+          "bytes": 42476
+        },
+        "RGGEast_LOD2_Win.fbx": {
+          "delta_bytes": 91993,
+          "delta_sha256": "1521b03c4f045f50ce264241aae8b64cce415052a22c4533d97d767c2fcf6235",
+          "bytes": 91980
+        },
+        "RGGEast_Win.fbx": {
+          "delta_bytes": 69225,
+          "delta_sha256": "ba3da0d0026b40b79788eabd5499fc58f7968f801cfd3a25f34c4ce36cc3b697",
+          "bytes": 69212
+        }
+      },
+      "removed": []
+    },
+    "Chicago/RGGWest": {
+      "base": "RGGWest",
+      "original": {
+        "RGGWest.fbx": "9ba92ed6ceae1148271c01aaa37207f2640aa8f109ffb11d3a7e0c35e32b5b60",
+        "RGGWest_BaseColor.png": "31cd4d81d693fbc658b61053e176a745ad68447846ef99ea6d82de9660a24392",
+        "RGGWest_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "RGGWest_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "RGGWest_Gra.fbx": "b3d651120d9a5e0307169997155abc34d65f3fba20dcecb412bb7d1c8e07dfc0",
+        "RGGWest_LOD1.fbx": "a97c77bc0247b589e797ac1b53dfb7513054ad24f534a790958e9085efda2c70",
+        "RGGWest_LOD1_Gra.fbx": "c630442e977f0957682fc4e1def7319a8b448cfc926aed61fc25a8ad272b3595",
+        "RGGWest_LOD1_Win.fbx": "d28c9db05aec422de12d220654ae2d0fc2224d6b0c129cf8db303fb9eae694fd",
+        "RGGWest_LOD2.fbx": "22dd042134e3e5897fa05ef3208ae74226b1f401ef37889f259cbaa1ff457be1",
+        "RGGWest_LOD2_BaseColor.png": "79e673b20e3db46df85f75d4387f88bea2c01abbf8f430724810ee7e05db4e37",
+        "RGGWest_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "RGGWest_LOD2_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "RGGWest_LOD2_Gra.fbx": "deed53b0ea139cfd7af7d12dfb54127e6ffe21905c2808ac446d18b32e0fdd32",
+        "RGGWest_LOD2_MaskMap.png": "1a685f22dc62abf3d6f6b30b49261942d4f45c90670d47ac68ec04b65b31ec12",
+        "RGGWest_LOD2_Normal.png": "a49951146d356bf4202b1ea48006664ab3910c9e34bbca356a5e9edb29401663",
+        "RGGWest_LOD2_Win.fbx": "3578c4b24d7adb30f00c8e4292a10400ee8adfa7284c293dfdc58ebf9be4290b",
+        "RGGWest_MaskMap.png": "9f993867a4c125d1181928ef0a314aac9d09a9b0be0c40c5de6943814d4f50b9",
+        "RGGWest_Normal.png": "84eced14513a380f2641c510e76b5bf772d090dbf4bfdcd95f8ca82cb059882a",
+        "RGGWest_Win.fbx": "bf817c6f979b1d418403a86f3ac723ced1c003b98b8ee872995ee475b2b95e71",
+        "settings.json": "99151525b1063072811469f9b2d89ca0e63d1da6dc8a4559ba12205851f1a23c"
+      },
+      "final": {
+        "RGGWest.fbx": "9a05a5cf0793a860c10e2213db6cfaab9daf1528449a625a4eb832e0928fb2c2",
+        "RGGWest_BaseColor.png": "31cd4d81d693fbc658b61053e176a745ad68447846ef99ea6d82de9660a24392",
+        "RGGWest_ControlMask.png": "8fc8af1ab29c4ccc3d3447fbb86c5c18cd5da3c39f4ebe5124d95fe31235f4d6",
+        "RGGWest_Emissive.png": "03937270bf28203b87786e0a667bc030f6af2e5b286e28a89196205232946476",
+        "RGGWest_Gra.fbx": "b3d651120d9a5e0307169997155abc34d65f3fba20dcecb412bb7d1c8e07dfc0",
+        "RGGWest_LOD1.fbx": "a97c77bc0247b589e797ac1b53dfb7513054ad24f534a790958e9085efda2c70",
+        "RGGWest_LOD1_Gra.fbx": "c630442e977f0957682fc4e1def7319a8b448cfc926aed61fc25a8ad272b3595",
+        "RGGWest_LOD1_Win.fbx": "d28c9db05aec422de12d220654ae2d0fc2224d6b0c129cf8db303fb9eae694fd",
+        "RGGWest_LOD2.fbx": "22dd042134e3e5897fa05ef3208ae74226b1f401ef37889f259cbaa1ff457be1",
+        "RGGWest_LOD2_BaseColor.png": "79e673b20e3db46df85f75d4387f88bea2c01abbf8f430724810ee7e05db4e37",
+        "RGGWest_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "RGGWest_LOD2_Emissive.png": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+        "RGGWest_LOD2_Gra.fbx": "deed53b0ea139cfd7af7d12dfb54127e6ffe21905c2808ac446d18b32e0fdd32",
+        "RGGWest_LOD2_MaskMap.png": "1a685f22dc62abf3d6f6b30b49261942d4f45c90670d47ac68ec04b65b31ec12",
+        "RGGWest_LOD2_Normal.png": "a49951146d356bf4202b1ea48006664ab3910c9e34bbca356a5e9edb29401663",
+        "RGGWest_LOD2_Win.fbx": "3578c4b24d7adb30f00c8e4292a10400ee8adfa7284c293dfdc58ebf9be4290b",
+        "RGGWest_MaskMap.png": "9f993867a4c125d1181928ef0a314aac9d09a9b0be0c40c5de6943814d4f50b9",
+        "RGGWest_Normal.png": "84eced14513a380f2641c510e76b5bf772d090dbf4bfdcd95f8ca82cb059882a",
+        "RGGWest_Win.fbx": "bf817c6f979b1d418403a86f3ac723ced1c003b98b8ee872995ee475b2b95e71",
+        "settings.json": "99151525b1063072811469f9b2d89ca0e63d1da6dc8a4559ba12205851f1a23c"
+      },
+      "patches": {
+        "RGGWest.fbx": {
+          "delta_bytes": 9581,
+          "delta_sha256": "90bd139bcb519f62b51f8225f102a0b05a3664307808a579bffaf93feec69725",
+          "bytes": 865500
+        }
+      },
+      "removed": []
+    }
+  }
+}
