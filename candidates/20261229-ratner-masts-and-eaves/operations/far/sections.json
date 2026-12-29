@@ -1,0 +1,91 @@
+{
+ "assignments": {
+  "screen": 4,
+  "wave": 24,
+  "ends": 28,
+  "edges": 60,
+  "west": 4,
+  "core": 56,
+  "cap": 26,
+  "sole": 26,
+  "red": 24,
+  "utility": 26,
+  "awning": 16,
+  "doors": 46,
+  "masts": 60,
+  "stays": 80,
+  "props": 20
+ },
+ "sheets": {
+  "same": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "largest": []
+  },
+  "opposed": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "largest": []
+  }
+ },
+ "foot": [
+  {
+   "projected_separation_m": 0.001,
+   "groups": 4,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  },
+  {
+   "projected_separation_m": 0.055,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  }
+ ],
+ "screen": {
+  "probe_edges": 20,
+  "return_edges": 83,
+  "both_perimeter": 2,
+  "interior": 18,
+  "interior_over_1mm": 18,
+  "deep": 18,
+  "worst": 2.200000305177933
+ },
+ "back": {
+  "0": {
+   "total": 0,
+   "parts": {}
+  },
+  "1": {
+   "total": 101,
+   "parts": {}
+  }
+ },
+ "window": {
+  "before": 579,
+  "after": 502,
+  "removed": 579,
+  "added": 502,
+  "before_topology": {
+   "open_edges": 547,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 462,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "ccbd12cfc741b41b769eae03cf1ccb21467e3b476427ddea32cb1bdfc98a1150",
+  "after_sha": "99b9731c2f479822af74684dd98ee90354cac80b4a76ce9145d794520fef24c3",
+  "delta_bytes": -2480
+ }
+}

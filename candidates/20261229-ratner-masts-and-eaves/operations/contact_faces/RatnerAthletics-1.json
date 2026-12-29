@@ -1,0 +1,56 @@
+{
+ "export": {
+  "before": 5242,
+  "after": 5242,
+  "removed": 1,
+  "added": 1,
+  "before_topology": {
+   "open_edges": 992,
+   "multiple_owners": 26,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 992,
+   "multiple_owners": 26,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "a928855c069e7ae92ff0b8d5524b9d4b9995bb309a5cee2d827e86dd58a01c01",
+  "after_sha": "bfc13768f8d28a8e773fcd9ce55d184b454771517521bf29e6f4a5f1df894c55",
+  "delta_bytes": 112
+ },
+ "rejected": [],
+ "accepted": [
+  {
+   "remove": [
+    2800
+   ],
+   "loss": 2.841025267451768e-17,
+   "projected": 8.508995292247919,
+   "redundant": 4.753468836327102e-06,
+   "residual": 0.0,
+   "delta": 0,
+   "ids": [
+    2800,
+    4667
+   ],
+   "axis": 0,
+   "slab_m": 2.000000000279556e-05,
+   "children": [
+    [
+     2800,
+     5241,
+     5242
+    ]
+   ]
+  }
+ ],
+ "scope": "same normal and opaque body only",
+ "prior_same_pairs": 1,
+ "max_union_error": 2.841025267451768e-17,
+ "summed_union_error": 2.841025267451768e-17,
+ "projected_removed": 4.753468836327102e-06
+}
