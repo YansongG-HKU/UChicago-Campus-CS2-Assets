@@ -1,0 +1,90 @@
+{
+ "export": {
+  "before": 17938,
+  "after": 17938,
+  "removed": 4,
+  "added": 4,
+  "before_topology": {
+   "open_edges": 11016,
+   "multiple_owners": 174,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 3
+  },
+  "after_topology": {
+   "open_edges": 11016,
+   "multiple_owners": 174,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 3
+  },
+  "before_sha": "4f9b6d6709fd04c41f70dbfd3b1c1fcc402b454905a9d2eb34a2adbf2e8e69ec",
+  "after_sha": "5e5740cd58809ac9982261cab3a07905543a73db710099cf13e3c10e2348d58b",
+  "delta_bytes": 32
+ },
+ "rejected": [],
+ "accepted": [
+  {
+   "remove": [
+    6266,
+    14159,
+    6932,
+    14637
+   ],
+   "loss": 0.0,
+   "projected": 221.62500164508833,
+   "redundant": 3.6450033473975054,
+   "residual": 0.0,
+   "delta": 0,
+   "affine": [
+    {
+     "affine": [
+      6266,
+      14159
+     ],
+     "source": 6266
+    },
+    {
+     "affine": [
+      6932,
+      14637
+     ],
+     "source": 6932
+    }
+   ],
+   "max_uv_fit": 5.551115123125783e-17,
+   "slab_m": 2.1404681941118402e-05,
+   "axis": 2,
+   "ids": [
+    6266,
+    6932,
+    7106,
+    14159,
+    14637,
+    14745
+   ],
+   "order": [
+    7106,
+    6266,
+    6932
+   ],
+   "children": [
+    [
+     6266,
+     17934,
+     17936
+    ],
+    [
+     6932,
+     17936,
+     17938
+    ]
+   ]
+  }
+ ],
+ "scope": "same normal and opaque body only",
+ "prior_same_pairs": 5,
+ "max_union_error": 0.0,
+ "summed_union_error": 0.0,
+ "projected_removed": 3.6450033473975054
+}
