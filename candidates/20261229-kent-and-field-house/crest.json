@@ -1,0 +1,78 @@
+{
+ "x_abs_m": [
+  55.55,
+  55.8,
+  501
+ ],
+ "y_m": [
+  -0.1,
+  0.1,
+  81
+ ],
+ "reference_crest_m": "21.76 - abs(y)",
+ "threshold_m": 0.0005,
+ "before": [
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 9639,
+   "minimum_m": 13.800000190734863,
+   "high_m": 21.799996852874756,
+   "wrong_face": 0,
+   "west_under": 4779,
+   "east_under": 4860
+  },
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 9720,
+   "minimum_m": 13.800000190734863,
+   "high_m": 21.799996852874756,
+   "wrong_face": 0,
+   "west_under": 4860,
+   "east_under": 4860
+  },
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 37341,
+   "minimum_m": 0.0,
+   "high_m": 21.799996852874756,
+   "wrong_face": 9720,
+   "west_under": 18711,
+   "east_under": 18630
+  }
+ ],
+ "after": [
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 0,
+   "minimum_m": 21.659992456436157,
+   "high_m": 21.799996852874756,
+   "wrong_face": 0,
+   "west_under": 0,
+   "east_under": 0
+  },
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 0,
+   "minimum_m": 21.659992456436157,
+   "high_m": 21.799996852874756,
+   "wrong_face": 0,
+   "west_under": 0,
+   "east_under": 0
+  },
+  {
+   "samples": 81162,
+   "missing": 0,
+   "below_crest": 0,
+   "minimum_m": 21.659992456436157,
+   "high_m": 21.799996852874756,
+   "wrong_face": 0,
+   "west_under": 0,
+   "east_under": 0
+  }
+ ]
+}

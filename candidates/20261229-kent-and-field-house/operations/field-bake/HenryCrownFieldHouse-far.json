@@ -1,0 +1,244 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 5.5343,
+  "charts": 323,
+  "gutter_px": 5,
+  "occupied_height": 1024,
+  "texels_min": 8,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 8,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "moved": 0,
+  "minimum_texels": 8,
+  "live": 520970
+ },
+ "nearest": 419,
+ "projection": {
+  "base": {
+   "samples": 2997,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    6e-06,
+    9e-06
+   ]
+  },
+  "columns": {
+   "samples": 4256,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    0.112
+   ]
+  },
+  "course": {
+   "samples": 4960,
+   "fallback": 36,
+   "m_p50_90_99": [
+    0.028861,
+    0.053567,
+    0.263762
+   ]
+  },
+  "edge": {
+   "samples": 4420,
+   "fallback": 172,
+   "m_p50_90_99": [
+    0.011565,
+    0.07175,
+    0.106766
+   ]
+  },
+  "ends": {
+   "samples": 36336,
+   "fallback": 15817,
+   "m_p50_90_99": [
+    2e-06,
+    3e-06,
+    0.088763
+   ]
+  },
+  "front": {
+   "samples": 140946,
+   "fallback": 8,
+   "m_p50_90_99": [
+    2e-06,
+    0.383001,
+    0.726793
+   ]
+  },
+  "hood": {
+   "samples": 4988,
+   "fallback": 120,
+   "m_p50_90_99": [
+    4e-06,
+    0.067576,
+    0.079865
+   ]
+  },
+  "ledge": {
+   "samples": 2832,
+   "fallback": 92,
+   "m_p50_90_99": [
+    6e-06,
+    0.085038,
+    0.134762
+   ]
+  },
+  "long": {
+   "samples": 209532,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    0.382999,
+    0.383003
+   ]
+  },
+  "parapet": {
+   "samples": 4464,
+   "fallback": 15,
+   "m_p50_90_99": [
+    3e-06,
+    0.002005,
+    0.348004
+   ]
+  },
+  "ridge": {
+   "samples": 4944,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    7e-06,
+    1.1e-05
+   ]
+  },
+  "roof": {
+   "samples": 76992,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    3e-06,
+    0.14473
+   ]
+  },
+  "sill": {
+   "samples": 368,
+   "fallback": 88,
+   "m_p50_90_99": [
+    0.080862,
+    0.169529,
+    0.240002
+   ]
+  },
+  "steps": {
+   "samples": 2872,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    7e-06,
+    7e-06
+   ]
+  },
+  "under": {
+   "samples": 6123,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    0.470003
+   ]
+  },
+  "vent": {
+   "samples": 13940,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    4e-06,
+    0.077504
+   ]
+  }
+ },
+ "body": {
+  "before": 118,
+  "after": 498,
+  "before_topology": {
+   "open_edges": 8,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 248,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "493cfacbaa17958e16cdb4d759f70cd326b2fd29fed8d5511692cfc5dd550c16",
+  "after_sha": "9b3ae76d06b8564aecb5f26fbe2895fb640be57cbf47755d18bcbef6a6b705e6",
+  "delta_bytes": 15376
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "8fd4f205e77ce9b27afaa78a94c7644fea2d4e7ed54e1bb70c05532b90117630",
+   "bytes": 476614,
+   "delta": 414541
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 0
+  },
+  "MaskMap": {
+   "sha": "27444680014be1d6a81931283171e57b961b4255e9078376fd0ca2363cb6e814",
+   "bytes": 15728,
+   "delta": 10006
+  },
+  "Normal": {
+   "sha": "aa6dde251b7ae37a112d9533b05196657ca6344c4987595c17712270bee5d40c",
+   "bytes": 115453,
+   "delta": 108213
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": -157
+  }
+ },
+ "filter": {
+  "strata": 16,
+  "seed": 41385,
+  "space": "linear sRGB",
+  "normal": "rotated unit vectors"
+ }
+}
