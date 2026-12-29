@@ -1,0 +1,156 @@
+{
+ "extremes": {
+  "-1": {
+   "donor": 254,
+   "low": [
+    -21.690000534057617,
+    -6.089999198913574,
+    4.496
+   ],
+   "high": [
+    -21.40999984741211,
+    -6.0099968910217285,
+    21.470001220703125
+   ],
+   "profile": [
+    [
+     -21.690000534057617,
+     -6.089999198913574
+    ],
+    [
+     -21.690000534057617,
+     -6.0099968910217285
+    ],
+    [
+     -21.40999984741211,
+     -6.049998044967651
+    ]
+   ]
+  },
+  "1": {
+   "donor": 253,
+   "low": [
+    21.40999984741211,
+    -6.089999198913574,
+    4.496
+   ],
+   "high": [
+    21.690000534057617,
+    -6.0099968910217285,
+    21.470001220703125
+   ],
+   "profile": [
+    [
+     21.690000534057617,
+     -6.089999198913574
+    ],
+    [
+     21.690000534057617,
+     -6.0099968910217285
+    ],
+    [
+     21.40999984741211,
+     -6.049998044967651
+    ]
+   ]
+  }
+ },
+ "join": [
+  0,
+  4,
+  8,
+  9
+ ],
+ "chart_lower": 430.81081081081084,
+ "channels": {
+  "BaseColor": {
+   "color": [
+    187,
+    194,
+    195,
+    255
+   ],
+   "bytes": 46059,
+   "modified": 14534
+  },
+  "MaskMap": {
+   "color": [
+    0,
+    0,
+    0,
+    40
+   ],
+   "bytes": 12035,
+   "modified": 12676
+  },
+  "Normal": {
+   "color": [
+    128,
+    128,
+    255
+   ],
+   "bytes": 6240,
+   "modified": 28
+  },
+  "Emissive": {
+   "color": [
+    0,
+    0,
+    0,
+    255
+   ],
+   "bytes": 11616,
+   "modified": 12676
+  }
+ },
+ "glass_test": {
+  "probe_edges": 4,
+  "return_edges": 5,
+  "both_perimeter": 4,
+  "interior": 0,
+  "interior_over_1mm": 0,
+  "deep": 0,
+  "worst": 1.3535153959860125e-05
+ },
+ "contact": [
+  {
+   "projected_separation_m": 0.001,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  },
+  {
+   "projected_separation_m": 0.055,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  }
+ ],
+ "export": {
+  "before": 486,
+  "after": 500,
+  "removed": 4,
+  "added": 18,
+  "before_topology": {
+   "open_edges": 259,
+   "multiple_owners": 1,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 266,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "257a40e19c5687082f0d165ae180d8e4262a8daea06a7ce04c5b8127302de56e",
+  "after_sha": "dcd410ded0ad5ebc485e77b3755dae9e73038ee3d48c14f48159ba38746779aa",
+  "delta_bytes": 800
+ }
+}
