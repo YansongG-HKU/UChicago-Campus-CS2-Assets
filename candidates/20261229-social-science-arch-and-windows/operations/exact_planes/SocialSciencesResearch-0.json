@@ -1,0 +1,134 @@
+{
+ "export": {
+  "before": 89442,
+  "after": 89444,
+  "removed": 7,
+  "added": 9,
+  "before_topology": {
+   "open_edges": 2116,
+   "multiple_owners": 1322,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 2123,
+   "multiple_owners": 1323,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "b9c0a3baa03f07868c35372a0064bef1f606353410158e4622b5f0aade27fdd1",
+  "after_sha": "0b4ee45f26ec111d8eea5ca3bf9ffda4f0f5bc9a9705c1570c50a24a60d9be90",
+  "delta_bytes": 544
+ },
+ "rejected": [],
+ "accepted": [
+  {
+   "remove": [
+    9503,
+    43229,
+    67937,
+    43486,
+    67938
+   ],
+   "loss": 0.0,
+   "projected": 28.428090844474355,
+   "redundant": 0.01712518310523592,
+   "residual": 0.0,
+   "delta": 0,
+   "affine": [
+    {
+     "affine": [
+      9503,
+      43229
+     ],
+     "source": 9503
+    },
+    {
+     "affine": [
+      67937,
+      43486,
+      67938
+     ],
+     "source": 67937
+    }
+   ],
+   "max_uv_fit": 0.0,
+   "slab_m": 3.9985901657841663e-07,
+   "axis": 1,
+   "ids": [
+    2,
+    9503,
+    43229,
+    43486,
+    67937,
+    67938
+   ],
+   "order": [
+    2,
+    9503,
+    67937
+   ],
+   "children": [
+    [
+     9503,
+     89435,
+     89437
+    ],
+    [
+     67937,
+     89437,
+     89440
+    ]
+   ]
+  },
+  {
+   "remove": [
+    9507,
+    43232
+   ],
+   "loss": 0.0,
+   "projected": 28.362473589101683,
+   "redundant": 0.017125254631537246,
+   "residual": 0.0,
+   "delta": 2,
+   "affine": [
+    {
+     "affine": [
+      9507,
+      43232
+     ],
+     "source": 9507
+    }
+   ],
+   "max_uv_fit": 0.0,
+   "slab_m": 1.5815031626425634e-05,
+   "axis": 1,
+   "ids": [
+    9507,
+    31351,
+    43232,
+    67929,
+    67930
+   ],
+   "order": [
+    31351,
+    67929,
+    9507
+   ],
+   "children": [
+    [
+     9507,
+     89440,
+     89444
+    ]
+   ]
+  }
+ ],
+ "scope": "same normal and opaque body only",
+ "prior_same_pairs": 12,
+ "max_union_error": 0.0,
+ "summed_union_error": 0.0,
+ "projected_removed": 0.034250437736773165
+}

@@ -1,0 +1,208 @@
+{
+ "retired": {
+  "retired": {
+   "ceiling": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "dormers": [
+    14,
+    15,
+    30,
+    31,
+    46,
+    47,
+    62,
+    63,
+    78,
+    79,
+    94,
+    95,
+    110,
+    111,
+    126,
+    127,
+    142,
+    143,
+    158,
+    159
+   ],
+   "arms": [
+    1,
+    7,
+    13,
+    19
+   ]
+  },
+  "front": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "back": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "count": 496,
+ "combined": 926,
+ "changes": {
+  "before": 428,
+  "after": 430,
+  "removed": 77,
+  "added": 79,
+  "before_topology": {
+   "open_edges": 676,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 678,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "0e40d728f155ac3984918e4596c13f5da3b008f2399db532e015fca993fbe085",
+  "after_sha": "1fa87dda54f51c766e4c0b734522fe793be3125984a2895c36bcc1939c684afa",
+  "delta_bytes": 224
+ },
+ "sections": {
+  "sole": 6,
+  "verticals": 16,
+  "hips": 20,
+  "vault": 16,
+  "rim": 30,
+  "flue": 20,
+  "apron": 2,
+  "course": 12,
+  "dormers": 140,
+  "entry": 36,
+  "arms": 20,
+  "columns": 84,
+  "fronton": 16,
+  "base": 18,
+  "hood": 60
+ },
+ "geometry": {
+  "open_edges": 144,
+  "multiple_owners": 0,
+  "wrong_pair": 0,
+  "repeated_triangles": 0,
+  "collapsed_edges": 0
+ },
+ "crossings": {
+  "probe_edges": 6,
+  "return_edges": 0,
+  "both_perimeter": 6,
+  "interior": 0,
+  "interior_over_1mm": 0,
+  "deep": 0,
+  "worst": 1.043055293799798e-06
+ },
+ "support": {
+  "samples": 1720,
+  "total_m2": 1073.085,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 1073.085
+ },
+ "cl": [
+  {
+   "projected_separation_m": 0.001,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  },
+  {
+   "projected_separation_m": 0.055,
+   "groups": 1,
+   "above": 0,
+   "high_big": 0,
+   "high_summed_m2": 0.0,
+   "largest": []
+  }
+ ],
+ "planes": {
+  "same": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "largest": []
+  },
+  "opposed": {
+   "count": 0,
+   "pairwise_m2": 0,
+   "largest": []
+  }
+ },
+ "back_pixels": 2,
+ "back_faces": [
+  0,
+  108
+ ]
+}

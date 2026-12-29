@@ -1,0 +1,134 @@
+{
+ "export": {
+  "before": 18950,
+  "after": 18952,
+  "removed": 7,
+  "added": 9,
+  "before_topology": {
+   "open_edges": 1904,
+   "multiple_owners": 21,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1911,
+   "multiple_owners": 22,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "06ac29d5919cfbf559312d964fe1065564559d2c9d57f699a94822feaa3fe179",
+  "after_sha": "255a93f67993515b727d9243fcd274bd3453032701768919f22348451124b193",
+  "delta_bytes": 384
+ },
+ "rejected": [],
+ "accepted": [
+  {
+   "remove": [
+    2423,
+    9309,
+    14257,
+    9566,
+    14258
+   ],
+   "loss": 0.0,
+   "projected": 28.428090844474355,
+   "redundant": 0.01712518310523592,
+   "residual": 0.0,
+   "delta": 0,
+   "affine": [
+    {
+     "affine": [
+      2423,
+      9309
+     ],
+     "source": 2423
+    },
+    {
+     "affine": [
+      14257,
+      9566,
+      14258
+     ],
+     "source": 14257
+    }
+   ],
+   "max_uv_fit": 0.0,
+   "slab_m": 3.9985901657841663e-07,
+   "axis": 1,
+   "ids": [
+    2,
+    2423,
+    9309,
+    9566,
+    14257,
+    14258
+   ],
+   "order": [
+    2,
+    2423,
+    14257
+   ],
+   "children": [
+    [
+     2423,
+     18943,
+     18945
+    ],
+    [
+     14257,
+     18945,
+     18948
+    ]
+   ]
+  },
+  {
+   "remove": [
+    2427,
+    9312
+   ],
+   "loss": 0.0,
+   "projected": 28.362473589101683,
+   "redundant": 0.017125254631537246,
+   "residual": 0.0,
+   "delta": 2,
+   "affine": [
+    {
+     "affine": [
+      2427,
+      9312
+     ],
+     "source": 2427
+    }
+   ],
+   "max_uv_fit": 0.0,
+   "slab_m": 1.5815031626425634e-05,
+   "axis": 1,
+   "ids": [
+    2427,
+    6368,
+    9312,
+    14249,
+    14250
+   ],
+   "order": [
+    6368,
+    14249,
+    2427
+   ],
+   "children": [
+    [
+     2427,
+     18948,
+     18952
+    ]
+   ]
+  }
+ ],
+ "scope": "same normal and opaque body only",
+ "prior_same_pairs": 12,
+ "max_union_error": 0.0,
+ "summed_union_error": 0.0,
+ "projected_removed": 0.034250437736773165
+}
