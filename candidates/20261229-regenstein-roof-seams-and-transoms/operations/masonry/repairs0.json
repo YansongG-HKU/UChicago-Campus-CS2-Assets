@@ -1,0 +1,114 @@
+{
+ "window": {
+  "inset_mm": 0.18000000000000002,
+  "before": 4640,
+  "after": 4640,
+  "removed": 4640,
+  "added": 4640,
+  "before_topology": {
+   "open_edges": 9262,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 9262,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "db1ed9655606823d2356d6b4e20b94a4a94b2f4417d1979e5ccd2a4b299b0f02",
+  "after_sha": "caf4960730cf1e81242fd1b9404947a5d0e5f41e42dda8f014dfe71acc16cb8a",
+  "delta_bytes": 288
+ },
+ "body": {
+  "before": 47889,
+  "after": 52972,
+  "removed": 47889,
+  "added": 52972,
+  "before_topology": {
+   "open_edges": 32557,
+   "multiple_owners": 19,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 42702,
+   "multiple_owners": 21,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "11e631b8cbea553ed731256bd179b4305c5f76fdbddfba0add0a01e13afc5b5b",
+  "after_sha": "fc9c12044daca07a1e157cdac22c613bcc3ec67c9308ea6d4e0d27a7a3e9f443",
+  "delta_bytes": -10848
+ },
+ "corrections": {
+  "joins": {
+   "sequences": {
+    "4": 595,
+    "3": 1197,
+    "2": 2064,
+    "5": 202
+   },
+   "merged": 22218,
+   "new": 8116,
+   "net": -14102,
+   "max_xy_error_m": 1.0699447265949402e-05,
+   "max_join_height": 6.220019817352295
+  },
+  "registered": {
+   "points": 19379,
+   "peak_mm": 0.040049991629747886
+  },
+  "seated": {
+   "fitted": 2339,
+   "peak_mm": 0.04278511656311372
+  },
+  "notes": [
+   {
+    "z": 25.8,
+    "source": 240,
+    "final": 242,
+    "old": 99.24007074999956,
+    "after": 100.547817873251
+   },
+   {
+    "z": 28.0,
+    "source": 497,
+    "final": 513,
+    "old": 168.04675475000136,
+    "after": 171.44432763640134
+   },
+   {
+    "z": 30.2,
+    "source": 120,
+    "final": 130,
+    "old": 51.336048499999606,
+    "after": 51.986049785501336
+   },
+   {
+    "z": 17.3,
+    "source": 60,
+    "final": 60,
+    "old": 24.74205549999995,
+    "after": 25.07387862100009
+   }
+  ],
+  "panels": {
+   "0.06": 1170,
+   "1.29": 215,
+   "2.09": 7,
+   "4.91": 51,
+   "3.62": 15,
+   "corners": 362
+  },
+  "floor": 859,
+  "foot": 1990,
+  "covers": 19087,
+  "trimmed": 21289
+ }
+}
