@@ -1,0 +1,1630 @@
+{
+ "Chicago/AlumniHouse": {
+  "front-2": {
+   "count": 9523,
+   "large": 4089,
+   "peak": 87,
+   "mae": 0.942247,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 2468,
+   "darker_region": 0,
+   "changed_region": 3827,
+   "96": {
+    "before": {
+     "mae": 6.36804,
+     "q95": 33.436,
+     "ssim_luma": 0.822042
+    },
+    "after": {
+     "mae": 5.6582,
+     "q95": 27.351,
+     "ssim_luma": 0.83246
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 7.23869,
+     "q95": 37.686,
+     "ssim_luma": 0.771326
+    },
+    "after": {
+     "mae": 6.54597,
+     "q95": 34.31,
+     "ssim_luma": 0.780292
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 7.73495,
+     "q95": 40.718,
+     "ssim_luma": 0.745996
+    },
+    "after": {
+     "mae": 7.05871,
+     "q95": 37.29,
+     "ssim_luma": 0.752828
+    }
+   }
+  },
+  "flank-2": {
+   "count": 3287,
+   "large": 104,
+   "peak": 108,
+   "mae": 0.091953,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 63,
+   "darker_region": 0,
+   "changed_region": 68
+  },
+  "front-diffuse-2": {
+   "count": 9738,
+   "large": 4160,
+   "peak": 93,
+   "mae": 0.959973,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 2472,
+   "darker_region": 0,
+   "changed_region": 3893
+  }
+ },
+ "Chicago/BillingsHospital": {
+  "rear-2": {
+   "count": 25527,
+   "large": 7329,
+   "peak": 188,
+   "mae": 2.28323,
+   "light": 88,
+   "dark": 0,
+   "brighter_region": 5395,
+   "darker_region": 1,
+   "changed_region": 6537,
+   "96": {
+    "before": {
+     "mae": 4.41297,
+     "q95": 26.17,
+     "ssim_luma": 0.938109
+    },
+    "after": {
+     "mae": 2.63295,
+     "q95": 9.254,
+     "ssim_luma": 0.968953
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 4.94779,
+     "q95": 27.885,
+     "ssim_luma": 0.926834
+    },
+    "after": {
+     "mae": 3.18419,
+     "q95": 12.302,
+     "ssim_luma": 0.955508
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 5.34776,
+     "q95": 29.598,
+     "ssim_luma": 0.909702
+    },
+    "after": {
+     "mae": 3.59115,
+     "q95": 14.803,
+     "ssim_luma": 0.937529
+    }
+   }
+  },
+  "front-2": {
+   "count": 15047,
+   "large": 3965,
+   "peak": 191,
+   "mae": 2.530532,
+   "light": 1043,
+   "dark": 0,
+   "brighter_region": 3743,
+   "darker_region": 0,
+   "changed_region": 3808
+  },
+  "side-2": {
+   "count": 23243,
+   "large": 5387,
+   "peak": 189,
+   "mae": 2.895242,
+   "light": 1712,
+   "dark": 0,
+   "brighter_region": 1903,
+   "darker_region": 1,
+   "changed_region": 1934
+  },
+  "rear-diffuse-2": {
+   "count": 26011,
+   "large": 7485,
+   "peak": 188,
+   "mae": 2.327304,
+   "light": 77,
+   "dark": 0,
+   "brighter_region": 5495,
+   "darker_region": 2,
+   "changed_region": 6717
+  }
+ },
+ "Chicago/BoothHarperCenter": {
+  "flank-2": {
+   "count": 1067,
+   "large": 315,
+   "peak": 189,
+   "mae": 0.130292,
+   "light": 33,
+   "dark": 0,
+   "brighter_region": 161,
+   "darker_region": 0,
+   "changed_region": 182,
+   "96": {
+    "before": {
+     "mae": 1.77287,
+     "q95": 12.899,
+     "ssim_luma": 0.973907
+    },
+    "after": {
+     "mae": 1.67405,
+     "q95": 12.82,
+     "ssim_luma": 0.979011
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.93513,
+     "q95": 14.69,
+     "ssim_luma": 0.966223
+    },
+    "after": {
+     "mae": 1.83471,
+     "q95": 14.551,
+     "ssim_luma": 0.969345
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.04596,
+     "q95": 15.762,
+     "ssim_luma": 0.956742
+    },
+    "after": {
+     "mae": 1.93725,
+     "q95": 15.53,
+     "ssim_luma": 0.959179
+    }
+   }
+  },
+  "front-2": {
+   "count": 593,
+   "large": 268,
+   "peak": 187,
+   "mae": 0.140216,
+   "light": 27,
+   "dark": 0,
+   "brighter_region": 140,
+   "darker_region": 0,
+   "changed_region": 146
+  },
+  "flank-diffuse-2": {
+   "count": 996,
+   "large": 311,
+   "peak": 190,
+   "mae": 0.128706,
+   "light": 33,
+   "dark": 0,
+   "brighter_region": 161,
+   "darker_region": 0,
+   "changed_region": 182
+  }
+ },
+ "Chicago/CampusNorthResidential": {
+  "rear-2": {
+   "count": 1933,
+   "large": 438,
+   "peak": 88,
+   "mae": 0.122797,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 194,
+   "darker_region": 0,
+   "changed_region": 256,
+   "96": {
+    "before": {
+     "mae": 2.43298,
+     "q95": 15.202,
+     "ssim_luma": 0.957597
+    },
+    "after": {
+     "mae": 2.39065,
+     "q95": 14.837,
+     "ssim_luma": 0.958047
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.8907,
+     "q95": 18.674,
+     "ssim_luma": 0.94908
+    },
+    "after": {
+     "mae": 2.85591,
+     "q95": 18.207,
+     "ssim_luma": 0.949607
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 3.20661,
+     "q95": 20.362,
+     "ssim_luma": 0.944103
+    },
+    "after": {
+     "mae": 3.17556,
+     "q95": 20.088,
+     "ssim_luma": 0.944331
+    }
+   }
+  },
+  "roof-2": {
+   "count": 632,
+   "large": 109,
+   "peak": 116,
+   "mae": 0.041964,
+   "light": 6,
+   "dark": 0,
+   "brighter_region": 66,
+   "darker_region": 0,
+   "changed_region": 32
+  },
+  "rear-diffuse-2": {
+   "count": 1989,
+   "large": 450,
+   "peak": 88,
+   "mae": 0.124937,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 226,
+   "darker_region": 0,
+   "changed_region": 257
+  }
+ },
+ "Chicago/CatheyDining": {
+  "rear-2": {
+   "count": 2932,
+   "large": 1040,
+   "peak": 112,
+   "mae": 0.295175,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 339,
+   "darker_region": 0,
+   "changed_region": 482,
+   "96": {
+    "before": {
+     "mae": 1.02616,
+     "q95": 0.446,
+     "ssim_luma": 0.98048
+    },
+    "after": {
+     "mae": 0.75516,
+     "q95": 0.115,
+     "ssim_luma": 0.989602
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.04578,
+     "q95": 0.325,
+     "ssim_luma": 0.982488
+    },
+    "after": {
+     "mae": 0.77333,
+     "q95": 0.127,
+     "ssim_luma": 0.990472
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.06388,
+     "q95": 0.335,
+     "ssim_luma": 0.983121
+    },
+    "after": {
+     "mae": 0.78762,
+     "q95": 0.169,
+     "ssim_luma": 0.990423
+    }
+   }
+  },
+  "front-2": {
+   "count": 4451,
+   "large": 389,
+   "peak": 78,
+   "mae": 0.127381,
+   "light": 1,
+   "dark": 0,
+   "brighter_region": 181,
+   "darker_region": 0,
+   "changed_region": 216
+  },
+  "rear-diffuse-2": {
+   "count": 2937,
+   "large": 1049,
+   "peak": 112,
+   "mae": 0.296085,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 337,
+   "darker_region": 0,
+   "changed_region": 487
+  }
+ },
+ "Chicago/ChicagoLyingIn": {
+  "rear-2": {
+   "count": 33993,
+   "large": 18767,
+   "peak": 141,
+   "mae": 4.987383,
+   "light": 35,
+   "dark": 0,
+   "brighter_region": 14774,
+   "darker_region": 1,
+   "changed_region": 18180,
+   "96": {
+    "before": {
+     "mae": 6.12631,
+     "q95": 35.396,
+     "ssim_luma": 0.913439
+    },
+    "after": {
+     "mae": 2.01905,
+     "q95": 8.346,
+     "ssim_luma": 0.974931
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 6.53568,
+     "q95": 37.479,
+     "ssim_luma": 0.901921
+    },
+    "after": {
+     "mae": 2.4331,
+     "q95": 10.728,
+     "ssim_luma": 0.963126
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 6.87991,
+     "q95": 38.392,
+     "ssim_luma": 0.89083
+    },
+    "after": {
+     "mae": 2.8298,
+     "q95": 13.242,
+     "ssim_luma": 0.94932
+    }
+   }
+  },
+  "roof-2": {
+   "count": 9481,
+   "large": 4185,
+   "peak": 156,
+   "mae": 1.375794,
+   "light": 300,
+   "dark": 0,
+   "brighter_region": 1480,
+   "darker_region": 1,
+   "changed_region": 3240
+  },
+  "front-2": {
+   "count": 5002,
+   "large": 986,
+   "peak": 190,
+   "mae": 0.898236,
+   "light": 580,
+   "dark": 0,
+   "brighter_region": 862,
+   "darker_region": 1,
+   "changed_region": 871
+  },
+  "rear-diffuse-2": {
+   "count": 34432,
+   "large": 18949,
+   "peak": 141,
+   "mae": 5.04825,
+   "light": 34,
+   "dark": 0,
+   "brighter_region": 14622,
+   "darker_region": 1,
+   "changed_region": 18239
+  }
+ },
+ "Chicago/ClassicsBuilding": {
+  "front-2": {
+   "count": 4686,
+   "large": 1255,
+   "peak": 183,
+   "mae": 0.389906,
+   "light": 11,
+   "dark": 0,
+   "brighter_region": 1007,
+   "darker_region": 0,
+   "changed_region": 1143,
+   "96": {
+    "before": {
+     "mae": 4.90235,
+     "q95": 21.537,
+     "ssim_luma": 0.923387
+    },
+    "after": {
+     "mae": 4.60275,
+     "q95": 20.629,
+     "ssim_luma": 0.92742
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 5.87119,
+     "q95": 27.577,
+     "ssim_luma": 0.862417
+    },
+    "after": {
+     "mae": 5.57716,
+     "q95": 26.245,
+     "ssim_luma": 0.86541
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 6.50016,
+     "q95": 31.338,
+     "ssim_luma": 0.805556
+    },
+    "after": {
+     "mae": 6.20958,
+     "q95": 30.032,
+     "ssim_luma": 0.807771
+    }
+   }
+  },
+  "roof-2": {
+   "count": 1834,
+   "large": 312,
+   "peak": 69,
+   "mae": 0.088553,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 93,
+   "darker_region": 0,
+   "changed_region": 121
+  },
+  "front-diffuse-2": {
+   "count": 4796,
+   "large": 1280,
+   "peak": 182,
+   "mae": 0.395272,
+   "light": 9,
+   "dark": 0,
+   "brighter_region": 1010,
+   "darker_region": 0,
+   "changed_region": 1171
+  }
+ },
+ "Chicago/DavidRubensteinForum": {
+  "front-2": {
+   "count": 7053,
+   "large": 1800,
+   "peak": 82,
+   "mae": 0.467737,
+   "light": 1,
+   "dark": 0,
+   "brighter_region": 456,
+   "darker_region": 0,
+   "changed_region": 629,
+   "96": {
+    "before": {
+     "mae": 6.90566,
+     "q95": 44.544,
+     "ssim_luma": 0.895161
+    },
+    "after": {
+     "mae": 6.65116,
+     "q95": 44.032,
+     "ssim_luma": 0.902448
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 7.00327,
+     "q95": 45.109,
+     "ssim_luma": 0.902774
+    },
+    "after": {
+     "mae": 6.73355,
+     "q95": 44.577,
+     "ssim_luma": 0.910171
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 7.11717,
+     "q95": 45.198,
+     "ssim_luma": 0.907222
+    },
+    "after": {
+     "mae": 6.84,
+     "q95": 44.566,
+     "ssim_luma": 0.913435
+    }
+   }
+  },
+  "flank-2": {
+   "count": 1114,
+   "large": 268,
+   "peak": 61,
+   "mae": 0.067953,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 71,
+   "darker_region": 1,
+   "changed_region": 95
+  },
+  "front-diffuse-2": {
+   "count": 7037,
+   "large": 1793,
+   "peak": 76,
+   "mae": 0.468947,
+   "light": 1,
+   "dark": 0,
+   "brighter_region": 443,
+   "darker_region": 1,
+   "changed_region": 638
+  }
+ },
+ "Chicago/InternationalHouse": {
+  "front-2": {
+   "count": 29178,
+   "large": 11123,
+   "peak": 186,
+   "mae": 4.891987,
+   "light": 1478,
+   "dark": 5,
+   "brighter_region": 3401,
+   "darker_region": 3,
+   "changed_region": 3511,
+   "96": {
+    "before": {
+     "mae": 7.32369,
+     "q95": 32.503,
+     "ssim_luma": 0.865501
+    },
+    "after": {
+     "mae": 3.50378,
+     "q95": 15.959,
+     "ssim_luma": 0.948813
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 8.1706,
+     "q95": 38.095,
+     "ssim_luma": 0.844153
+    },
+    "after": {
+     "mae": 4.34123,
+     "q95": 21.357,
+     "ssim_luma": 0.909859
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 8.83429,
+     "q95": 42.564,
+     "ssim_luma": 0.812217
+    },
+    "after": {
+     "mae": 5.02151,
+     "q95": 25.589,
+     "ssim_luma": 0.866094
+    }
+   }
+  },
+  "rear-2": {
+   "count": 17773,
+   "large": 4929,
+   "peak": 106,
+   "mae": 1.35504,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 2909,
+   "darker_region": 1,
+   "changed_region": 4568
+  },
+  "flank-2": {
+   "count": 6257,
+   "large": 1793,
+   "peak": 189,
+   "mae": 0.870399,
+   "light": 213,
+   "dark": 0,
+   "brighter_region": 807,
+   "darker_region": 1,
+   "changed_region": 848
+  },
+  "front-diffuse-2": {
+   "count": 29621,
+   "large": 11264,
+   "peak": 186,
+   "mae": 4.980941,
+   "light": 1499,
+   "dark": 5,
+   "brighter_region": 3484,
+   "darker_region": 3,
+   "changed_region": 3592
+  }
+ },
+ "Chicago/JuddHall": {
+  "flank-2": {
+   "count": 2759,
+   "large": 1076,
+   "peak": 173,
+   "mae": 0.388708,
+   "light": 17,
+   "dark": 0,
+   "brighter_region": 223,
+   "darker_region": 1,
+   "changed_region": 245,
+   "96": {
+    "before": {
+     "mae": 6.26071,
+     "q95": 37.364,
+     "ssim_luma": 0.842036
+    },
+    "after": {
+     "mae": 5.98088,
+     "q95": 34.328,
+     "ssim_luma": 0.85485
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 6.7866,
+     "q95": 40.626,
+     "ssim_luma": 0.829234
+    },
+    "after": {
+     "mae": 6.4988,
+     "q95": 37.592,
+     "ssim_luma": 0.839703
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 7.1972,
+     "q95": 45.599,
+     "ssim_luma": 0.810394
+    },
+    "after": {
+     "mae": 6.90832,
+     "q95": 42.811,
+     "ssim_luma": 0.817474
+    }
+   }
+  },
+  "rear-2": {
+   "count": 2627,
+   "large": 629,
+   "peak": 129,
+   "mae": 0.208278,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 89,
+   "darker_region": 11,
+   "changed_region": 123
+  },
+  "flank-diffuse-2": {
+   "count": 2791,
+   "large": 1097,
+   "peak": 174,
+   "mae": 0.395661,
+   "light": 17,
+   "dark": 0,
+   "brighter_region": 229,
+   "darker_region": 0,
+   "changed_region": 246
+  }
+ },
+ "Chicago/KellerCenter": {
+  "flank-2": {
+   "count": 4256,
+   "large": 873,
+   "peak": 173,
+   "mae": 0.335541,
+   "light": 2,
+   "dark": 0,
+   "brighter_region": 161,
+   "darker_region": 1,
+   "changed_region": 185,
+   "96": {
+    "before": {
+     "mae": 6.99728,
+     "q95": 40.941,
+     "ssim_luma": 0.834909
+    },
+    "after": {
+     "mae": 6.75924,
+     "q95": 39.284,
+     "ssim_luma": 0.846525
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 7.22923,
+     "q95": 44.653,
+     "ssim_luma": 0.825751
+    },
+    "after": {
+     "mae": 6.96451,
+     "q95": 43.438,
+     "ssim_luma": 0.836325
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 7.38948,
+     "q95": 46.087,
+     "ssim_luma": 0.831042
+    },
+    "after": {
+     "mae": 7.10982,
+     "q95": 44.578,
+     "ssim_luma": 0.839916
+    }
+   }
+  },
+  "roof-2": {
+   "count": 4590,
+   "large": 804,
+   "peak": 102,
+   "mae": 0.272381,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 60,
+   "darker_region": 4,
+   "changed_region": 73
+  },
+  "flank-diffuse-2": {
+   "count": 4229,
+   "large": 871,
+   "peak": 173,
+   "mae": 0.333863,
+   "light": 3,
+   "dark": 0,
+   "brighter_region": 158,
+   "darker_region": 1,
+   "changed_region": 185
+  }
+ },
+ "Chicago/MaxPalevskyEast": {
+  "rear-2": {
+   "count": 997,
+   "large": 444,
+   "peak": 192,
+   "mae": 0.120483,
+   "light": 11,
+   "dark": 0,
+   "brighter_region": 101,
+   "darker_region": 0,
+   "changed_region": 114,
+   "96": {
+    "before": {
+     "mae": 1.45365,
+     "q95": 8.084,
+     "ssim_luma": 0.985823
+    },
+    "after": {
+     "mae": 1.35806,
+     "q95": 7.875,
+     "ssim_luma": 0.992399
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 1.57426,
+     "q95": 8.669,
+     "ssim_luma": 0.983707
+    },
+    "after": {
+     "mae": 1.47558,
+     "q95": 8.453,
+     "ssim_luma": 0.989694
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 1.65243,
+     "q95": 9.287,
+     "ssim_luma": 0.979892
+    },
+    "after": {
+     "mae": 1.55251,
+     "q95": 9.05,
+     "ssim_luma": 0.985468
+    }
+   }
+  },
+  "roof-2": {
+   "count": 167,
+   "large": 21,
+   "peak": 63,
+   "mae": 0.006365,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 4,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "rear-diffuse-2": {
+   "count": 993,
+   "large": 444,
+   "peak": 192,
+   "mae": 0.121008,
+   "light": 12,
+   "dark": 0,
+   "brighter_region": 104,
+   "darker_region": 0,
+   "changed_region": 110
+  }
+ },
+ "Chicago/MidwayStudios": {
+  "front-2": {
+   "count": 15597,
+   "large": 8535,
+   "peak": 119,
+   "mae": 1.976199,
+   "light": 8,
+   "dark": 0,
+   "brighter_region": 7151,
+   "darker_region": 1,
+   "changed_region": 8105,
+   "96": {
+    "before": {
+     "mae": 3.1919,
+     "q95": 22.941,
+     "ssim_luma": 0.906776
+    },
+    "after": {
+     "mae": 1.9879,
+     "q95": 11.725,
+     "ssim_luma": 0.942385
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 3.46209,
+     "q95": 25.564,
+     "ssim_luma": 0.893097
+    },
+    "after": {
+     "mae": 2.22084,
+     "q95": 11.99,
+     "ssim_luma": 0.917316
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 3.62494,
+     "q95": 26.752,
+     "ssim_luma": 0.88773
+    },
+    "after": {
+     "mae": 2.38166,
+     "q95": 12.28,
+     "ssim_luma": 0.905015
+    }
+   }
+  },
+  "rear-2": {
+   "count": 4580,
+   "large": 1039,
+   "peak": 83,
+   "mae": 0.318641,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 708,
+   "darker_region": 1,
+   "changed_region": 935
+  },
+  "front-diffuse-2": {
+   "count": 15806,
+   "large": 8649,
+   "peak": 120,
+   "mae": 1.99438,
+   "light": 10,
+   "dark": 0,
+   "brighter_region": 7198,
+   "darker_region": 1,
+   "changed_region": 8219
+  }
+ },
+ "Chicago/QuadrangleClub": {
+  "rear-2": {
+   "count": 1332,
+   "large": 642,
+   "peak": 165,
+   "mae": 0.326175,
+   "light": 496,
+   "dark": 0,
+   "brighter_region": 620,
+   "darker_region": 0,
+   "changed_region": 634,
+   "96": {
+    "before": {
+     "mae": 3.39981,
+     "q95": 19.85,
+     "ssim_luma": 0.905422
+    },
+    "after": {
+     "mae": 3.17715,
+     "q95": 18.921,
+     "ssim_luma": 0.91046
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 4.00491,
+     "q95": 24.799,
+     "ssim_luma": 0.877435
+    },
+    "after": {
+     "mae": 3.76648,
+     "q95": 23.354,
+     "ssim_luma": 0.880606
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 4.47856,
+     "q95": 29.056,
+     "ssim_luma": 0.85201
+    },
+    "after": {
+     "mae": 4.22581,
+     "q95": 27.589,
+     "ssim_luma": 0.854681
+    }
+   }
+  },
+  "roof-2": {
+   "count": 257,
+   "large": 97,
+   "peak": 154,
+   "mae": 0.03997,
+   "light": 33,
+   "dark": 0,
+   "brighter_region": 55,
+   "darker_region": 0,
+   "changed_region": 58
+  },
+  "rear-diffuse-2": {
+   "count": 764,
+   "large": 665,
+   "peak": 164,
+   "mae": 0.334857,
+   "light": 509,
+   "dark": 0,
+   "brighter_region": 648,
+   "darker_region": 0,
+   "changed_region": 663
+  }
+ },
+ "Chicago/RosenwaldWalker": {
+  "rear-2": {
+   "count": 5022,
+   "large": 2058,
+   "peak": 94,
+   "mae": 0.521215,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1226,
+   "darker_region": 0,
+   "changed_region": 1856,
+   "96": {
+    "before": {
+     "mae": 2.83094,
+     "q95": 15.663,
+     "ssim_luma": 0.951653
+    },
+    "after": {
+     "mae": 2.76585,
+     "q95": 14.906,
+     "ssim_luma": 0.953827
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 3.29058,
+     "q95": 18.49,
+     "ssim_luma": 0.93346
+    },
+    "after": {
+     "mae": 3.20823,
+     "q95": 17.806,
+     "ssim_luma": 0.936603
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 3.63455,
+     "q95": 21.427,
+     "ssim_luma": 0.911745
+    },
+    "after": {
+     "mae": 3.54632,
+     "q95": 20.735,
+     "ssim_luma": 0.915083
+    }
+   }
+  },
+  "roof-2": {
+   "count": 659,
+   "large": 69,
+   "peak": 58,
+   "mae": 0.029568,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 28,
+   "darker_region": 0,
+   "changed_region": 29
+  },
+  "rear-diffuse-2": {
+   "count": 5081,
+   "large": 2085,
+   "peak": 92,
+   "mae": 0.527043,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1408,
+   "darker_region": 0,
+   "changed_region": 1874
+  }
+ },
+ "Chicago/SaiehHall": {
+  "front-2": {
+   "count": 4134,
+   "large": 2294,
+   "peak": 177,
+   "mae": 0.84034,
+   "light": 316,
+   "dark": 0,
+   "brighter_region": 1681,
+   "darker_region": 1,
+   "changed_region": 1752,
+   "96": {
+    "before": {
+     "mae": 2.7736,
+     "q95": 14.601,
+     "ssim_luma": 0.940482
+    },
+    "after": {
+     "mae": 2.49394,
+     "q95": 13.385,
+     "ssim_luma": 0.945863
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 3.24367,
+     "q95": 18.631,
+     "ssim_luma": 0.920411
+    },
+    "after": {
+     "mae": 2.96829,
+     "q95": 17.384,
+     "ssim_luma": 0.924515
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 3.64901,
+     "q95": 21.588,
+     "ssim_luma": 0.903557
+    },
+    "after": {
+     "mae": 3.3762,
+     "q95": 20.311,
+     "ssim_luma": 0.908481
+    }
+   }
+  },
+  "roof-2": {
+   "count": 697,
+   "large": 120,
+   "peak": 107,
+   "mae": 0.036654,
+   "light": 16,
+   "dark": 0,
+   "brighter_region": 33,
+   "darker_region": 1,
+   "changed_region": 30
+  },
+  "flank-2": {
+   "count": 41,
+   "large": 6,
+   "peak": 40,
+   "mae": 0.00156,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 3,
+   "darker_region": 0,
+   "changed_region": 0
+  },
+  "front-diffuse-2": {
+   "count": 3855,
+   "large": 2277,
+   "peak": 179,
+   "mae": 0.845834,
+   "light": 309,
+   "dark": 0,
+   "brighter_region": 1697,
+   "darker_region": 1,
+   "changed_region": 1737
+  }
+ },
+ "Chicago/SaiehWoodlawn5740": {
+  "rear-2": {
+   "count": 37684,
+   "large": 33626,
+   "peak": 182,
+   "mae": 7.034304,
+   "light": 16,
+   "dark": 0,
+   "brighter_region": 30020,
+   "darker_region": 1,
+   "changed_region": 32156,
+   "96": {
+    "before": {
+     "mae": 9.25345,
+     "q95": 41.735,
+     "ssim_luma": 0.880561
+    },
+    "after": {
+     "mae": 3.72638,
+     "q95": 18.294,
+     "ssim_luma": 0.914784
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 9.80374,
+     "q95": 43.177,
+     "ssim_luma": 0.854362
+    },
+    "after": {
+     "mae": 4.29811,
+     "q95": 21.406,
+     "ssim_luma": 0.88637
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 10.1548,
+     "q95": 44.131,
+     "ssim_luma": 0.84194
+    },
+    "after": {
+     "mae": 4.6797,
+     "q95": 24.249,
+     "ssim_luma": 0.875864
+    }
+   }
+  },
+  "roof-2": {
+   "count": 6527,
+   "large": 5617,
+   "peak": 179,
+   "mae": 0.876413,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 3501,
+   "darker_region": 1,
+   "changed_region": 5440
+  },
+  "front-2": {
+   "count": 10325,
+   "large": 4862,
+   "peak": 109,
+   "mae": 1.042398,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 3513,
+   "darker_region": 1,
+   "changed_region": 4595
+  },
+  "rear-diffuse-2": {
+   "count": 37734,
+   "large": 33736,
+   "peak": 179,
+   "mae": 7.022106,
+   "light": 13,
+   "dark": 0,
+   "brighter_region": 29902,
+   "darker_region": 1,
+   "changed_region": 32210
+  }
+ },
+ "Chicago/SaiehWoodlawn5750": {
+  "rear-2": {
+   "count": 51687,
+   "large": 37852,
+   "peak": 179,
+   "mae": 8.490882,
+   "light": 14,
+   "dark": 0,
+   "brighter_region": 34296,
+   "darker_region": 1,
+   "changed_region": 37307,
+   "96": {
+    "before": {
+     "mae": 9.03438,
+     "q95": 41.153,
+     "ssim_luma": 0.763417
+    },
+    "after": {
+     "mae": 3.28078,
+     "q95": 16.611,
+     "ssim_luma": 0.86719
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 9.40983,
+     "q95": 42.728,
+     "ssim_luma": 0.770115
+    },
+    "after": {
+     "mae": 3.66492,
+     "q95": 18.228,
+     "ssim_luma": 0.843119
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 9.64899,
+     "q95": 43.713,
+     "ssim_luma": 0.780348
+    },
+    "after": {
+     "mae": 3.92416,
+     "q95": 19.649,
+     "ssim_luma": 0.836868
+    }
+   }
+  },
+  "front-2": {
+   "count": 33920,
+   "large": 27580,
+   "peak": 184,
+   "mae": 5.954844,
+   "light": 8,
+   "dark": 0,
+   "brighter_region": 24462,
+   "darker_region": 1,
+   "changed_region": 27073
+  },
+  "flank-2": {
+   "count": 40228,
+   "large": 17201,
+   "peak": 177,
+   "mae": 4.743066,
+   "light": 6,
+   "dark": 0,
+   "brighter_region": 6666,
+   "darker_region": 2,
+   "changed_region": 7469
+  },
+  "rear-diffuse-2": {
+   "count": 52387,
+   "large": 38317,
+   "peak": 182,
+   "mae": 8.559715,
+   "light": 11,
+   "dark": 0,
+   "brighter_region": 34657,
+   "darker_region": 1,
+   "changed_region": 37727
+  }
+ },
+ "Chicago/SnellHitchcock": {
+  "roof-2": {
+   "count": 2008,
+   "large": 635,
+   "peak": 115,
+   "mae": 0.150195,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 217,
+   "darker_region": 0,
+   "changed_region": 282,
+   "96": {
+    "before": {
+     "mae": 2.07617,
+     "q95": 12.463,
+     "ssim_luma": 0.953973
+    },
+    "after": {
+     "mae": 1.95302,
+     "q95": 10.769,
+     "ssim_luma": 0.955881
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.23151,
+     "q95": 12.269,
+     "ssim_luma": 0.950972
+    },
+    "after": {
+     "mae": 2.11258,
+     "q95": 10.848,
+     "ssim_luma": 0.952784
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.35746,
+     "q95": 12.811,
+     "ssim_luma": 0.94767
+    },
+    "after": {
+     "mae": 2.24056,
+     "q95": 11.342,
+     "ssim_luma": 0.949212
+    }
+   }
+  },
+  "front-2": {
+   "count": 2167,
+   "large": 117,
+   "peak": 58,
+   "mae": 0.06053,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 46,
+   "darker_region": 0,
+   "changed_region": 74
+  },
+  "roof-diffuse-2": {
+   "count": 2035,
+   "large": 645,
+   "peak": 181,
+   "mae": 0.152688,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 223,
+   "darker_region": 1,
+   "changed_region": 279
+  }
+ },
+ "Chicago/StuartHall": {
+  "roof-2": {
+   "count": 10723,
+   "large": 2517,
+   "peak": 108,
+   "mae": 0.82192,
+   "light": 2,
+   "dark": 0,
+   "brighter_region": 1282,
+   "darker_region": 73,
+   "changed_region": 1769,
+   "96": {
+    "before": {
+     "mae": 1.89928,
+     "q95": 10.174,
+     "ssim_luma": 0.960466
+    },
+    "after": {
+     "mae": 1.42127,
+     "q95": 7.279,
+     "ssim_luma": 0.965942
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 2.17179,
+     "q95": 11.945,
+     "ssim_luma": 0.943762
+    },
+    "after": {
+     "mae": 1.69165,
+     "q95": 8.763,
+     "ssim_luma": 0.946959
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 2.34875,
+     "q95": 13.11,
+     "ssim_luma": 0.930765
+    },
+    "after": {
+     "mae": 1.87039,
+     "q95": 9.921,
+     "ssim_luma": 0.932694
+    }
+   }
+  },
+  "front-2": {
+   "count": 22174,
+   "large": 733,
+   "peak": 50,
+   "mae": 0.640452,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 134,
+   "darker_region": 1,
+   "changed_region": 264
+  },
+  "roof-diffuse-2": {
+   "count": 10740,
+   "large": 2504,
+   "peak": 108,
+   "mae": 0.825967,
+   "light": 3,
+   "dark": 0,
+   "brighter_region": 1323,
+   "darker_region": 53,
+   "changed_region": 1781
+  }
+ },
+ "Chicago/WilderHouse": {
+  "front-2": {
+   "count": 33540,
+   "large": 12860,
+   "peak": 134,
+   "mae": 2.97725,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 4666,
+   "darker_region": 26,
+   "changed_region": 5542,
+   "96": {
+    "before": {
+     "mae": 5.41358,
+     "q95": 29.503,
+     "ssim_luma": 0.860289
+    },
+    "after": {
+     "mae": 4.08408,
+     "q95": 21.829,
+     "ssim_luma": 0.867132
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 5.78909,
+     "q95": 31.006,
+     "ssim_luma": 0.828555
+    },
+    "after": {
+     "mae": 4.51969,
+     "q95": 24.783,
+     "ssim_luma": 0.829852
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 6.11902,
+     "q95": 32.847,
+     "ssim_luma": 0.809522
+    },
+    "after": {
+     "mae": 4.87236,
+     "q95": 27.39,
+     "ssim_luma": 0.811483
+    }
+   }
+  },
+  "flank-2": {
+   "count": 4878,
+   "large": 571,
+   "peak": 129,
+   "mae": 0.206446,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 118,
+   "darker_region": 3,
+   "changed_region": 156
+  },
+  "front-diffuse-2": {
+   "count": 33554,
+   "large": 12915,
+   "peak": 135,
+   "mae": 2.971731,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 4655,
+   "darker_region": 30,
+   "changed_region": 5540
+  }
+ },
+ "Chicago/WilliamEckhardtResearchCenter": {
+  "rear-2": {
+   "count": 3260,
+   "large": 1591,
+   "peak": 79,
+   "mae": 0.356243,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1050,
+   "darker_region": 0,
+   "changed_region": 1540,
+   "96": {
+    "before": {
+     "mae": 3.53469,
+     "q95": 21.495,
+     "ssim_luma": 0.874493
+    },
+    "after": {
+     "mae": 3.19527,
+     "q95": 20.0,
+     "ssim_luma": 0.881096
+    }
+   },
+   "160": {
+    "before": {
+     "mae": 4.25038,
+     "q95": 23.61,
+     "ssim_luma": 0.825596
+    },
+    "after": {
+     "mae": 3.93521,
+     "q95": 22.718,
+     "ssim_luma": 0.828837
+    }
+   },
+   "240": {
+    "before": {
+     "mae": 4.57082,
+     "q95": 24.503,
+     "ssim_luma": 0.811341
+    },
+    "after": {
+     "mae": 4.26246,
+     "q95": 23.573,
+     "ssim_luma": 0.813253
+    }
+   }
+  },
+  "roof-2": {
+   "count": 462,
+   "large": 124,
+   "peak": 64,
+   "mae": 0.032118,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 49,
+   "darker_region": 0,
+   "changed_region": 83
+  },
+  "rear-diffuse-2": {
+   "count": 3255,
+   "large": 1589,
+   "peak": 79,
+   "mae": 0.358095,
+   "light": 0,
+   "dark": 0,
+   "brighter_region": 1065,
+   "darker_region": 0,
+   "changed_region": 1537
+  }
+ }
+}
