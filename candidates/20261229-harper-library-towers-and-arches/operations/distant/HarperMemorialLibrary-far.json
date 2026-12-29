@@ -1,0 +1,181 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 3.8949,
+  "charts": 195,
+  "gutter_px": 5,
+  "occupied_height": 1006,
+  "texels_min": 6,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.6013232097029694e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.7220458984374975e-06
+  },
+  "texels_min_half": 6,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.7220458984374975e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 5.6013232097029694e-06
+  },
+  "moved": 0,
+  "minimum_texels": 6,
+  "live": 256880
+ },
+ "nearest": 599,
+ "projection": {
+  "band": {
+   "samples": 4348,
+   "fallback": 60,
+   "m_p50_90_99": [
+    0.223596,
+    0.567269,
+    0.572946
+   ]
+  },
+  "cap": {
+   "samples": 5304,
+   "fallback": 52,
+   "m_p50_90_99": [
+    0.125608,
+    0.333672,
+    0.454464
+   ]
+  },
+  "foundation": {
+   "samples": 1310,
+   "fallback": 10,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    4e-06
+   ]
+  },
+  "front": {
+   "samples": 142526,
+   "fallback": 3966,
+   "m_p50_90_99": [
+    0.047001,
+    0.324793,
+    0.526825
+   ]
+  },
+  "portal": {
+   "samples": 3582,
+   "fallback": 2,
+   "m_p50_90_99": [
+    3e-06,
+    0.07,
+    0.368616
+   ]
+  },
+  "roof": {
+   "samples": 23400,
+   "fallback": 232,
+   "m_p50_90_99": [
+    4e-05,
+    0.052819,
+    0.760184
+   ]
+  },
+  "side": {
+   "samples": 60758,
+   "fallback": 1328,
+   "m_p50_90_99": [
+    2e-06,
+    0.3248,
+    0.3912
+   ]
+  },
+  "steps": {
+   "samples": 4702,
+   "fallback": 26,
+   "m_p50_90_99": [
+    8e-06,
+    0.337411,
+    0.552805
+   ]
+  },
+  "trim": {
+   "samples": 10950,
+   "fallback": 181,
+   "m_p50_90_99": [
+    2e-06,
+    0.150354,
+    0.243118
+   ]
+  }
+ },
+ "body": {
+  "before": 300,
+  "after": 496,
+  "before_topology": {
+   "open_edges": 12,
+   "multiple_owners": 4,
+   "wrong_pair": 2,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 72,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "ba6fca83e173fa59a2b0b581c4a8147536f4c6a06c039ea6d7dd7c90a83cbfdc",
+  "after_sha": "a49554e7831eb0dfad060f0aa0be2272d6320ce67222f9e4330bc49e21509629",
+  "delta_bytes": 6320
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "2c633af6592df537df776fad7e1302d7d502198cd65650f25bf8b2c92eae0b64",
+   "bytes": 336342,
+   "delta": -448611
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 0
+  },
+  "MaskMap": {
+   "sha": "d276866b0976a9725cbfeaae4cc1776be68e4661c1262d1cfdc5f014e320b5d5",
+   "bytes": 35152,
+   "delta": 29144
+  },
+  "Normal": {
+   "sha": "d57de80aaf566518b456bac1d250f5596c11a79372087c81d481206e803ff149",
+   "bytes": 138660,
+   "delta": 112903
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": 0
+  }
+ },
+ "filter": {
+  "strata": 16,
+  "seed": 41385,
+  "space": "linear sRGB",
+  "normal": "rotated unit vectors"
+ }
+}
