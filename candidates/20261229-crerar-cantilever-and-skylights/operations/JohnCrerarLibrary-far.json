@@ -1,0 +1,221 @@
+{
+ "source_glass_texel": {
+  "ControlMask": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "Emissive": [
+   0,
+   0,
+   0
+  ],
+  "Normal": [
+   128,
+   128,
+   255
+  ],
+  "MaskMap": [
+   0,
+   0,
+   0,
+   180
+  ],
+  "BaseColor": [
+   40,
+   61,
+   75,
+   255
+  ]
+ },
+ "atlas": {
+  "side": 1024,
+  "px_m": 5.5425,
+  "charts": 248,
+  "gutter_px": 6,
+  "occupied_height": 1019,
+  "texels_min": 8,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 8,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "moved": 0,
+  "minimum_texels": 8,
+  "live": 493860
+ },
+ "nearest": 357,
+ "projection": {
+  "bar": {
+   "samples": 6976,
+   "fallback": 1276,
+   "m_p50_90_99": [
+    2e-06,
+    5e-06,
+    0.303286
+   ]
+  },
+  "entry": {
+   "samples": 92575,
+   "fallback": 309,
+   "m_p50_90_99": [
+    0.102498,
+    0.325,
+    0.7
+   ]
+  },
+  "equipment": {
+   "samples": 18012,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    6e-06
+   ]
+  },
+  "foot": {
+   "samples": 2455,
+   "fallback": 0,
+   "m_p50_90_99": [
+    4e-06,
+    7e-06,
+    9e-06
+   ]
+  },
+  "rails": {
+   "samples": 1376,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    5e-06,
+    0.022506
+   ]
+  },
+  "roof": {
+   "samples": 64317,
+   "fallback": 263,
+   "m_p50_90_99": [
+    5e-06,
+    8e-06,
+    0.006541
+   ]
+  },
+  "skylight": {
+   "samples": 35732,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    5e-06,
+    0.039473
+   ]
+  },
+  "soffit": {
+   "samples": 5941,
+   "fallback": 0,
+   "m_p50_90_99": [
+    7e-06,
+    9e-06,
+    1.1e-05
+   ]
+  },
+  "treads": {
+   "samples": 5474,
+   "fallback": 2,
+   "m_p50_90_99": [
+    4e-06,
+    6e-06,
+    0.090004
+   ]
+  },
+  "wall": {
+   "samples": 261002,
+   "fallback": 48,
+   "m_p50_90_99": [
+    0.102498,
+    0.102501,
+    0.325002
+   ]
+  }
+ },
+ "body": {
+  "before": 452,
+  "after": 448,
+  "before_topology": {
+   "open_edges": 62,
+   "multiple_owners": 6,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 24,
+   "multiple_owners": 4,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "f222e743af39d9a145217f3652df0f5621f596a5f53c6d29f2d9c8cdaa35c84d",
+  "after_sha": "31d1bd5dd6bb042beee707a7289ed93ba0021a254648c9023b12985bce0dc2dc",
+  "delta_bytes": 4976
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "6aa61b0b360a06788809a23e5a3a8e331890f43264dd8202980994cd488f494c",
+   "bytes": 85625,
+   "delta": 48026
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 3048
+  },
+  "MaskMap": {
+   "sha": "3b5ecafe5c178862ac84eb1f243f7a9e058c02b43dd740f1a31b721266a96594",
+   "bytes": 44411,
+   "delta": 41126
+  },
+  "Normal": {
+   "sha": "0bb9b20c172e73c2ca6a86a4adc6dd9b3739aaf4e4bdf7e0bf0f2258333b0cfa",
+   "bytes": 21894,
+   "delta": 15930
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": 2287
+  }
+ },
+ "filter": {
+  "strata": 64,
+  "pattern": "cell centres",
+  "space": "linear sRGB",
+  "normal": "rotated unit vectors"
+ },
+ "glass_samples": 12673258
+}
