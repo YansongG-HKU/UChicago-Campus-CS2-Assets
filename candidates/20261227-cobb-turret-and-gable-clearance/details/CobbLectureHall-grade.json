@@ -1,0 +1,508 @@
+{
+ "previous": {
+  "asset": "Chicago/CobbLectureHall",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.08168,
+  "body_bounds_m": [
+   [
+    [
+     -16.3235,
+     -30.87498,
+     -2e-05
+    ],
+    [
+     17.76,
+     30.87502,
+     31.75
+    ]
+   ],
+   [
+    [
+     -16.3235,
+     -30.87498,
+     -2e-05
+    ],
+    [
+     17.76,
+     30.87502,
+     31.75
+    ]
+   ],
+   [
+    [
+     -16.0443,
+     -30.54397,
+     -3e-05
+    ],
+    [
+     16.0443,
+     30.54403,
+     31.0
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.721,
+   "lower_of_two_at_or_below_35cm_m2": 0.721,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.053,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 3396,
+      "profile_length_m": 580.6144,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.737,
+       -5.1977
+      ]
+     },
+     "target_to_source": {
+      "probes": 3396,
+      "profile_length_m": 580.6144,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.737,
+       -5.1977
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 3998,
+      "profile_length_m": 651.5105,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.2832,
+       26.0982
+      ]
+     },
+     "target_to_source": {
+      "probes": 3998,
+      "profile_length_m": 651.5105,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.2832,
+       26.0982
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 5513,
+      "profile_length_m": 944.3868,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       13.644,
+       29.6
+      ]
+     },
+     "target_to_source": {
+      "probes": 5513,
+      "profile_length_m": 944.3868,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       13.644,
+       29.6
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 150.912,
+   "lower_of_two_at_or_below_35cm_m2": 86.331,
+   "both_above_35cm_m2": 64.581,
+   "body_rises_past_2m_contact_lost_m2": 0.814,
+   "body_rises_past_2m_contact_gained_m2": 75.629,
+   "shift_over_1m_bottom_below_35cm_m2": 86.331,
+   "high_over_1m_m2": 23.337,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 3396,
+      "profile_length_m": 580.6144,
+      "beyond_25cm_m": 206.8,
+      "beyond_1m_m": 17.2,
+      "max_m": 2.76,
+      "xy": [
+       17.76,
+       2.7603
+      ]
+     },
+     "target_to_source": {
+      "probes": 2110,
+      "profile_length_m": 372.9378,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.20447,
+      "xy": [
+       15.3946,
+       4.6046
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 3998,
+      "profile_length_m": 651.5105,
+      "beyond_25cm_m": 232.4595,
+      "beyond_1m_m": 25.3758,
+      "max_m": 2.44,
+      "xy": [
+       17.44,
+       3.1819
+      ]
+     },
+     "target_to_source": {
+      "probes": 2302,
+      "profile_length_m": 406.9378,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.20447,
+      "xy": [
+       14.7105,
+       4.4995
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 5513,
+      "profile_length_m": 944.3868,
+      "beyond_25cm_m": 311.2266,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.72036,
+      "xy": [
+       15.7204,
+       -2.6096
+      ]
+     },
+     "target_to_source": {
+      "probes": 2094,
+      "profile_length_m": 372.9378,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.20447,
+      "xy": [
+       15.3121,
+       -5.4779
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "current": {
+  "asset": "Chicago/CobbLectureHall",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.08168,
+  "body_bounds_m": [
+   [
+    [
+     -16.3235,
+     -30.87498,
+     -2e-05
+    ],
+    [
+     17.76,
+     30.87502,
+     31.75
+    ]
+   ],
+   [
+    [
+     -16.3235,
+     -30.87498,
+     -2e-05
+    ],
+    [
+     17.76,
+     30.87502,
+     31.75
+    ]
+   ],
+   [
+    [
+     -16.36456,
+     -30.87522,
+     -0.0
+    ],
+    [
+     17.76,
+     30.87522,
+     31.75
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.48,
+   "lower_of_two_at_or_below_35cm_m2": 0.427,
+   "both_above_35cm_m2": 0.053,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.107,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 3389,
+      "profile_length_m": 577.0344,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.737,
+       -5.1977
+      ]
+     },
+     "target_to_source": {
+      "probes": 3389,
+      "profile_length_m": 577.0344,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.737,
+       -5.1977
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 4871,
+      "profile_length_m": 801.3784,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.0071,
+       26.0703
+      ]
+     },
+     "target_to_source": {
+      "probes": 4871,
+      "profile_length_m": 801.3784,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       15.0071,
+       26.0703
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 6551,
+      "profile_length_m": 1127.7988,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       13.644,
+       29.6
+      ]
+     },
+     "target_to_source": {
+      "probes": 6551,
+      "profile_length_m": 1127.7988,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       13.644,
+       29.6
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 211.266,
+   "lower_of_two_at_or_below_35cm_m2": 16.893,
+   "both_above_35cm_m2": 194.373,
+   "body_rises_past_2m_contact_lost_m2": 3.643,
+   "body_rises_past_2m_contact_gained_m2": 0.013,
+   "shift_over_1m_bottom_below_35cm_m2": 16.893,
+   "high_over_1m_m2": 44.68,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 3389,
+      "profile_length_m": 577.0344,
+      "beyond_25cm_m": 95.9331,
+      "beyond_1m_m": 16.1543,
+      "max_m": 4.0,
+      "xy": [
+       11.0,
+       -0.9062
+      ]
+     },
+     "target_to_source": {
+      "probes": 2729,
+      "profile_length_m": 478.8029,
+      "beyond_25cm_m": 28.6708,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.519,
+      "xy": [
+       15.519,
+       3.8098
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 4871,
+      "profile_length_m": 801.3784,
+      "beyond_25cm_m": 106.3052,
+      "beyond_1m_m": 15.9603,
+      "max_m": 4.0,
+      "xy": [
+       11.0,
+       -0.927
+      ]
+     },
+     "target_to_source": {
+      "probes": 2711,
+      "profile_length_m": 478.0887,
+      "beyond_25cm_m": 29.231,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.519,
+      "xy": [
+       15.519,
+       -0.2784
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 6551,
+      "profile_length_m": 1127.7988,
+      "beyond_25cm_m": 171.6483,
+      "beyond_1m_m": 16.0635,
+      "max_m": 4.0,
+      "xy": [
+       -11.0,
+       -0.9603
+      ]
+     },
+     "target_to_source": {
+      "probes": 2628,
+      "profile_length_m": 466.1556,
+      "beyond_25cm_m": 3.8901,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.389,
+      "xy": [
+       15.519,
+       1.6888
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

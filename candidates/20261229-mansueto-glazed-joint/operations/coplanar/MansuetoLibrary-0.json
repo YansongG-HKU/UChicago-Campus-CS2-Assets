@@ -1,0 +1,208 @@
+{
+ "export": {
+  "before": 76380,
+  "after": 76377,
+  "removed": 18,
+  "added": 15,
+  "before_topology": {
+   "open_edges": 428,
+   "multiple_owners": 929,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 471,
+   "multiple_owners": 929,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "fb86d10bfdf84e7c3ddf033fb6f1db99248480cf14c30c517b35c79a40729547",
+  "after_sha": "0a573f0716fa592266cf3331038164efe798c3d69663152575ecff89b046e1ca",
+  "delta_bytes": 752
+ },
+ "rejected": [],
+ "accepted": [
+  {
+   "remove": [
+    32907,
+    73065,
+    32913,
+    73071,
+    32578,
+    72728,
+    32590,
+    72740
+   ],
+   "loss": 0.0,
+   "projected": 1.4688500413949672,
+   "redundant": 0.06164999043391095,
+   "residual": 0.0,
+   "delta": -2,
+   "affine": [
+    {
+     "affine": [
+      32578,
+      72728
+     ],
+     "source": 32578
+    },
+    {
+     "affine": [
+      32590,
+      72740
+     ],
+     "source": 32590
+    }
+   ],
+   "max_uv_fit": 2.220446049250313e-16,
+   "slab_m": 0.0,
+   "axis": 1,
+   "ids": [
+    32567,
+    32578,
+    32590,
+    32907,
+    32913,
+    72717,
+    72728,
+    72740,
+    73065,
+    73071
+   ],
+   "order": [
+    32567,
+    32907,
+    32913,
+    32578,
+    32590
+   ],
+   "children": [
+    [
+     32578,
+     76362,
+     76365
+    ],
+    [
+     32590,
+     76365,
+     76368
+    ]
+   ]
+  },
+  {
+   "remove": [
+    32909,
+    73067,
+    32915,
+    73073,
+    32579,
+    72729,
+    32591,
+    72741
+   ],
+   "loss": 0.0,
+   "projected": 1.4688500413949672,
+   "redundant": 0.06164999043391095,
+   "residual": 0.0,
+   "delta": -2,
+   "affine": [
+    {
+     "affine": [
+      32579,
+      72729
+     ],
+     "source": 32579
+    },
+    {
+     "affine": [
+      32591,
+      72741
+     ],
+     "source": 32591
+    }
+   ],
+   "max_uv_fit": 2.220446049250313e-16,
+   "slab_m": 0.0,
+   "axis": 1,
+   "ids": [
+    32569,
+    32579,
+    32591,
+    32909,
+    32915,
+    72719,
+    72729,
+    72741,
+    73067,
+    73073
+   ],
+   "order": [
+    32569,
+    32909,
+    32915,
+    32579,
+    32591
+   ],
+   "children": [
+    [
+     32579,
+     76368,
+     76371
+    ],
+    [
+     32591,
+     76371,
+     76374
+    ]
+   ]
+  },
+  {
+   "remove": [
+    32566,
+    72716
+   ],
+   "loss": 3.864096542738338e-16,
+   "projected": 215.01049141073645,
+   "redundant": 6.230686385782633,
+   "residual": 0.0,
+   "delta": 1,
+   "affine": [
+    {
+     "affine": [
+      32566,
+      72716
+     ],
+     "source": 32566
+    }
+   ],
+   "max_uv_fit": 0.0,
+   "slab_m": 0.0,
+   "axis": 2,
+   "ids": [
+    32566,
+    40752,
+    40799,
+    40800,
+    72716
+   ],
+   "order": [
+    40752,
+    32566
+   ],
+   "children": [
+    [
+     32566,
+     76374,
+     76377
+    ]
+   ]
+  }
+ ],
+ "scope": "same normal and opaque body only",
+ "prior_same_pairs": 28,
+ "max_union_error": 3.864096542738338e-16,
+ "summed_union_error": 3.864096542738338e-16,
+ "projected_removed": 6.353986366650455
+}

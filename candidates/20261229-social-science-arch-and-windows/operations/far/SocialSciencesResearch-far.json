@@ -1,0 +1,235 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 6.8253,
+  "charts": 182,
+  "gutter_px": 5,
+  "occupied_height": 1024,
+  "texels_min": 9,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 8,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531249989e-06
+  },
+  "moved": 0,
+  "minimum_texels": 9,
+  "live": 537311
+ },
+ "nearest": 56325,
+ "projection": {
+  "apron": {
+   "samples": 1512,
+   "fallback": 1468,
+   "m_p50_90_99": [
+    0.632583,
+    2.409897,
+    3.234938
+   ]
+  },
+  "arms": {
+   "samples": 14008,
+   "fallback": 836,
+   "m_p50_90_99": [
+    0.0,
+    3e-06,
+    0.378492
+   ]
+  },
+  "base": {
+   "samples": 6808,
+   "fallback": 762,
+   "m_p50_90_99": [
+    3e-06,
+    4e-06,
+    0.037501
+   ]
+  },
+  "columns": {
+   "samples": 5682,
+   "fallback": 1174,
+   "m_p50_90_99": [
+    0.002719,
+    0.169848,
+    0.403004
+   ]
+  },
+  "course": {
+   "samples": 85708,
+   "fallback": 37558,
+   "m_p50_90_99": [
+    0.375003,
+    2.573069,
+    3.87952
+   ]
+  },
+  "dormers": {
+   "samples": 24128,
+   "fallback": 6710,
+   "m_p50_90_99": [
+    0.10533,
+    0.630195,
+    1.375004
+   ]
+  },
+  "entry": {
+   "samples": 11768,
+   "fallback": 3298,
+   "m_p50_90_99": [
+    2e-06,
+    0.102003,
+    0.393071
+   ]
+  },
+  "flue": {
+   "samples": 996,
+   "fallback": 16,
+   "m_p50_90_99": [
+    1e-06,
+    1e-05,
+    1.1e-05
+   ]
+  },
+  "fronton": {
+   "samples": 2100,
+   "fallback": 36,
+   "m_p50_90_99": [
+    2e-06,
+    0.048749,
+    0.16844
+   ]
+  },
+  "hips": {
+   "samples": 39310,
+   "fallback": 40,
+   "m_p50_90_99": [
+    2e-06,
+    5e-06,
+    0.039028
+   ]
+  },
+  "hood": {
+   "samples": 1284,
+   "fallback": 130,
+   "m_p50_90_99": [
+    0.063724,
+    0.101047,
+    0.405083
+   ]
+  },
+  "rim": {
+   "samples": 23918,
+   "fallback": 20,
+   "m_p50_90_99": [
+    1.1e-05,
+    0.267677,
+    0.304658
+   ]
+  },
+  "sole": {
+   "samples": 1757,
+   "fallback": 87,
+   "m_p50_90_99": [
+    2e-06,
+    3e-06,
+    1.179997
+   ]
+  },
+  "vault": {
+   "samples": 33500,
+   "fallback": 10508,
+   "m_p50_90_99": [
+    0.005587,
+    1.423811,
+    2.863479
+   ]
+  },
+  "verticals": {
+   "samples": 284832,
+   "fallback": 3441,
+   "m_p50_90_99": [
+    5e-06,
+    0.240006,
+    0.348476
+   ]
+  }
+ },
+ "body": {
+  "before": 497,
+  "after": 496,
+  "before_topology": {
+   "open_edges": 147,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 144,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "a34139c54179deb33d01a9de0b01dda74b3b39db32c139452470092d01dad23c",
+  "after_sha": "b34114c97a5623fb5278dfea52e1c9136525b67ab3fa0feec605b6b922282eac",
+  "delta_bytes": -17792
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "07e3dd510a414ad073d7e4b9a4f9a8740415ca3a140a8fd57e5bcf06d0e3133a",
+   "bytes": 520478,
+   "delta": 392588
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 3048
+  },
+  "MaskMap": {
+   "sha": "b4698673aa401830488af901c17f56477381c28b6fd19b587830578def1a9c88",
+   "bytes": 46541,
+   "delta": 44292
+  },
+  "Normal": {
+   "sha": "7f71d9e876fc1afc1502c8a0b83f29c7fbe3ed07610b932ee56e2a954cea9307",
+   "bytes": 277944,
+   "delta": 264317
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": 2271
+  }
+ },
+ "filter": {
+  "strata": 16,
+  "seed": 41385,
+  "space": "linear sRGB",
+  "normal": "rotated unit vectors"
+ }
+}

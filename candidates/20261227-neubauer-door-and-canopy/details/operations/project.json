@@ -1,0 +1,263 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 2.5609,
+  "charts": 311,
+  "gutter_px": 4,
+  "occupied_height": 1017,
+  "texels_min": 6,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 6,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "moved": 0,
+  "minimum_texels": 6,
+  "live": 574078
+ },
+ "cut_walls": {
+  "opaque": 191871,
+  "texels": 236987
+ },
+ "cut_muntin": {
+  "opaque": 11092,
+  "texels": 298921
+ },
+ "cut_relief": {
+  "opaque": 1726,
+  "texels": 5538
+ },
+ "nearest": 2087,
+ "projection": {
+  "backing": {
+   "samples": 2363,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    3e-06
+   ]
+  },
+  "canopy": {
+   "samples": 976,
+   "fallback": 40,
+   "m_p50_90_99": [
+    8e-06,
+    9e-06,
+    0.049998
+   ]
+  },
+  "eaves": {
+   "samples": 2928,
+   "fallback": 11,
+   "m_p50_90_99": [
+    8e-06,
+    0.040003,
+    0.162213
+   ]
+  },
+  "ground": {
+   "samples": 459,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    2e-06,
+    3e-06
+   ]
+  },
+  "jamb": {
+   "samples": 1328,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    0.167,
+    0.28413
+   ]
+  },
+  "leg": {
+   "samples": 416,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.008986,
+    0.017951,
+    0.018386
+   ]
+  },
+  "muntin": {
+   "samples": 298921,
+   "fallback": 58289,
+   "m_p50_90_99": [
+    0.091,
+    0.173756,
+    0.266001
+   ]
+  },
+  "parapet": {
+   "samples": 1840,
+   "fallback": 0,
+   "m_p50_90_99": [
+    3e-06,
+    6e-06,
+    0.200004
+   ]
+  },
+  "peaks": {
+   "samples": 3840,
+   "fallback": 142,
+   "m_p50_90_99": [
+    3e-06,
+    1e-05,
+    1.1e-05
+   ]
+  },
+  "piers": {
+   "samples": 432,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.0,
+    1e-06,
+    9e-06
+   ]
+  },
+  "rail": {
+   "samples": 352,
+   "fallback": 38,
+   "m_p50_90_99": [
+    0.004002,
+    0.031171,
+    0.600925
+   ]
+  },
+  "relief": {
+   "samples": 5538,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.077,
+    0.151387,
+    0.372
+   ]
+  },
+  "roof": {
+   "samples": 16710,
+   "fallback": 5001,
+   "m_p50_90_99": [
+    3e-06,
+    1e-05,
+    0.094
+   ]
+  },
+  "treads": {
+   "samples": 988,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    1e-06,
+    2e-06
+   ]
+  },
+  "walls": {
+   "samples": 236987,
+   "fallback": 5846,
+   "m_p50_90_99": [
+    7e-06,
+    0.248,
+    0.252001
+   ]
+  }
+ },
+ "roof_subsamples": 419734,
+ "body": {
+  "before": 445,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 701,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 268,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "8ad2daac6f2348a484227bbd65d3659bbdce44e98511e876aedc79cc525ac5ee",
+  "after_sha": "8653a75d3cc3ba7ec6d8dc15a4f6f6bf6448215d9ff39d6a9e99c257b3628b80",
+  "delta_bytes": -11408
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "1eb4db2579813e6d7b799d7208efa4db52e4188464ad6be266b3446b83abe996",
+   "bytes": 331267,
+   "delta": 221341
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 3048
+  },
+  "MaskMap": {
+   "sha": "84b4087a918b3acd0d88cec393f4683bf571975f54fe61a0dd96288409ff0d25",
+   "bytes": 15054,
+   "delta": 13157
+  },
+  "Normal": {
+   "sha": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+   "bytes": 5331,
+   "delta": -7963
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": 2287
+  }
+ },
+ "win": {
+  "before": 287,
+  "after": 188,
+  "before_topology": {
+   "open_edges": 679,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 376,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "00e613d221e20577583cb9c76ddee3f95aeaf27c0491c72706df541ea40cae58",
+  "after_sha": "59f2b23a206d83d17b2d26e98ed21a9ddce910f8a61985492ce6cf4908a2eec8",
+  "delta_bytes": -6064
+ }
+}

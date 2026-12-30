@@ -1,0 +1,8160 @@
+{
+ "before": {
+  "lod": [
+   {
+    "mast_peaks_m": [
+     30.562988,
+     30.562981,
+     30.562969,
+     30.562962,
+     30.562958
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 33440,
+      "miss_by_level": [
+       8360,
+       8360,
+       8360,
+       8360,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004849
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 15576,
+      "miss_by_level": [
+       3894,
+       3894,
+       3894,
+       3894,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 4e-06
+     },
+     "service": {
+      "n": 23772,
+      "miss": 13584,
+      "miss_by_level": [
+       3396,
+       3396,
+       3396,
+       3396,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 62600,
+    "anchors": [
+     {
+      "first": 11990,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.065481,
+      "seated": true
+     },
+     {
+      "first": 11990,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110921,
+      "seated": true
+     },
+     {
+      "first": 12054,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 12054,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 13206,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 13206,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 13270,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.064841,
+      "seated": true
+     },
+     {
+      "first": 13270,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 4606,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 4606,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 4670,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.066142,
+      "seated": true
+     },
+     {
+      "first": 4670,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 5822,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.066143,
+      "seated": true
+     },
+     {
+      "first": 5822,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 5886,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 5886,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 7038,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 7038,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.110921,
+      "seated": true
+     },
+     {
+      "first": 7102,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 7102,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 12316,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 12316,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 12338,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 12338,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 13532,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 13532,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 13554,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.065461,
+      "seated": true
+     },
+     {
+      "first": 13554,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 4932,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 4932,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110029,
+      "seated": true
+     },
+     {
+      "first": 4954,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 4954,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 6148,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 6148,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 6170,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 6170,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 7364,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 7364,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 7386,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 7386,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 12558,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.070604,
+      "seated": true
+     },
+     {
+      "first": 12558,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 12580,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064197,
+      "seated": true
+     },
+     {
+      "first": 12580,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 13774,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064195,
+      "seated": true
+     },
+     {
+      "first": 13774,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 13796,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.064195,
+      "seated": true
+     },
+     {
+      "first": 13796,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 5174,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 5174,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 5196,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.070676,
+      "seated": true
+     },
+     {
+      "first": 5196,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 6390,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.070603,
+      "seated": true
+     },
+     {
+      "first": 6390,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 6412,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 6412,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 7606,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.065546,
+      "seated": true
+     },
+     {
+      "first": 7606,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 7628,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064197,
+      "seated": true
+     },
+     {
+      "first": 7628,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 12366,
+      "at": "end",
+      "m": [
+       2.305,
+       -53.79999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 12366,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 12494,
+      "at": "end",
+      "m": [
+       2.305,
+       -42.19999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 12494,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 13582,
+      "at": "end",
+      "m": [
+       2.305,
+       -31.8,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.04238,
+      "seated": true
+     },
+     {
+      "first": 13582,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 13710,
+      "at": "end",
+      "m": [
+       2.305,
+       -20.2,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 13710,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 4982,
+      "at": "end",
+      "m": [
+       2.305,
+       4.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 4982,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 5110,
+      "at": "end",
+      "m": [
+       2.305,
+       15.80001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 5110,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 6198,
+      "at": "end",
+      "m": [
+       2.305,
+       24.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.04238,
+      "seated": true
+     },
+     {
+      "first": 6198,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 6326,
+      "at": "end",
+      "m": [
+       2.305,
+       35.80001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 6326,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 7414,
+      "at": "end",
+      "m": [
+       2.305,
+       44.20001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 7414,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 7542,
+      "at": "end",
+      "m": [
+       2.305,
+       55.80001,
+       15.8605
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 7542,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 12430,
+      "at": "end",
+      "m": [
+       2.305,
+       -47.99999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042712,
+      "seated": true
+     },
+     {
+      "first": 12430,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 13646,
+      "at": "end",
+      "m": [
+       2.305,
+       -26.0,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.042646,
+      "seated": true
+     },
+     {
+      "first": 13646,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 5046,
+      "at": "end",
+      "m": [
+       2.305,
+       10.00001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042647,
+      "seated": true
+     },
+     {
+      "first": 5046,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120033,
+      "seated": true
+     },
+     {
+      "first": 6262,
+      "at": "end",
+      "m": [
+       2.305,
+       30.0,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042647,
+      "seated": true
+     },
+     {
+      "first": 6262,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 7478,
+      "at": "end",
+      "m": [
+       2.305,
+       50.00001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042711,
+      "seated": true
+     },
+     {
+      "first": 7478,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 12188,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.99999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042769,
+      "seated": true
+     },
+     {
+      "first": 12188,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.11249,
+      "seated": true
+     },
+     {
+      "first": 13404,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.0,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042706,
+      "seated": true
+     },
+     {
+      "first": 13404,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.112522,
+      "seated": true
+     },
+     {
+      "first": 4804,
+      "at": "end",
+      "m": [
+       13.305,
+       10.00001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042707,
+      "seated": true
+     },
+     {
+      "first": 4804,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.112522,
+      "seated": true
+     },
+     {
+      "first": 6020,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.040913,
+      "seated": true
+     },
+     {
+      "first": 6020,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.112489,
+      "seated": true
+     },
+     {
+      "first": 7236,
+      "at": "end",
+      "m": [
+       13.305,
+       50.00001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.042768,
+      "seated": true
+     },
+     {
+      "first": 7236,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.11249,
+      "seated": true
+     },
+     {
+      "first": 12252,
+      "at": "end",
+      "m": [
+       13.305,
+       -42.19999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 12252,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 12124,
+      "at": "end",
+      "m": [
+       13.305,
+       -53.79999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 12124,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.114833,
+      "seated": true
+     },
+     {
+      "first": 13468,
+      "at": "end",
+      "m": [
+       13.305,
+       -20.2,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 13468,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.114833,
+      "seated": true
+     },
+     {
+      "first": 13340,
+      "at": "end",
+      "m": [
+       13.305,
+       -31.8,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042641,
+      "seated": true
+     },
+     {
+      "first": 13340,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 4868,
+      "at": "end",
+      "m": [
+       13.305,
+       15.80001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 4868,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 4740,
+      "at": "end",
+      "m": [
+       13.305,
+       4.2,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 4740,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.114833,
+      "seated": true
+     },
+     {
+      "first": 6084,
+      "at": "end",
+      "m": [
+       13.305,
+       35.80001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 6084,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.114833,
+      "seated": true
+     },
+     {
+      "first": 5956,
+      "at": "end",
+      "m": [
+       13.305,
+       24.2,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042641,
+      "seated": true
+     },
+     {
+      "first": 5956,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 7300,
+      "at": "end",
+      "m": [
+       13.305,
+       55.80001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 7300,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 7172,
+      "at": "end",
+      "m": [
+       13.305,
+       44.20001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 7172,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.114899,
+      "seated": true
+     },
+     {
+      "first": 11862,
+      "at": "end",
+      "m": [
+       26.305,
+       -47.99999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.04389,
+      "seated": true
+     },
+     {
+      "first": 11862,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.073673,
+      "seated": true
+     },
+     {
+      "first": 13078,
+      "at": "end",
+      "m": [
+       26.305,
+       -26.0,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043874,
+      "seated": true
+     },
+     {
+      "first": 13078,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.07367,
+      "seated": true
+     },
+     {
+      "first": 4478,
+      "at": "end",
+      "m": [
+       26.305,
+       10.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043875,
+      "seated": true
+     },
+     {
+      "first": 4478,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.073668,
+      "seated": true
+     },
+     {
+      "first": 5694,
+      "at": "end",
+      "m": [
+       26.305,
+       30.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.034695,
+      "seated": true
+     },
+     {
+      "first": 5694,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.07367,
+      "seated": true
+     },
+     {
+      "first": 6910,
+      "at": "end",
+      "m": [
+       26.305,
+       50.00001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043889,
+      "seated": true
+     },
+     {
+      "first": 6910,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.073673,
+      "seated": true
+     },
+     {
+      "first": 11926,
+      "at": "end",
+      "m": [
+       26.305,
+       -42.19999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 11926,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069975,
+      "seated": true
+     },
+     {
+      "first": 11798,
+      "at": "end",
+      "m": [
+       26.305,
+       -53.79999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 11798,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069975,
+      "seated": true
+     },
+     {
+      "first": 13142,
+      "at": "end",
+      "m": [
+       26.305,
+       -20.2,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 13142,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 13014,
+      "at": "end",
+      "m": [
+       26.305,
+       -31.8,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 13014,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 4542,
+      "at": "end",
+      "m": [
+       26.305,
+       15.8,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 4542,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 4414,
+      "at": "end",
+      "m": [
+       26.305,
+       4.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 4414,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 5758,
+      "at": "end",
+      "m": [
+       26.305,
+       35.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 5758,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 5630,
+      "at": "end",
+      "m": [
+       26.305,
+       24.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043803,
+      "seated": true
+     },
+     {
+      "first": 5630,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 6974,
+      "at": "end",
+      "m": [
+       26.305,
+       55.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 6974,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.069975,
+      "seated": true
+     },
+     {
+      "first": 6846,
+      "at": "end",
+      "m": [
+       26.305,
+       44.20001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 6846,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.069975,
+      "seated": true
+     },
+     {
+      "first": 10776,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.49999,
+       16.01301
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 10776,
+      "at": "end",
+      "m": [
+       29.305,
+       -47.49999,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 10776,
+      "at": "mast",
+      "m": [
+       27.305,
+       -47.49999,
+       20.04591
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     },
+     {
+      "first": 10796,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.5,
+       16.013
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 10796,
+      "at": "end",
+      "m": [
+       29.305,
+       -26.5,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 10796,
+      "at": "mast",
+      "m": [
+       27.305,
+       -26.49999,
+       20.0459
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 3192,
+      "at": "end",
+      "m": [
+       13.305,
+       11.33334,
+       16.01299
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 3192,
+      "at": "end",
+      "m": [
+       29.305,
+       11.33334,
+       13.06801
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 3192,
+      "at": "mast",
+      "m": [
+       27.305,
+       11.33334,
+       20.04589
+      ],
+      "nearest_edge_intersection_m": 0.0,
+      "seated": true
+     },
+     {
+      "first": 3212,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.042459,
+      "seated": true
+     },
+     {
+      "first": 3212,
+      "at": "end",
+      "m": [
+       29.305,
+       30.0,
+       13.068
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 3212,
+      "at": "mast",
+      "m": [
+       27.305,
+       30.00001,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 3232,
+      "at": "end",
+      "m": [
+       13.305,
+       48.66668,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 3232,
+      "at": "end",
+      "m": [
+       29.305,
+       48.66668,
+       13.06799
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 3232,
+      "at": "mast",
+      "m": [
+       27.305,
+       48.66668,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     }
+    ],
+    "unseated": 0,
+    "contacts": {
+     "probe_edges": 520,
+     "return_edges": 544,
+     "both_perimeter": 202,
+     "interior": 318,
+     "interior_over_1mm": 315,
+     "deep": 315,
+     "worst": 4.9112176108548065
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 0,
+     "outside_1mm": 0,
+     "max_on_hits_m": 2e-06
+    },
+    "shared_uv": true,
+    "projected_backs": {
+     "body": 7556,
+     "window": 215
+    }
+   },
+   {
+    "mast_peaks_m": [
+     30.56443,
+     30.564423,
+     30.564411,
+     30.564404,
+     30.5644
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 33440,
+      "miss_by_level": [
+       8360,
+       8360,
+       8360,
+       8360,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004849
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 15576,
+      "miss_by_level": [
+       3894,
+       3894,
+       3894,
+       3894,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 4e-06
+     },
+     "service": {
+      "n": 23772,
+      "miss": 13584,
+      "miss_by_level": [
+       3396,
+       3396,
+       3396,
+       3396,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 62600,
+    "anchors": [
+     {
+      "first": 719,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 1.980588,
+      "seated": false
+     },
+     {
+      "first": 719,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -47.99999,
+       24.0415
+      ],
+      "nearest_edge_intersection_m": 0.704359,
+      "seated": false
+     },
+     {
+      "first": 841,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 1.980588,
+      "seated": true
+     },
+     {
+      "first": 841,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -25.99999,
+       24.04149
+      ],
+      "nearest_edge_intersection_m": 0.704375,
+      "seated": false
+     },
+     {
+      "first": 251,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.980588,
+      "seated": true
+     },
+     {
+      "first": 251,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       10.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.704308,
+      "seated": false
+     },
+     {
+      "first": 373,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.980588,
+      "seated": true
+     },
+     {
+      "first": 373,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       30.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.704311,
+      "seated": false
+     },
+     {
+      "first": 495,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 1.980588,
+      "seated": true
+     },
+     {
+      "first": 495,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       50.00001,
+       24.04147
+      ],
+      "nearest_edge_intersection_m": 0.704358,
+      "seated": false
+     },
+     {
+      "first": 689,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": false
+     },
+     {
+      "first": 689,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.041126,
+      "seated": true
+     },
+     {
+      "first": 694,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": false
+     },
+     {
+      "first": 694,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.040896,
+      "seated": true
+     },
+     {
+      "first": 811,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 811,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.041125,
+      "seated": true
+     },
+     {
+      "first": 816,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 816,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.040896,
+      "seated": true
+     },
+     {
+      "first": 221,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 221,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.041125,
+      "seated": true
+     },
+     {
+      "first": 226,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 226,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.040895,
+      "seated": true
+     },
+     {
+      "first": 343,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 343,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.041125,
+      "seated": true
+     },
+     {
+      "first": 348,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 348,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.040894,
+      "seated": true
+     },
+     {
+      "first": 465,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 465,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.041126,
+      "seated": true
+     },
+     {
+      "first": 470,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 470,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.040896,
+      "seated": true
+     },
+     {
+      "first": 714,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 1.942927,
+      "seated": false
+     },
+     {
+      "first": 714,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -47.99999,
+       24.0415
+      ],
+      "nearest_edge_intersection_m": 16.776288,
+      "seated": false
+     },
+     {
+      "first": 836,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 1.942927,
+      "seated": true
+     },
+     {
+      "first": 836,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -25.99999,
+       24.04149
+      ],
+      "nearest_edge_intersection_m": 16.77629,
+      "seated": false
+     },
+     {
+      "first": 246,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.942927,
+      "seated": true
+     },
+     {
+      "first": 246,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       10.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 16.776286,
+      "seated": false
+     },
+     {
+      "first": 368,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.942927,
+      "seated": true
+     },
+     {
+      "first": 368,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       30.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 16.776285,
+      "seated": false
+     },
+     {
+      "first": 490,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 1.942927,
+      "seated": true
+     },
+     {
+      "first": 490,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       50.00001,
+       24.04147
+      ],
+      "nearest_edge_intersection_m": 16.776292,
+      "seated": false
+     },
+     {
+      "first": 709,
+      "at": "end",
+      "m": [
+       13.305,
+       -42.19999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 26.451009,
+      "seated": false
+     },
+     {
+      "first": 709,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -47.99999,
+       24.0415
+      ],
+      "nearest_edge_intersection_m": 0.167271,
+      "seated": true
+     },
+     {
+      "first": 831,
+      "at": "end",
+      "m": [
+       13.305,
+       -20.2,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 26.451006,
+      "seated": false
+     },
+     {
+      "first": 831,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -25.99999,
+       24.04149
+      ],
+      "nearest_edge_intersection_m": 0.167929,
+      "seated": true
+     },
+     {
+      "first": 241,
+      "at": "end",
+      "m": [
+       13.305,
+       15.80001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 26.45101,
+      "seated": false
+     },
+     {
+      "first": 241,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       10.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.167275,
+      "seated": true
+     },
+     {
+      "first": 363,
+      "at": "end",
+      "m": [
+       13.305,
+       35.80001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 26.451007,
+      "seated": false
+     },
+     {
+      "first": 363,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       30.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.167401,
+      "seated": true
+     },
+     {
+      "first": 485,
+      "at": "end",
+      "m": [
+       13.305,
+       55.80001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 26.451009,
+      "seated": false
+     },
+     {
+      "first": 485,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       50.00001,
+       24.04147
+      ],
+      "nearest_edge_intersection_m": 0.167924,
+      "seated": true
+     },
+     {
+      "first": 704,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.99999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 25.760561,
+      "seated": false
+     },
+     {
+      "first": 704,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -47.99999,
+       24.0415
+      ],
+      "nearest_edge_intersection_m": 0.1677,
+      "seated": true
+     },
+     {
+      "first": 826,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.0,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 25.760561,
+      "seated": false
+     },
+     {
+      "first": 826,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -25.99999,
+       24.04149
+      ],
+      "nearest_edge_intersection_m": 0.16832,
+      "seated": true
+     },
+     {
+      "first": 236,
+      "at": "end",
+      "m": [
+       13.305,
+       10.00001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 25.760561,
+      "seated": false
+     },
+     {
+      "first": 236,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       10.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.168321,
+      "seated": true
+     },
+     {
+      "first": 358,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 25.76056,
+      "seated": false
+     },
+     {
+      "first": 358,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       30.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.16832,
+      "seated": true
+     },
+     {
+      "first": 480,
+      "at": "end",
+      "m": [
+       13.305,
+       50.00001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 25.760561,
+      "seated": false
+     },
+     {
+      "first": 480,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       50.00001,
+       24.04147
+      ],
+      "nearest_edge_intersection_m": 0.1677,
+      "seated": true
+     },
+     {
+      "first": 699,
+      "at": "end",
+      "m": [
+       13.305,
+       -53.79999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 26.461154,
+      "seated": false
+     },
+     {
+      "first": 699,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -47.99999,
+       24.0415
+      ],
+      "nearest_edge_intersection_m": 0.136808,
+      "seated": true
+     },
+     {
+      "first": 821,
+      "at": "end",
+      "m": [
+       13.305,
+       -31.8,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 26.46116,
+      "seated": false
+     },
+     {
+      "first": 821,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       -25.99999,
+       24.04149
+      ],
+      "nearest_edge_intersection_m": 0.136805,
+      "seated": true
+     },
+     {
+      "first": 231,
+      "at": "end",
+      "m": [
+       13.305,
+       4.2,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 26.461156,
+      "seated": false
+     },
+     {
+      "first": 231,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       10.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.137105,
+      "seated": true
+     },
+     {
+      "first": 353,
+      "at": "end",
+      "m": [
+       13.305,
+       24.2,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 26.461158,
+      "seated": false
+     },
+     {
+      "first": 353,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       30.00001,
+       24.04148
+      ],
+      "nearest_edge_intersection_m": 0.136805,
+      "seated": true
+     },
+     {
+      "first": 475,
+      "at": "end",
+      "m": [
+       13.305,
+       44.20001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 26.461156,
+      "seated": false
+     },
+     {
+      "first": 475,
+      "at": "mast",
+      "m": [
+       -11.77925,
+       50.00001,
+       24.04147
+      ],
+      "nearest_edge_intersection_m": 0.136808,
+      "seated": true
+     },
+     {
+      "first": 684,
+      "at": "end",
+      "m": [
+       26.305,
+       -42.19999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 40.720587,
+      "seated": false
+     },
+     {
+      "first": 684,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.044869,
+      "seated": true
+     },
+     {
+      "first": 806,
+      "at": "end",
+      "m": [
+       26.305,
+       -20.2,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 40.721643,
+      "seated": false
+     },
+     {
+      "first": 806,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.044868,
+      "seated": true
+     },
+     {
+      "first": 216,
+      "at": "end",
+      "m": [
+       26.305,
+       15.8,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 40.720323,
+      "seated": false
+     },
+     {
+      "first": 216,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.044869,
+      "seated": true
+     },
+     {
+      "first": 338,
+      "at": "end",
+      "m": [
+       26.305,
+       35.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 40.720587,
+      "seated": false
+     },
+     {
+      "first": 338,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.044869,
+      "seated": true
+     },
+     {
+      "first": 460,
+      "at": "end",
+      "m": [
+       26.305,
+       55.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 40.720319,
+      "seated": false
+     },
+     {
+      "first": 460,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.044869,
+      "seated": true
+     },
+     {
+      "first": 679,
+      "at": "end",
+      "m": [
+       26.305,
+       -47.99999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 40.290023,
+      "seated": false
+     },
+     {
+      "first": 679,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.048962,
+      "seated": true
+     },
+     {
+      "first": 801,
+      "at": "end",
+      "m": [
+       26.305,
+       -26.0,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 40.290023,
+      "seated": false
+     },
+     {
+      "first": 801,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.04896,
+      "seated": true
+     },
+     {
+      "first": 211,
+      "at": "end",
+      "m": [
+       26.305,
+       10.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 40.290023,
+      "seated": false
+     },
+     {
+      "first": 211,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.048963,
+      "seated": true
+     },
+     {
+      "first": 333,
+      "at": "end",
+      "m": [
+       26.305,
+       30.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 40.290022,
+      "seated": false
+     },
+     {
+      "first": 333,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.048962,
+      "seated": true
+     },
+     {
+      "first": 455,
+      "at": "end",
+      "m": [
+       26.305,
+       50.00001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 40.290024,
+      "seated": false
+     },
+     {
+      "first": 455,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.048962,
+      "seated": true
+     },
+     {
+      "first": 674,
+      "at": "end",
+      "m": [
+       26.305,
+       -53.79999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 40.686833,
+      "seated": false
+     },
+     {
+      "first": 674,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.057889,
+      "seated": true
+     },
+     {
+      "first": 796,
+      "at": "end",
+      "m": [
+       26.305,
+       -31.8,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 40.686833,
+      "seated": false
+     },
+     {
+      "first": 796,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.057885,
+      "seated": true
+     },
+     {
+      "first": 206,
+      "at": "end",
+      "m": [
+       26.305,
+       4.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 40.686837,
+      "seated": false
+     },
+     {
+      "first": 206,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.057889,
+      "seated": true
+     },
+     {
+      "first": 328,
+      "at": "end",
+      "m": [
+       26.305,
+       24.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 40.686833,
+      "seated": false
+     },
+     {
+      "first": 328,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.057889,
+      "seated": true
+     },
+     {
+      "first": 450,
+      "at": "end",
+      "m": [
+       26.305,
+       44.20001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 40.686833,
+      "seated": false
+     },
+     {
+      "first": 450,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.057889,
+      "seated": true
+     },
+     {
+      "first": 570,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.49999,
+       16.01301
+      ],
+      "nearest_edge_intersection_m": 14.405013,
+      "seated": false
+     },
+     {
+      "first": 570,
+      "at": "end",
+      "m": [
+       29.305,
+       -47.49999,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 5.757589,
+      "seated": false
+     },
+     {
+      "first": 570,
+      "at": "mast",
+      "m": [
+       27.305,
+       -47.49999,
+       20.04591
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     },
+     {
+      "first": 590,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.5,
+       16.013
+      ],
+      "nearest_edge_intersection_m": 14.405013,
+      "seated": false
+     },
+     {
+      "first": 590,
+      "at": "end",
+      "m": [
+       29.305,
+       -26.5,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 5.757587,
+      "seated": false
+     },
+     {
+      "first": 590,
+      "at": "mast",
+      "m": [
+       27.305,
+       -26.49999,
+       20.0459
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 82,
+      "at": "end",
+      "m": [
+       13.305,
+       11.33334,
+       16.01299
+      ],
+      "nearest_edge_intersection_m": 14.405013,
+      "seated": false
+     },
+     {
+      "first": 82,
+      "at": "end",
+      "m": [
+       29.305,
+       11.33334,
+       13.06801
+      ],
+      "nearest_edge_intersection_m": 5.757589,
+      "seated": false
+     },
+     {
+      "first": 82,
+      "at": "mast",
+      "m": [
+       27.305,
+       11.33334,
+       20.04589
+      ],
+      "nearest_edge_intersection_m": 0.0,
+      "seated": true
+     },
+     {
+      "first": 102,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 14.405013,
+      "seated": false
+     },
+     {
+      "first": 102,
+      "at": "end",
+      "m": [
+       29.305,
+       30.0,
+       13.068
+      ],
+      "nearest_edge_intersection_m": 5.757587,
+      "seated": false
+     },
+     {
+      "first": 102,
+      "at": "mast",
+      "m": [
+       27.305,
+       30.00001,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 122,
+      "at": "end",
+      "m": [
+       13.305,
+       48.66668,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 14.405013,
+      "seated": false
+     },
+     {
+      "first": 122,
+      "at": "end",
+      "m": [
+       29.305,
+       48.66668,
+       13.06799
+      ],
+      "nearest_edge_intersection_m": 5.757589,
+      "seated": false
+     },
+     {
+      "first": 122,
+      "at": "mast",
+      "m": [
+       27.305,
+       48.66668,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     }
+    ],
+    "unseated": 54,
+    "contacts": {
+     "probe_edges": 502,
+     "return_edges": 510,
+     "both_perimeter": 232,
+     "interior": 270,
+     "interior_over_1mm": 270,
+     "deep": 270,
+     "worst": 4.9112176108548065
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 84656,
+     "outside_1mm": 84656,
+     "max_on_hits_m": 0.0
+    },
+    "shared_uv": true,
+    "projected_backs": {
+     "body": 5165,
+     "window": 218
+    }
+   },
+   {
+    "mast_peaks_m": [
+     30.608074,
+     30.608063,
+     30.608046,
+     30.608034,
+     30.608028
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 33440,
+      "miss_by_level": [
+       8360,
+       8360,
+       8360,
+       8360,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004849
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 15576,
+      "miss_by_level": [
+       3894,
+       3894,
+       3894,
+       3894,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 5e-06
+     },
+     "service": {
+      "n": 23772,
+      "miss": 13584,
+      "miss_by_level": [
+       3396,
+       3396,
+       3396,
+       3396,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 62600,
+    "anchors": [
+     {
+      "first": 112,
+      "at": "end",
+      "m": [
+       -24.695,
+       -48.0,
+       1.04151
+      ],
+      "nearest_edge_intersection_m": 2.133344,
+      "seated": false
+     },
+     {
+      "first": 112,
+      "at": "mast",
+      "m": [
+       -10.695,
+       -47.96856,
+       30.52151
+      ],
+      "nearest_edge_intersection_m": 0.023572,
+      "seated": true
+     },
+     {
+      "first": 129,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -26.0,
+       1.0415
+      ],
+      "nearest_edge_intersection_m": 2.133344,
+      "seated": true
+     },
+     {
+      "first": 129,
+      "at": "mast",
+      "m": [
+       -10.695,
+       -25.96855,
+       30.5215
+      ],
+      "nearest_edge_intersection_m": 0.023572,
+      "seated": true
+     },
+     {
+      "first": 37,
+      "at": "wing",
+      "m": [
+       -24.695,
+       10.0,
+       1.04148
+      ],
+      "nearest_edge_intersection_m": 2.133344,
+      "seated": true
+     },
+     {
+      "first": 37,
+      "at": "mast",
+      "m": [
+       -10.695,
+       10.03144,
+       30.52148
+      ],
+      "nearest_edge_intersection_m": 0.023571,
+      "seated": true
+     },
+     {
+      "first": 52,
+      "at": "wing",
+      "m": [
+       -24.695,
+       30.0,
+       1.04147
+      ],
+      "nearest_edge_intersection_m": 2.133344,
+      "seated": true
+     },
+     {
+      "first": 52,
+      "at": "mast",
+      "m": [
+       -10.695,
+       30.03145,
+       30.52147
+      ],
+      "nearest_edge_intersection_m": 0.023572,
+      "seated": true
+     },
+     {
+      "first": 69,
+      "at": "wing",
+      "m": [
+       -24.695,
+       50.0,
+       1.04146
+      ],
+      "nearest_edge_intersection_m": 2.133344,
+      "seated": true
+     },
+     {
+      "first": 69,
+      "at": "mast",
+      "m": [
+       -10.695,
+       50.03144,
+       30.52146
+      ],
+      "nearest_edge_intersection_m": 0.023572,
+      "seated": true
+     }
+    ],
+    "unseated": 1,
+    "contacts": {
+     "probe_edges": 73,
+     "return_edges": 124,
+     "both_perimeter": 14,
+     "interior": 59,
+     "interior_over_1mm": 59,
+     "deep": 59,
+     "worst": 3.0551347738447476
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 84656,
+     "outside_1mm": 84656,
+     "max_on_hits_m": 0.0
+    },
+    "shared_uv": false,
+    "projected_backs": {
+     "body": 6280,
+     "window": 786
+    }
+   }
+  ],
+  "profile": [
+   {
+    "n": 21588,
+    "empty": 0,
+    "max_m": 1.296604,
+    "p90_m": 0.0,
+    "beyond_25cm": 80
+   },
+   {
+    "n": 21588,
+    "empty": 0,
+    "max_m": 1.333804,
+    "p90_m": 0.276505,
+    "beyond_25cm": 2410
+   }
+  ],
+  "grade": [
+   {
+    "base_edges_mm_m": [
+     [
+      41,
+      654.638
+     ],
+     [
+      42,
+      84.184
+     ],
+     [
+      441,
+      26.73
+     ],
+     [
+      221,
+      10.88
+     ],
+     [
+      401,
+      7.44
+     ],
+     [
+      442,
+      6.6
+     ],
+     [
+      291,
+      6.0
+     ],
+     [
+      241,
+      2.291
+     ],
+     [
+      256,
+      1.89
+     ]
+    ],
+    "total_edges_below_0_5m": 805.923,
+    "at_zero_within_1mm": 0.0,
+    "min_vertex_m": -1.7e-05,
+    "top10_horizontal_base_mm_m2": [
+     [
+      41,
+      1937.34
+     ],
+     [
+      42,
+      6.263
+     ],
+     [
+      326,
+      4.895
+     ],
+     [
+      141,
+      3.165
+     ],
+     [
+      482,
+      1.45
+     ],
+     [
+      327,
+      1.286
+     ],
+     [
+      291,
+      0.89
+     ],
+     [
+      321,
+      0.791
+     ],
+     [
+      246,
+      0.396
+     ],
+     [
+      230,
+      0.28
+     ]
+    ],
+    "plan_m2": 6860.4559,
+    "touch_1mm_m2": 0.0,
+    "gap_1_to_5mm_m2": 0.0,
+    "gap_5_to_80mm_m2": 1945.2348,
+    "gap_80_to_350mm_m2": 11.9333,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4903.2878,
+    "min_plan_m": 0.017331,
+    "coverage_m": 0.12838429
+   },
+   {
+    "base_edges_mm_m": [
+     [
+      41,
+      602.982
+     ],
+     [
+      42,
+      75.0
+     ],
+     [
+      221,
+      10.88
+     ],
+     [
+      401,
+      7.44
+     ],
+     [
+      291,
+      6.0
+     ]
+    ],
+    "total_edges_below_0_5m": 702.302,
+    "at_zero_within_1mm": 0.0,
+    "min_vertex_m": -1.7e-05,
+    "top10_horizontal_base_mm_m2": [
+     [
+      41,
+      1898.853
+     ],
+     [
+      141,
+      3.165
+     ],
+     [
+      321,
+      2.357
+     ],
+     [
+      291,
+      0.89
+     ],
+     [
+      246,
+      0.363
+     ],
+     [
+      35,
+      0.214
+     ],
+     [
+      51,
+      0.214
+     ],
+     [
+      230,
+      0.148
+     ],
+     [
+      18,
+      0.049
+     ],
+     [
+      68,
+      0.033
+     ]
+    ],
+    "plan_m2": 6851.2916,
+    "touch_1mm_m2": 0.0,
+    "gap_1_to_5mm_m2": 0.0,
+    "gap_5_to_80mm_m2": 1900.4517,
+    "gap_80_to_350mm_m2": 7.3512,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4943.4886,
+    "min_plan_m": 0.018396,
+    "coverage_m": 0.12838429
+   },
+   {
+    "base_edges_mm_m": [
+     [
+      41,
+      625.78
+     ],
+     [
+      42,
+      151.0
+     ],
+     [
+      221,
+      15.72
+     ],
+     [
+      291,
+      6.5
+     ],
+     [
+      401,
+      6.06
+     ]
+    ],
+    "total_edges_below_0_5m": 805.06,
+    "at_zero_within_1mm": 0.0,
+    "min_vertex_m": -2.4e-05,
+    "top10_horizontal_base_mm_m2": [
+     [
+      41,
+      1833.912
+     ],
+     [
+      42,
+      64.925
+     ],
+     [
+      221,
+      0.972
+     ],
+     [
+      291,
+      0.89
+     ],
+     [
+      401,
+      0.758
+     ]
+    ],
+    "plan_m2": 6845.3414,
+    "touch_1mm_m2": 0.0,
+    "gap_1_to_5mm_m2": 0.0,
+    "gap_5_to_80mm_m2": 1899.6111,
+    "gap_80_to_350mm_m2": 14.5376,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4931.1927,
+    "min_plan_m": 0.01355,
+    "coverage_m": 0.12838429
+   }
+  ]
+ },
+ "after": {
+  "lod": [
+   {
+    "mast_peaks_m": [
+     30.562988,
+     30.562984,
+     30.562979,
+     30.562975,
+     30.562973
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004849
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.000172
+     },
+     "service": {
+      "n": 23772,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 0,
+    "anchors": [
+     {
+      "first": 4739,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.065481,
+      "seated": true
+     },
+     {
+      "first": 4739,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110921,
+      "seated": true
+     },
+     {
+      "first": 4784,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 4784,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 5615,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 5615,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 5665,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.064841,
+      "seated": true
+     },
+     {
+      "first": 5665,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 1337,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 1337,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 1387,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.066142,
+      "seated": true
+     },
+     {
+      "first": 1387,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 2225,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.066143,
+      "seated": true
+     },
+     {
+      "first": 2225,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110891,
+      "seated": true
+     },
+     {
+      "first": 2275,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 2275,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 3110,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 3110,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.110921,
+      "seated": true
+     },
+     {
+      "first": 3160,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064194,
+      "seated": true
+     },
+     {
+      "first": 3160,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.110018,
+      "seated": true
+     },
+     {
+      "first": 4992,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 4992,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 5014,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 5014,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 5878,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 5878,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 5900,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.065461,
+      "seated": true
+     },
+     {
+      "first": 5900,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 1602,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 1602,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110029,
+      "seated": true
+     },
+     {
+      "first": 1624,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 1624,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 2480,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 2480,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 2502,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 2502,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 3375,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.072292,
+      "seated": true
+     },
+     {
+      "first": 3375,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 3397,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.072359,
+      "seated": true
+     },
+     {
+      "first": 3397,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 5201,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.070604,
+      "seated": true
+     },
+     {
+      "first": 5201,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 5223,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064197,
+      "seated": true
+     },
+     {
+      "first": 5223,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 6087,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064195,
+      "seated": true
+     },
+     {
+      "first": 6087,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 6109,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 0.064195,
+      "seated": true
+     },
+     {
+      "first": 6109,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 1811,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 1811,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 1833,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.070676,
+      "seated": true
+     },
+     {
+      "first": 1833,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 2696,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.070603,
+      "seated": true
+     },
+     {
+      "first": 2696,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 2718,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 0.064196,
+      "seated": true
+     },
+     {
+      "first": 2718,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 3584,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.065546,
+      "seated": true
+     },
+     {
+      "first": 3584,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 3606,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 0.064197,
+      "seated": true
+     },
+     {
+      "first": 3606,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 5042,
+      "at": "end",
+      "m": [
+       2.305,
+       -53.79999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 5042,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 5148,
+      "at": "end",
+      "m": [
+       2.305,
+       -42.19999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 5148,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 5928,
+      "at": "end",
+      "m": [
+       2.305,
+       -31.8,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.04238,
+      "seated": true
+     },
+     {
+      "first": 5928,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 6034,
+      "at": "end",
+      "m": [
+       2.305,
+       -20.2,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 6034,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 1652,
+      "at": "end",
+      "m": [
+       2.305,
+       4.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 1652,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 1758,
+      "at": "end",
+      "m": [
+       2.305,
+       15.80001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 1758,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 2530,
+      "at": "end",
+      "m": [
+       2.305,
+       24.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.04238,
+      "seated": true
+     },
+     {
+      "first": 2530,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 2643,
+      "at": "end",
+      "m": [
+       2.305,
+       35.80001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042294,
+      "seated": true
+     },
+     {
+      "first": 2643,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 3425,
+      "at": "end",
+      "m": [
+       2.305,
+       44.20001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 3425,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120149,
+      "seated": true
+     },
+     {
+      "first": 3531,
+      "at": "end",
+      "m": [
+       2.305,
+       55.80001,
+       15.8605
+      ],
+      "nearest_edge_intersection_m": 0.042379,
+      "seated": true
+     },
+     {
+      "first": 3531,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120171,
+      "seated": true
+     },
+     {
+      "first": 5095,
+      "at": "end",
+      "m": [
+       2.305,
+       -47.99999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.042712,
+      "seated": true
+     },
+     {
+      "first": 5095,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 5981,
+      "at": "end",
+      "m": [
+       2.305,
+       -26.0,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.042646,
+      "seated": true
+     },
+     {
+      "first": 5981,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 1705,
+      "at": "end",
+      "m": [
+       2.305,
+       10.00001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.042647,
+      "seated": true
+     },
+     {
+      "first": 1705,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120033,
+      "seated": true
+     },
+     {
+      "first": 2583,
+      "at": "end",
+      "m": [
+       2.305,
+       30.0,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042647,
+      "seated": true
+     },
+     {
+      "first": 2583,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 3478,
+      "at": "end",
+      "m": [
+       2.305,
+       50.00001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.042711,
+      "seated": true
+     },
+     {
+      "first": 3478,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.120034,
+      "seated": true
+     },
+     {
+      "first": 4888,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.99999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042769,
+      "seated": true
+     },
+     {
+      "first": 4888,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.113876,
+      "seated": true
+     },
+     {
+      "first": 5774,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.0,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042706,
+      "seated": true
+     },
+     {
+      "first": 5774,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.113907,
+      "seated": true
+     },
+     {
+      "first": 1496,
+      "at": "end",
+      "m": [
+       13.305,
+       10.00001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042707,
+      "seated": true
+     },
+     {
+      "first": 1496,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.113906,
+      "seated": true
+     },
+     {
+      "first": 2384,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.040913,
+      "seated": true
+     },
+     {
+      "first": 2384,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.113875,
+      "seated": true
+     },
+     {
+      "first": 3269,
+      "at": "end",
+      "m": [
+       13.305,
+       50.00001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.042768,
+      "seated": true
+     },
+     {
+      "first": 3269,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.113874,
+      "seated": true
+     },
+     {
+      "first": 4939,
+      "at": "end",
+      "m": [
+       13.305,
+       -42.19999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 4939,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.116335,
+      "seated": true
+     },
+     {
+      "first": 4835,
+      "at": "end",
+      "m": [
+       13.305,
+       -53.79999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 4835,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.116269,
+      "seated": true
+     },
+     {
+      "first": 5825,
+      "at": "end",
+      "m": [
+       13.305,
+       -20.2,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 5825,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.116268,
+      "seated": true
+     },
+     {
+      "first": 5721,
+      "at": "end",
+      "m": [
+       13.305,
+       -31.8,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.042641,
+      "seated": true
+     },
+     {
+      "first": 5721,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.116334,
+      "seated": true
+     },
+     {
+      "first": 1549,
+      "at": "end",
+      "m": [
+       13.305,
+       15.80001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 1549,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.116333,
+      "seated": true
+     },
+     {
+      "first": 1443,
+      "at": "end",
+      "m": [
+       13.305,
+       4.2,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 1443,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.116267,
+      "seated": true
+     },
+     {
+      "first": 2427,
+      "at": "end",
+      "m": [
+       13.305,
+       35.80001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042572,
+      "seated": true
+     },
+     {
+      "first": 2427,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.116267,
+      "seated": true
+     },
+     {
+      "first": 2331,
+      "at": "end",
+      "m": [
+       13.305,
+       24.2,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042641,
+      "seated": true
+     },
+     {
+      "first": 2331,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.116333,
+      "seated": true
+     },
+     {
+      "first": 3322,
+      "at": "end",
+      "m": [
+       13.305,
+       55.80001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 3322,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.116333,
+      "seated": true
+     },
+     {
+      "first": 3216,
+      "at": "end",
+      "m": [
+       13.305,
+       44.20001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.042571,
+      "seated": true
+     },
+     {
+      "first": 3216,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.116333,
+      "seated": true
+     },
+     {
+      "first": 4633,
+      "at": "end",
+      "m": [
+       26.305,
+       -47.99999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.04389,
+      "seated": true
+     },
+     {
+      "first": 4633,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.073674,
+      "seated": true
+     },
+     {
+      "first": 5509,
+      "at": "end",
+      "m": [
+       26.305,
+       -26.0,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043874,
+      "seated": true
+     },
+     {
+      "first": 5509,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.07367,
+      "seated": true
+     },
+     {
+      "first": 1231,
+      "at": "end",
+      "m": [
+       26.305,
+       10.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043875,
+      "seated": true
+     },
+     {
+      "first": 1231,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.073667,
+      "seated": true
+     },
+     {
+      "first": 2119,
+      "at": "end",
+      "m": [
+       26.305,
+       30.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043875,
+      "seated": true
+     },
+     {
+      "first": 2119,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.073667,
+      "seated": true
+     },
+     {
+      "first": 3004,
+      "at": "end",
+      "m": [
+       26.305,
+       50.00001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043889,
+      "seated": true
+     },
+     {
+      "first": 3004,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.073671,
+      "seated": true
+     },
+     {
+      "first": 4686,
+      "at": "end",
+      "m": [
+       26.305,
+       -42.19999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 4686,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.070021,
+      "seated": true
+     },
+     {
+      "first": 4580,
+      "at": "end",
+      "m": [
+       26.305,
+       -53.79999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 4580,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069975,
+      "seated": true
+     },
+     {
+      "first": 5562,
+      "at": "end",
+      "m": [
+       26.305,
+       -20.2,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 5562,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.070018,
+      "seated": true
+     },
+     {
+      "first": 5456,
+      "at": "end",
+      "m": [
+       26.305,
+       -31.8,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 5456,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.069972,
+      "seated": true
+     },
+     {
+      "first": 1284,
+      "at": "end",
+      "m": [
+       26.305,
+       15.8,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 1284,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.070017,
+      "seated": true
+     },
+     {
+      "first": 1178,
+      "at": "end",
+      "m": [
+       26.305,
+       4.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 1178,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.06997,
+      "seated": true
+     },
+     {
+      "first": 2172,
+      "at": "end",
+      "m": [
+       26.305,
+       35.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043786,
+      "seated": true
+     },
+     {
+      "first": 2172,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.070016,
+      "seated": true
+     },
+     {
+      "first": 2066,
+      "at": "end",
+      "m": [
+       26.305,
+       24.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.043803,
+      "seated": true
+     },
+     {
+      "first": 2066,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.06997,
+      "seated": true
+     },
+     {
+      "first": 3057,
+      "at": "end",
+      "m": [
+       26.305,
+       55.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 3057,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.070019,
+      "seated": true
+     },
+     {
+      "first": 2951,
+      "at": "end",
+      "m": [
+       26.305,
+       44.20001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.043785,
+      "seated": true
+     },
+     {
+      "first": 2951,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.069973,
+      "seated": true
+     },
+     {
+      "first": 3883,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.49999,
+       16.01301
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 3883,
+      "at": "end",
+      "m": [
+       29.305,
+       -47.49999,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 3883,
+      "at": "mast",
+      "m": [
+       27.305,
+       -47.49999,
+       20.04591
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     },
+     {
+      "first": 3903,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.5,
+       16.013
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 3903,
+      "at": "end",
+      "m": [
+       29.305,
+       -26.5,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 3903,
+      "at": "mast",
+      "m": [
+       27.305,
+       -26.49999,
+       20.0459
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 309,
+      "at": "end",
+      "m": [
+       13.305,
+       11.33334,
+       16.01299
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 309,
+      "at": "end",
+      "m": [
+       29.305,
+       11.33334,
+       13.06801
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 309,
+      "at": "mast",
+      "m": [
+       27.305,
+       11.33334,
+       20.04589
+      ],
+      "nearest_edge_intersection_m": 0.0,
+      "seated": true
+     },
+     {
+      "first": 329,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.042459,
+      "seated": true
+     },
+     {
+      "first": 329,
+      "at": "end",
+      "m": [
+       29.305,
+       30.0,
+       13.068
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 329,
+      "at": "mast",
+      "m": [
+       27.305,
+       30.00001,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 349,
+      "at": "end",
+      "m": [
+       13.305,
+       48.66668,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.04246,
+      "seated": true
+     },
+     {
+      "first": 349,
+      "at": "end",
+      "m": [
+       29.305,
+       48.66668,
+       13.06799
+      ],
+      "nearest_edge_intersection_m": 0.070468,
+      "seated": true
+     },
+     {
+      "first": 349,
+      "at": "mast",
+      "m": [
+       27.305,
+       48.66668,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     }
+    ],
+    "unseated": 0,
+    "contacts": {
+     "probe_edges": 105,
+     "return_edges": 137,
+     "both_perimeter": 37,
+     "interior": 68,
+     "interior_over_1mm": 65,
+     "deep": 65,
+     "worst": 2.200000762942753
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 0,
+     "outside_1mm": 0,
+     "max_on_hits_m": 0.000141
+    },
+    "shared_uv": true,
+    "projected_backs": {
+     "body": 2,
+     "window": 0
+    }
+   },
+   {
+    "mast_peaks_m": [
+     30.562988,
+     30.562984,
+     30.562979,
+     30.562975,
+     30.562973
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004849
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.000172
+     },
+     "service": {
+      "n": 23772,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 0,
+    "anchors": [
+     {
+      "first": 406,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.087319,
+      "seated": true
+     },
+     {
+      "first": 406,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.041206,
+      "seated": true
+     },
+     {
+      "first": 411,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.061549,
+      "seated": true
+     },
+     {
+      "first": 411,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.040737,
+      "seated": true
+     },
+     {
+      "first": 485,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 485,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.041222,
+      "seated": true
+     },
+     {
+      "first": 490,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 490,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.040737,
+      "seated": true
+     },
+     {
+      "first": 129,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 129,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.041205,
+      "seated": true
+     },
+     {
+      "first": 134,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 134,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.040707,
+      "seated": true
+     },
+     {
+      "first": 208,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 208,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.041205,
+      "seated": true
+     },
+     {
+      "first": 213,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 213,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.040706,
+      "seated": true
+     },
+     {
+      "first": 287,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 287,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.041205,
+      "seated": true
+     },
+     {
+      "first": 292,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.208823,
+      "seated": true
+     },
+     {
+      "first": 292,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.040739,
+      "seated": true
+     },
+     {
+      "first": 3921,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.061448,
+      "seated": true
+     },
+     {
+      "first": 3921,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 3933,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.065093,
+      "seated": true
+     },
+     {
+      "first": 3933,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 3945,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 2.037897,
+      "seated": true
+     },
+     {
+      "first": 3945,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 3957,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 2.037897,
+      "seated": true
+     },
+     {
+      "first": 3957,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 3969,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 3969,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110029,
+      "seated": true
+     },
+     {
+      "first": 3981,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 3981,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 3993,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 3993,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 4005,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 4005,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 4017,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 4017,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110024,
+      "seated": true
+     },
+     {
+      "first": 4029,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 2.037896,
+      "seated": true
+     },
+     {
+      "first": 4029,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.110015,
+      "seated": true
+     },
+     {
+      "first": 4041,
+      "at": "end",
+      "m": [
+       -24.695,
+       -51.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064063,
+      "seated": true
+     },
+     {
+      "first": 4041,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4053,
+      "at": "end",
+      "m": [
+       -24.695,
+       -45.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 0.064063,
+      "seated": true
+     },
+     {
+      "first": 4053,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4065,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -29.0,
+       0.6415
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4065,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4077,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.64149
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4077,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4089,
+      "at": "wing",
+      "m": [
+       -24.695,
+       7.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4089,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4101,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4101,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4113,
+      "at": "wing",
+      "m": [
+       -24.695,
+       27.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4113,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4125,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.64148
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4125,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4137,
+      "at": "wing",
+      "m": [
+       -24.695,
+       47.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4137,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4149,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.64147
+      ],
+      "nearest_edge_intersection_m": 1.860927,
+      "seated": true
+     },
+     {
+      "first": 4149,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.110061,
+      "seated": true
+     },
+     {
+      "first": 4221,
+      "at": "end",
+      "m": [
+       2.305,
+       -53.79999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4221,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4233,
+      "at": "end",
+      "m": [
+       2.305,
+       -42.19999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4233,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4245,
+      "at": "end",
+      "m": [
+       2.305,
+       -31.8,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4245,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4257,
+      "at": "end",
+      "m": [
+       2.305,
+       -20.2,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.063258,
+      "seated": true
+     },
+     {
+      "first": 4257,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4269,
+      "at": "end",
+      "m": [
+       2.305,
+       4.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4269,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4281,
+      "at": "end",
+      "m": [
+       2.305,
+       15.80001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4281,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4293,
+      "at": "end",
+      "m": [
+       2.305,
+       24.2,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4293,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4305,
+      "at": "end",
+      "m": [
+       2.305,
+       35.80001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.063255,
+      "seated": true
+     },
+     {
+      "first": 4305,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4317,
+      "at": "end",
+      "m": [
+       2.305,
+       44.20001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.063258,
+      "seated": true
+     },
+     {
+      "first": 4317,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4329,
+      "at": "end",
+      "m": [
+       2.305,
+       55.80001,
+       15.8605
+      ],
+      "nearest_edge_intersection_m": 0.063258,
+      "seated": true
+     },
+     {
+      "first": 4329,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.212427,
+      "seated": true
+     },
+     {
+      "first": 4341,
+      "at": "end",
+      "m": [
+       2.305,
+       -47.99999,
+       15.86054
+      ],
+      "nearest_edge_intersection_m": 0.062003,
+      "seated": true
+     },
+     {
+      "first": 4341,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -47.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.20059,
+      "seated": true
+     },
+     {
+      "first": 4353,
+      "at": "end",
+      "m": [
+       2.305,
+       -26.0,
+       15.86053
+      ],
+      "nearest_edge_intersection_m": 0.062006,
+      "seated": true
+     },
+     {
+      "first": 4353,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       -25.99999,
+       21.2415
+      ],
+      "nearest_edge_intersection_m": 0.20059,
+      "seated": true
+     },
+     {
+      "first": 4365,
+      "at": "end",
+      "m": [
+       2.305,
+       10.00001,
+       15.86052
+      ],
+      "nearest_edge_intersection_m": 0.062003,
+      "seated": true
+     },
+     {
+      "first": 4365,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       10.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.20059,
+      "seated": true
+     },
+     {
+      "first": 4377,
+      "at": "end",
+      "m": [
+       2.305,
+       30.0,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.062003,
+      "seated": true
+     },
+     {
+      "first": 4377,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       30.00001,
+       21.24148
+      ],
+      "nearest_edge_intersection_m": 0.20059,
+      "seated": true
+     },
+     {
+      "first": 4389,
+      "at": "end",
+      "m": [
+       2.305,
+       50.00001,
+       15.86051
+      ],
+      "nearest_edge_intersection_m": 0.062006,
+      "seated": true
+     },
+     {
+      "first": 4389,
+      "at": "mast",
+      "m": [
+       -12.24776,
+       50.00001,
+       21.24147
+      ],
+      "nearest_edge_intersection_m": 0.20059,
+      "seated": true
+     },
+     {
+      "first": 4461,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.99999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.274434,
+      "seated": true
+     },
+     {
+      "first": 4461,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.086343,
+      "seated": true
+     },
+     {
+      "first": 4473,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.0,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.274434,
+      "seated": true
+     },
+     {
+      "first": 4473,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.086343,
+      "seated": true
+     },
+     {
+      "first": 4485,
+      "at": "end",
+      "m": [
+       13.305,
+       10.00001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.061822,
+      "seated": true
+     },
+     {
+      "first": 4485,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.086341,
+      "seated": true
+     },
+     {
+      "first": 4497,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.274428,
+      "seated": true
+     },
+     {
+      "first": 4497,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.086342,
+      "seated": true
+     },
+     {
+      "first": 4509,
+      "at": "end",
+      "m": [
+       13.305,
+       50.00001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.061824,
+      "seated": true
+     },
+     {
+      "first": 4509,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.086341,
+      "seated": true
+     },
+     {
+      "first": 4521,
+      "at": "end",
+      "m": [
+       13.305,
+       -42.19999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4521,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.108813,
+      "seated": true
+     },
+     {
+      "first": 4533,
+      "at": "end",
+      "m": [
+       13.305,
+       -53.79999,
+       15.93301
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4533,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -47.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.1089,
+      "seated": true
+     },
+     {
+      "first": 4545,
+      "at": "end",
+      "m": [
+       13.305,
+       -20.2,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.062243,
+      "seated": true
+     },
+     {
+      "first": 4545,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.108616,
+      "seated": true
+     },
+     {
+      "first": 4557,
+      "at": "end",
+      "m": [
+       13.305,
+       -31.8,
+       15.933
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4557,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       -25.99999,
+       25.2415
+      ],
+      "nearest_edge_intersection_m": 0.109098,
+      "seated": true
+     },
+     {
+      "first": 4569,
+      "at": "end",
+      "m": [
+       13.305,
+       15.80001,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4569,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.108813,
+      "seated": true
+     },
+     {
+      "first": 4581,
+      "at": "end",
+      "m": [
+       13.305,
+       4.2,
+       15.93299
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4581,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       10.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.108614,
+      "seated": true
+     },
+     {
+      "first": 4593,
+      "at": "end",
+      "m": [
+       13.305,
+       35.80001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4593,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.108899,
+      "seated": true
+     },
+     {
+      "first": 4605,
+      "at": "end",
+      "m": [
+       13.305,
+       24.2,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.06224,
+      "seated": true
+     },
+     {
+      "first": 4605,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       30.00001,
+       25.24148
+      ],
+      "nearest_edge_intersection_m": 0.10897,
+      "seated": true
+     },
+     {
+      "first": 4617,
+      "at": "end",
+      "m": [
+       13.305,
+       55.80001,
+       15.93297
+      ],
+      "nearest_edge_intersection_m": 0.062243,
+      "seated": true
+     },
+     {
+      "first": 4617,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.108687,
+      "seated": true
+     },
+     {
+      "first": 4629,
+      "at": "end",
+      "m": [
+       13.305,
+       44.20001,
+       15.93298
+      ],
+      "nearest_edge_intersection_m": 0.062243,
+      "seated": true
+     },
+     {
+      "first": 4629,
+      "at": "mast",
+      "m": [
+       -11.57846,
+       50.00001,
+       25.24147
+      ],
+      "nearest_edge_intersection_m": 0.109099,
+      "seated": true
+     },
+     {
+      "first": 401,
+      "at": "end",
+      "m": [
+       26.305,
+       -42.19999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 401,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.04509,
+      "seated": true
+     },
+     {
+      "first": 480,
+      "at": "end",
+      "m": [
+       26.305,
+       -20.2,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.070105,
+      "seated": true
+     },
+     {
+      "first": 480,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.045088,
+      "seated": true
+     },
+     {
+      "first": 124,
+      "at": "end",
+      "m": [
+       26.305,
+       15.8,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.070105,
+      "seated": true
+     },
+     {
+      "first": 124,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.045129,
+      "seated": true
+     },
+     {
+      "first": 203,
+      "at": "end",
+      "m": [
+       26.305,
+       35.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 203,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.045129,
+      "seated": true
+     },
+     {
+      "first": 282,
+      "at": "end",
+      "m": [
+       26.305,
+       55.80001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.070105,
+      "seated": true
+     },
+     {
+      "first": 282,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.045088,
+      "seated": true
+     },
+     {
+      "first": 396,
+      "at": "end",
+      "m": [
+       26.305,
+       -47.99999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.070127,
+      "seated": true
+     },
+     {
+      "first": 396,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.04926,
+      "seated": true
+     },
+     {
+      "first": 475,
+      "at": "end",
+      "m": [
+       26.305,
+       -26.0,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.070117,
+      "seated": true
+     },
+     {
+      "first": 475,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.049256,
+      "seated": true
+     },
+     {
+      "first": 119,
+      "at": "end",
+      "m": [
+       26.305,
+       10.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.070127,
+      "seated": true
+     },
+     {
+      "first": 119,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.049314,
+      "seated": true
+     },
+     {
+      "first": 198,
+      "at": "end",
+      "m": [
+       26.305,
+       30.0,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.070117,
+      "seated": true
+     },
+     {
+      "first": 198,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.049312,
+      "seated": true
+     },
+     {
+      "first": 277,
+      "at": "end",
+      "m": [
+       26.305,
+       50.00001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.070117,
+      "seated": true
+     },
+     {
+      "first": 277,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.049256,
+      "seated": true
+     },
+     {
+      "first": 391,
+      "at": "end",
+      "m": [
+       26.305,
+       -53.79999,
+       13.54394
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 391,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -47.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.058325,
+      "seated": true
+     },
+     {
+      "first": 470,
+      "at": "end",
+      "m": [
+       26.305,
+       -31.8,
+       13.54393
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 470,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.058318,
+      "seated": true
+     },
+     {
+      "first": 114,
+      "at": "end",
+      "m": [
+       26.305,
+       4.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.070113,
+      "seated": true
+     },
+     {
+      "first": 114,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.058405,
+      "seated": true
+     },
+     {
+      "first": 193,
+      "at": "end",
+      "m": [
+       26.305,
+       24.2,
+       13.54392
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 193,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.058403,
+      "seated": true
+     },
+     {
+      "first": 272,
+      "at": "end",
+      "m": [
+       26.305,
+       44.20001,
+       13.54391
+      ],
+      "nearest_edge_intersection_m": 0.070104,
+      "seated": true
+     },
+     {
+      "first": 272,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.00001,
+       30.24147
+      ],
+      "nearest_edge_intersection_m": 0.05832,
+      "seated": true
+     },
+     {
+      "first": 305,
+      "at": "end",
+      "m": [
+       13.305,
+       -47.49999,
+       16.01301
+      ],
+      "nearest_edge_intersection_m": 0.059547,
+      "seated": true
+     },
+     {
+      "first": 305,
+      "at": "end",
+      "m": [
+       29.305,
+       -47.49999,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.062273,
+      "seated": true
+     },
+     {
+      "first": 305,
+      "at": "mast",
+      "m": [
+       27.305,
+       -47.49999,
+       20.04591
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     },
+     {
+      "first": 325,
+      "at": "end",
+      "m": [
+       13.305,
+       -26.5,
+       16.013
+      ],
+      "nearest_edge_intersection_m": 0.059548,
+      "seated": true
+     },
+     {
+      "first": 325,
+      "at": "end",
+      "m": [
+       29.305,
+       -26.5,
+       13.06802
+      ],
+      "nearest_edge_intersection_m": 0.062272,
+      "seated": true
+     },
+     {
+      "first": 325,
+      "at": "mast",
+      "m": [
+       27.305,
+       -26.49999,
+       20.0459
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 8,
+      "at": "end",
+      "m": [
+       13.305,
+       11.33334,
+       16.01299
+      ],
+      "nearest_edge_intersection_m": 0.059548,
+      "seated": true
+     },
+     {
+      "first": 8,
+      "at": "end",
+      "m": [
+       29.305,
+       11.33334,
+       13.06801
+      ],
+      "nearest_edge_intersection_m": 0.062273,
+      "seated": true
+     },
+     {
+      "first": 8,
+      "at": "mast",
+      "m": [
+       27.305,
+       11.33334,
+       20.04589
+      ],
+      "nearest_edge_intersection_m": 0.0,
+      "seated": true
+     },
+     {
+      "first": 28,
+      "at": "end",
+      "m": [
+       13.305,
+       30.0,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.059548,
+      "seated": true
+     },
+     {
+      "first": 28,
+      "at": "end",
+      "m": [
+       29.305,
+       30.0,
+       13.068
+      ],
+      "nearest_edge_intersection_m": 0.062273,
+      "seated": true
+     },
+     {
+      "first": 28,
+      "at": "mast",
+      "m": [
+       27.305,
+       30.00001,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036822,
+      "seated": true
+     },
+     {
+      "first": 48,
+      "at": "end",
+      "m": [
+       13.305,
+       48.66668,
+       16.01298
+      ],
+      "nearest_edge_intersection_m": 0.059548,
+      "seated": true
+     },
+     {
+      "first": 48,
+      "at": "end",
+      "m": [
+       29.305,
+       48.66668,
+       13.06799
+      ],
+      "nearest_edge_intersection_m": 0.062273,
+      "seated": true
+     },
+     {
+      "first": 48,
+      "at": "mast",
+      "m": [
+       27.305,
+       48.66668,
+       20.04588
+      ],
+      "nearest_edge_intersection_m": 0.036821,
+      "seated": true
+     }
+    ],
+    "unseated": 0,
+    "contacts": {
+     "probe_edges": 78,
+     "return_edges": 102,
+     "both_perimeter": 39,
+     "interior": 39,
+     "interior_over_1mm": 39,
+     "deep": 39,
+     "worst": 2.200000762942753
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 0,
+     "outside_1mm": 0,
+     "max_on_hits_m": 2e-06
+    },
+    "shared_uv": true,
+    "projected_backs": {
+     "body": 2,
+     "window": 1
+    }
+   },
+   {
+    "mast_peaks_m": [
+     30.562988,
+     30.562984,
+     30.562979,
+     30.562975,
+     30.562973
+    ],
+    "area_samples": {
+     "ends": {
+      "n": 58520,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 0.004848
+     },
+     "curtain": {
+      "n": 27258,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 3e-06
+     },
+     "service": {
+      "n": 23772,
+      "miss": 0,
+      "miss_by_level": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "max_on_match": 1e-06
+     }
+    },
+    "miss": 0,
+    "anchors": [
+     {
+      "first": 412,
+      "at": "grade",
+      "m": [
+       -24.98705,
+       -44.93721,
+       1e-05
+      ],
+      "nearest_edge_intersection_m": 2.971291,
+      "seated": true
+     },
+     {
+      "first": 412,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -48.0,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.052495,
+      "seated": true
+     },
+     {
+      "first": 428,
+      "at": "wing",
+      "m": [
+       -24.695,
+       -23.0,
+       0.62
+      ],
+      "nearest_edge_intersection_m": 2.283119,
+      "seated": true
+     },
+     {
+      "first": 428,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.052495,
+      "seated": true
+     },
+     {
+      "first": 444,
+      "at": "wing",
+      "m": [
+       -24.695,
+       13.0,
+       0.62
+      ],
+      "nearest_edge_intersection_m": 2.283119,
+      "seated": true
+     },
+     {
+      "first": 444,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.0,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.052497,
+      "seated": true
+     },
+     {
+      "first": 460,
+      "at": "wing",
+      "m": [
+       -24.695,
+       33.0,
+       0.61999
+      ],
+      "nearest_edge_intersection_m": 2.283119,
+      "seated": true
+     },
+     {
+      "first": 460,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.052495,
+      "seated": true
+     },
+     {
+      "first": 476,
+      "at": "wing",
+      "m": [
+       -24.695,
+       53.0,
+       0.61999
+      ],
+      "nearest_edge_intersection_m": 2.283119,
+      "seated": true
+     },
+     {
+      "first": 476,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.0,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.052495,
+      "seated": true
+     },
+     {
+      "first": 400,
+      "at": "end",
+      "m": [
+       26.59588,
+       -53.84554,
+       13.41296
+      ],
+      "nearest_edge_intersection_m": 0.25751,
+      "seated": true
+     },
+     {
+      "first": 400,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -48.0,
+       30.2241
+      ],
+      "nearest_edge_intersection_m": 0.051683,
+      "seated": true
+     },
+     {
+      "first": 404,
+      "at": "end",
+      "m": [
+       26.59536,
+       -48.0,
+       13.41306
+      ],
+      "nearest_edge_intersection_m": 0.24643,
+      "seated": true
+     },
+     {
+      "first": 404,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -48.0,
+       30.2415
+      ],
+      "nearest_edge_intersection_m": 0.056918,
+      "seated": true
+     },
+     {
+      "first": 408,
+      "at": "end",
+      "m": [
+       26.59483,
+       -42.15462,
+       13.41316
+      ],
+      "nearest_edge_intersection_m": 0.240615,
+      "seated": true
+     },
+     {
+      "first": 408,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -48.0,
+       30.2589
+      ],
+      "nearest_edge_intersection_m": 0.062153,
+      "seated": true
+     },
+     {
+      "first": 416,
+      "at": "end",
+      "m": [
+       26.59588,
+       -31.84554,
+       13.41296
+      ],
+      "nearest_edge_intersection_m": 0.257507,
+      "seated": true
+     },
+     {
+      "first": 416,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.22409
+      ],
+      "nearest_edge_intersection_m": 0.051687,
+      "seated": true
+     },
+     {
+      "first": 420,
+      "at": "end",
+      "m": [
+       26.59536,
+       -26.0,
+       13.41306
+      ],
+      "nearest_edge_intersection_m": 0.246429,
+      "seated": true
+     },
+     {
+      "first": 420,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.056922,
+      "seated": true
+     },
+     {
+      "first": 424,
+      "at": "end",
+      "m": [
+       26.59483,
+       -20.15462,
+       13.41316
+      ],
+      "nearest_edge_intersection_m": 0.240615,
+      "seated": true
+     },
+     {
+      "first": 424,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       -25.99999,
+       30.25889
+      ],
+      "nearest_edge_intersection_m": 0.062156,
+      "seated": true
+     },
+     {
+      "first": 432,
+      "at": "end",
+      "m": [
+       26.59588,
+       4.15446,
+       13.41295
+      ],
+      "nearest_edge_intersection_m": 0.257508,
+      "seated": true
+     },
+     {
+      "first": 432,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.0,
+       30.22409
+      ],
+      "nearest_edge_intersection_m": 0.051685,
+      "seated": true
+     },
+     {
+      "first": 436,
+      "at": "end",
+      "m": [
+       26.59536,
+       10.0,
+       13.41305
+      ],
+      "nearest_edge_intersection_m": 0.246429,
+      "seated": true
+     },
+     {
+      "first": 436,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.0,
+       30.24149
+      ],
+      "nearest_edge_intersection_m": 0.05692,
+      "seated": true
+     },
+     {
+      "first": 440,
+      "at": "end",
+      "m": [
+       26.59483,
+       15.84538,
+       13.41315
+      ],
+      "nearest_edge_intersection_m": 0.240612,
+      "seated": true
+     },
+     {
+      "first": 440,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       10.0,
+       30.25889
+      ],
+      "nearest_edge_intersection_m": 0.062155,
+      "seated": true
+     },
+     {
+      "first": 448,
+      "at": "end",
+      "m": [
+       26.59588,
+       24.15446,
+       13.41295
+      ],
+      "nearest_edge_intersection_m": 0.25751,
+      "seated": true
+     },
+     {
+      "first": 448,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.22408
+      ],
+      "nearest_edge_intersection_m": 0.051687,
+      "seated": true
+     },
+     {
+      "first": 452,
+      "at": "end",
+      "m": [
+       26.59536,
+       30.0,
+       13.41305
+      ],
+      "nearest_edge_intersection_m": 0.246431,
+      "seated": true
+     },
+     {
+      "first": 452,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.056922,
+      "seated": true
+     },
+     {
+      "first": 456,
+      "at": "end",
+      "m": [
+       26.59483,
+       35.84538,
+       13.41315
+      ],
+      "nearest_edge_intersection_m": 0.240618,
+      "seated": true
+     },
+     {
+      "first": 456,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       30.00001,
+       30.25888
+      ],
+      "nearest_edge_intersection_m": 0.062156,
+      "seated": true
+     },
+     {
+      "first": 464,
+      "at": "end",
+      "m": [
+       26.59588,
+       44.15446,
+       13.41294
+      ],
+      "nearest_edge_intersection_m": 0.257508,
+      "seated": true
+     },
+     {
+      "first": 464,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.0,
+       30.22408
+      ],
+      "nearest_edge_intersection_m": 0.051683,
+      "seated": true
+     },
+     {
+      "first": 468,
+      "at": "end",
+      "m": [
+       26.59536,
+       50.0,
+       13.41304
+      ],
+      "nearest_edge_intersection_m": 0.246429,
+      "seated": true
+     },
+     {
+      "first": 468,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.0,
+       30.24148
+      ],
+      "nearest_edge_intersection_m": 0.056918,
+      "seated": true
+     },
+     {
+      "first": 472,
+      "at": "end",
+      "m": [
+       26.59483,
+       55.84538,
+       13.41314
+      ],
+      "nearest_edge_intersection_m": 0.240616,
+      "seated": true
+     },
+     {
+      "first": 472,
+      "at": "mast",
+      "m": [
+       -10.74185,
+       50.0,
+       30.25888
+      ],
+      "nearest_edge_intersection_m": 0.062153,
+      "seated": true
+     }
+    ],
+    "unseated": 0,
+    "contacts": {
+     "probe_edges": 20,
+     "return_edges": 83,
+     "both_perimeter": 2,
+     "interior": 18,
+     "interior_over_1mm": 18,
+     "deep": 18,
+     "worst": 2.200000762942753
+    },
+    "stair": {
+     "n": 84656,
+     "empty": 0,
+     "outside_1mm": 84656,
+     "max_on_hits_m": 0.128676
+    },
+    "shared_uv": true,
+    "projected_backs": {
+     "body": 0,
+     "window": 101
+    }
+   }
+  ],
+  "profile": [
+   {
+    "n": 21588,
+    "empty": 0,
+    "max_m": 1.296604,
+    "p90_m": 0.0,
+    "beyond_25cm": 22
+   },
+   {
+    "n": 21588,
+    "empty": 0,
+    "max_m": 1.270659,
+    "p90_m": 0.131103,
+    "beyond_25cm": 61
+   }
+  ],
+  "grade": [
+   {
+    "base_edges_mm_m": [
+     [
+      0,
+      790.021
+     ],
+     [
+      441,
+      26.4
+     ],
+     [
+      221,
+      10.629
+     ],
+     [
+      401,
+      6.769
+     ],
+     [
+      442,
+      6.6
+     ],
+     [
+      291,
+      6.0
+     ],
+     [
+      241,
+      2.291
+     ],
+     [
+      256,
+      1.89
+     ],
+     [
+      227,
+      1.89
+     ]
+    ],
+    "total_edges_below_0_5m": 854.994,
+    "at_zero_within_1mm": 790.021,
+    "min_vertex_m": -9e-06,
+    "top10_horizontal_base_mm_m2": [
+     [
+      0,
+      1953.789
+     ],
+     [
+      326,
+      4.895
+     ],
+     [
+      327,
+      1.286
+     ],
+     [
+      291,
+      0.89
+     ],
+     [
+      321,
+      0.791
+     ]
+    ],
+    "plan_m2": 6860.5708,
+    "touch_1mm_m2": 1953.7891,
+    "gap_1_to_5mm_m2": 0.0,
+    "gap_5_to_80mm_m2": 0.0165,
+    "gap_80_to_350mm_m2": 8.3896,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4898.3757,
+    "min_plan_m": -9e-06,
+    "coverage_m": 0.12838429
+   },
+   {
+    "base_edges_mm_m": [
+     [
+      0,
+      744.025
+     ],
+     [
+      221,
+      10.629
+     ],
+     [
+      401,
+      6.769
+     ],
+     [
+      291,
+      6.0
+     ],
+     [
+      266,
+      0.72
+     ],
+     [
+      446,
+      0.36
+     ]
+    ],
+    "total_edges_below_0_5m": 768.503,
+    "at_zero_within_1mm": 744.025,
+    "min_vertex_m": -9e-06,
+    "top10_horizontal_base_mm_m2": [
+     [
+      0,
+      1922.406
+     ],
+     [
+      291,
+      0.89
+     ],
+     [
+      321,
+      0.775
+     ]
+    ],
+    "plan_m2": 6857.9666,
+    "touch_1mm_m2": 1922.4063,
+    "gap_1_to_5mm_m2": 0.0165,
+    "gap_5_to_80mm_m2": 0.1319,
+    "gap_80_to_350mm_m2": 2.2581,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4933.1538,
+    "min_plan_m": -9e-06,
+    "coverage_m": 0.12838429
+   },
+   {
+    "base_edges_mm_m": [
+     [
+      0,
+      772.066
+     ],
+     [
+      221,
+      7.6
+     ],
+     [
+      382,
+      5.8
+     ]
+    ],
+    "total_edges_below_0_5m": 785.466,
+    "at_zero_within_1mm": 772.066,
+    "min_vertex_m": -9e-06,
+    "top10_horizontal_base_mm_m2": [
+     [
+      0,
+      1919.011
+     ]
+    ],
+    "plan_m2": 6852.4119,
+    "touch_1mm_m2": 1919.0109,
+    "gap_1_to_5mm_m2": 0.0,
+    "gap_5_to_80mm_m2": 0.1154,
+    "gap_80_to_350mm_m2": 11.9004,
+    "under_5mm_m2": 0.0,
+    "elevated_over_350mm_m2": 4921.3853,
+    "min_plan_m": -9e-06,
+    "coverage_m": 0.12838429
+   }
+  ]
+ }
+}

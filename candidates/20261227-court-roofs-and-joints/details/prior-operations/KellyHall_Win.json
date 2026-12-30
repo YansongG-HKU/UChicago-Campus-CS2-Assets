@@ -1,0 +1,54 @@
+{
+ "normal_move": [
+  [
+   6,
+   76
+  ],
+  [
+   6,
+   80
+  ]
+ ],
+ "share_same_uv": true,
+ "triangles": 200,
+ "max_shift": 0.738000512172403,
+ "before": {
+  "samples": 800,
+  "area_m2": 267.5132,
+  "no_match_m2": 8.8521,
+  "different_uv_m2": 7.5645,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 3e-07,
+  "offset_m_p95": 0.527
+ },
+ "after": {
+  "samples": 800,
+  "area_m2": 267.5132,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 0.0,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 2e-07,
+  "offset_m_p95": 0.492
+ },
+ "model": {
+  "before": 200,
+  "after": 200,
+  "before_topology": {
+   "open_edges": 400,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 400,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "5ccc9eb0d3379581c16d5427a20d2ee10d935c35aa66443ed1e95db8c4eb1537",
+  "after_sha": "0e4f7b2330ecbd725f6b5e9d6bdb4f2afa2db5da43d3abb7b97f00aa6e371044",
+  "delta_bytes": 704
+ }
+}

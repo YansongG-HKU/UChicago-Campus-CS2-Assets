@@ -1,0 +1,271 @@
+{
+  "sources": [
+    {
+      "repo": "UChicago-Campus-CS2-Assets",
+      "pull": 2,
+      "head": "5069b1a01968a88b59da06a119326c00f26c4afd",
+      "base": "2a92e2e96ac2b9a333ef525bcc00698a21e154fa",
+      "complete": "20261227-chicago-windows-and-vertex-frames",
+      "count": 88
+    },
+    {
+      "repo": "Columbia-CS2-Assets",
+      "pull": 1,
+      "head": "00c62c4f09faa4f98f3d600ab8b8ba2ef18bc7d1",
+      "base": "98587eeddab6ddf83a0c562efbf449207d633582",
+      "complete": "20261227-morningside-apse-and-sills",
+      "count": 19
+    },
+    {
+      "repo": "Penn-CS2-Assets",
+      "pull": 1,
+      "head": "f34b124e5906bc024e062b27a620f613b0f124fc",
+      "base": "3a7097a0ef154f454e0ce67da0b26c37c26bfed4",
+      "complete": "20261227-penn-window-precision",
+      "count": 46
+    }
+  ],
+  "targets": {
+    "Chicago/BurtonJudsonCourts": {
+      "i": 0,
+      "dir": "candidates/20261227-burton-courtyard",
+      "evidence": "evidence.json",
+      "archive": [
+        11618211,
+        "a22f9f1b10c0478ffbc492a90ba4c38593f0ba785d8ef9b75b18f1f30182a7dc"
+      ]
+    },
+    "Chicago/WieboldtHall": {
+      "i": 0,
+      "dir": "candidates/20261227-wieboldt-steps-and-crest",
+      "evidence": "evidence.json",
+      "archive": [
+        16731436,
+        "9c6050ae8865b35f237268ca039941c57601500bd47f3772256a4c33f1a59672"
+      ]
+    },
+    "Chicago/SocialSciencesResearch": {
+      "i": 0,
+      "dir": "candidates/20261227-window-transition-trials",
+      "evidence": "measurements/SocialSciencesResearch.json"
+    },
+    "Chicago/TaftHouse": {
+      "i": 0,
+      "dir": "candidates/20261227-window-transition-trials",
+      "evidence": "measurements/TaftHouse.json",
+      "archive": [
+        1294063,
+        "78e6895b0d9e8c83f92e64427e37fac7582c2b90a6381c2460d684963eb58409"
+      ]
+    },
+    "Chicago/JonesLaboratory": {
+      "i": 0,
+      "dir": "candidates/20261227-window-transition-trials",
+      "evidence": "measurements/JonesLaboratory.json",
+      "archive": [
+        3483914,
+        "72c432d311faf5ba3075a6a182b705ebf283cbda4411f8296fed66d792629414"
+      ]
+    },
+    "Chicago/BakerDining": {
+      "i": 0,
+      "dir": "candidates/20261228-baker-entrance-and-folds",
+      "evidence": "evidence/BakerDining.json",
+      "archive": [
+        317333,
+        "56f6e17a56ed70b537f865aba5e2b0b49e58baabc411821c8bd0ee27084be90c"
+      ],
+      "alternates": [
+        "candidates/20261228-baker-entrance-and-folds/fixed"
+      ]
+    },
+    "Chicago/BoothHarperCenter": {
+      "i": 0,
+      "dir": "candidates/20261228-booth-entry-and-vaults",
+      "evidence": "evidence/BoothHarperCenter.json"
+    },
+    "Chicago/CampusNorthResidential": {
+      "i": 0,
+      "dir": "candidates/20261228-campus-north-bridge-and-green-roofs",
+      "evidence": "evidence/CampusNorthResidential.json"
+    },
+    "Chicago/ClassicsBuilding": {
+      "i": 0,
+      "dir": "candidates/20261228-classics-stacks-and-bays",
+      "evidence": "evidence/ClassicsBuilding.json"
+    },
+    "Chicago/CobbGate": {
+      "i": 0,
+      "dir": "candidates/20261228-cobb-gate-carvings",
+      "evidence": "evidence/CobbGate.json"
+    },
+    "Chicago/EckhartHall": {
+      "i": 0,
+      "dir": "candidates/20261228-eckhart-gables-and-bridge",
+      "evidence": "evidence/EckhartHall.json"
+    },
+    "Chicago/FosterHall": {
+      "i": 0,
+      "dir": "candidates/20261228-foster-arches-and-spires",
+      "evidence": "evidence/FosterHall.json"
+    },
+    "Chicago/GatesBlakeHall": {
+      "i": 0,
+      "dir": "candidates/20261228-gates-blake-bays-and-crowns",
+      "evidence": "evidence/GatesBlakeHall.json"
+    },
+    "Chicago/GordonParksArtsHall": {
+      "i": 0,
+      "dir": "candidates/20261228-gordon-piers-and-roof",
+      "evidence": "evidence/GordonParksArtsHall.json"
+    },
+    "Chicago/HaskellHall": {
+      "i": 0,
+      "dir": "candidates/20261228-haskell-portal-and-gable",
+      "evidence": "evidence/HaskellHall.json"
+    },
+    "Chicago/ISAC": {
+      "i": 0,
+      "dir": "candidates/20261228-isac-west-bays-and-ridges",
+      "evidence": "evidence/ISAC.json"
+    },
+    "Chicago/MandelHall": {
+      "i": 0,
+      "dir": "candidates/20261228-mandel-gables-and-feet",
+      "evidence": "evidence/MandelHall.json"
+    },
+    "Chicago/SaiehNorthPavilion": {
+      "i": 0,
+      "dir": "candidates/20261228-north-pavilion-and-link",
+      "evidence": "evidence/SaiehNorthPavilion.json"
+    },
+    "Chicago/ReynoldsClubhouse": {
+      "i": 0,
+      "dir": "candidates/20261228-reynolds-pots-and-transoms",
+      "evidence": "evidence/ReynoldsClubhouse.json"
+    },
+    "Chicago/RGGEast": {
+      "i": 0,
+      "dir": "candidates/20261228-rgg-east-window-layers",
+      "evidence": "evidence/RGGEast.json",
+      "archive": [
+        2821806,
+        "eba9066b68ac86c088d8b2726a28e50fc3fa43ecae5a823e3b9afcec0a6d071e"
+      ]
+    },
+    "Chicago/DavidRubensteinForum": {
+      "i": 0,
+      "dir": "candidates/20261228-rooflines-and-bearings",
+      "evidence": "evidence/DavidRubensteinForum.json",
+      "archive": [
+        1016881,
+        "fcfe7f414996bd212fa8a209d02a2fe13dc6ca75196c752b640034ab8aa1cdf7"
+      ]
+    },
+    "Chicago/JuddHall": {
+      "i": 0,
+      "dir": "candidates/20261228-rooflines-and-bearings",
+      "evidence": "evidence/JuddHall.json",
+      "archive": [
+        4069377,
+        "11a389815fdffab3b6d46e9e3d56b24811883362e24582b9abd8bccea128b876"
+      ]
+    },
+    "Chicago/AnatomyBuilding": {
+      "i": 0,
+      "dir": "candidates/20261228-rooflines-and-bearings",
+      "evidence": "evidence/AnatomyBuilding.json",
+      "archive": [
+        3534425,
+        "c7dbe09cdab922c2781f1998cba0235c4f29cb349c76616598bc2123654cda12"
+      ]
+    },
+    "Chicago/ZoologyBuilding": {
+      "i": 0,
+      "dir": "candidates/20261228-rooflines-and-bearings",
+      "evidence": "evidence/ZoologyBuilding.json",
+      "archive": [
+        3600130,
+        "c01ebc75350fc7c4614b7cf44710f7d4f8d929b8056da9f2a9f8ec8ee49676e7"
+      ]
+    },
+    "Chicago/RosenwaldWalker": {
+      "i": 0,
+      "dir": "candidates/20261228-rosenwald-walker-portals-and-spire",
+      "evidence": "evidence/RosenwaldWalker.json"
+    },
+    "Chicago/RyersonLaboratory": {
+      "i": 0,
+      "dir": "candidates/20261228-ryerson-steps-and-turret",
+      "evidence": "evidence/RyersonLaboratory.json"
+    },
+    "Chicago/SaiehHall": {
+      "i": 0,
+      "dir": "candidates/20261228-saieh-arcades-and-belfry",
+      "evidence": "evidence/SaiehHall.json"
+    },
+    "Chicago/SnellHitchcock": {
+      "i": 0,
+      "dir": "candidates/20261228-snell-court-and-turrets",
+      "evidence": "evidence/SnellHitchcock.json"
+    },
+    "Chicago/StuartHall": {
+      "i": 0,
+      "dir": "candidates/20261228-stuart-portals-and-arches",
+      "evidence": "evidence/StuartHall.json"
+    },
+    "Chicago/SunnyGymnasium": {
+      "i": 0,
+      "dir": "candidates/20261228-sunny-arches-and-landing",
+      "evidence": "evidence/SunnyGymnasium.json"
+    },
+    "Chicago/SwiftHall": {
+      "i": 0,
+      "dir": "candidates/20261228-swift-courses-and-spire",
+      "evidence": "evidence/SwiftHall.json"
+    },
+    "Columbia/LernerHall": {
+      "i": 1,
+      "dir": "candidates/20261227-lerner-base-and-portal",
+      "evidence": "evidence.json",
+      "archive": [
+        8046248,
+        "042d03bcc9116d0570fa6efdb7a7dd935d6cffe7be98015381e159f11ba78f4b"
+      ]
+    },
+    "Columbia/ButlerLibrary": {
+      "i": 1,
+      "dir": "candidates/20261228-butler-sashes-and-lintels",
+      "evidence": "evidence/ButlerLibrary.json"
+    },
+    "Columbia/EarlHall": {
+      "i": 1,
+      "dir": "candidates/20261228-columbia-sections-and-earl",
+      "evidence": "evidence/EarlHall.json"
+    },
+    "Columbia/UrisHall": {
+      "i": 1,
+      "dir": "candidates/20261228-uris-terraces-and-glazing",
+      "evidence": "evidence/UrisHall.json"
+    },
+    "Penn/HillCollegeHouse": {
+      "i": 2,
+      "dir": "candidates/20261227-hill-north-curb",
+      "evidence": "evidence.json",
+      "archive": [
+        6598155,
+        "e73b11b3d9014f28b30cac3f30511e7d5d1ef092ad2f13758367bf3408792cc3"
+      ]
+    },
+    "Penn/FranklinField": {
+      "i": 2,
+      "dir": "candidates/20261228-franklin-field-terraces",
+      "evidence": "evidence/FranklinField.json"
+    },
+    "Penn/QuadMemorialTower": {
+      "i": 2,
+      "dir": "candidates/20261228-memorial-tower-arch-and-dormers",
+      "evidence": "evidence/QuadMemorialTower.json"
+    }
+  }
+}

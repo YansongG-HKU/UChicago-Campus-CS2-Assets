@@ -1,0 +1,622 @@
+{
+  "zlib": "1.3.2",
+  "assets": {
+    "Chicago/AnatomyBuilding": {
+      "base": "AnatomyBuilding",
+      "original": {
+        "AnatomyBuilding.fbx": "db39c6dbfadde309ce59c9075b443db4cff60416faf10c31a1c132d3f2862ea5",
+        "AnatomyBuilding_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "AnatomyBuilding_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "AnatomyBuilding_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "AnatomyBuilding_LOD1.fbx": "f5568b3183452638d73ec2860ef7447301c525e13212d1d40335e24d424228fc",
+        "AnatomyBuilding_LOD1_Win.fbx": "10f87c6d9a63197ba15859a5823dfec2a5fea956d9d5811209f31a5811ffb444",
+        "AnatomyBuilding_LOD2.fbx": "52dc867315bf4e5e6273539ad17fc2eb3286fb5a60f6f615a1be31479093f635",
+        "AnatomyBuilding_LOD2_BaseColor.png": "10a81417ef11d93b5a0a56d7fff6733ccba5f6e533261bd3b15eb0e723e34a22",
+        "AnatomyBuilding_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "AnatomyBuilding_LOD2_Emissive.png": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+        "AnatomyBuilding_LOD2_MaskMap.png": "f4273df530a7ddae2eb5c31b2b321f6aa5f1dc0938d99793892c9c1bebef8e13",
+        "AnatomyBuilding_LOD2_Normal.png": "8c756b655ed00e90d6d17e925491028db74b3ede15b787f544349b1137c629ad",
+        "AnatomyBuilding_LOD2_Win.fbx": "dd5b62220db058d812f45fd8b4a14c04eba5a5218446b276f811e9abea229ce5",
+        "AnatomyBuilding_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "AnatomyBuilding_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "AnatomyBuilding_Win.fbx": "36eb91923ba9f9638190f56e2fe5c267606b9b1999534a1d5993d3d9d5608f16",
+        "settings.json": "c0de2f84aa9844e02a36709bf9ae51b54be63bd620006f6ad860c998dc075d04"
+      },
+      "final": {
+        "AnatomyBuilding.fbx": "4d70bc96873426fdffd97cce4501177de2d72000cd8f58d3c15d29f6cc4c5bd2",
+        "AnatomyBuilding_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "AnatomyBuilding_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "AnatomyBuilding_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "AnatomyBuilding_LOD1.fbx": "b2508185cc6fbb09b049c961cb9bb8c8727da16d3cec249b0a148967383890bb",
+        "AnatomyBuilding_LOD1_Win.fbx": "10f87c6d9a63197ba15859a5823dfec2a5fea956d9d5811209f31a5811ffb444",
+        "AnatomyBuilding_LOD2.fbx": "c1304d96e64e83f7abef6e8f22c152054261d498985dc3e4fa72e5b12883777a",
+        "AnatomyBuilding_LOD2_BaseColor.png": "6ac069f162e7d6ffdfefe6f5902055ade6ac9c71934fc22349651b556ac28837",
+        "AnatomyBuilding_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "AnatomyBuilding_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "AnatomyBuilding_LOD2_MaskMap.png": "088ad96278d13bbd7d6c0b184f3fa2aef7c3f9c807cbd60280966387e91bd43f",
+        "AnatomyBuilding_LOD2_Normal.png": "15b2a12c2fa43a8594a9b607b03e007db9204fc4a3f91fcad87a04fe2fbf9f92",
+        "AnatomyBuilding_LOD2_Win.fbx": "dd5b62220db058d812f45fd8b4a14c04eba5a5218446b276f811e9abea229ce5",
+        "AnatomyBuilding_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "AnatomyBuilding_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "AnatomyBuilding_Win.fbx": "36eb91923ba9f9638190f56e2fe5c267606b9b1999534a1d5993d3d9d5608f16",
+        "settings.json": "c0de2f84aa9844e02a36709bf9ae51b54be63bd620006f6ad860c998dc075d04"
+      },
+      "patches": {
+        "AnatomyBuilding.fbx": {
+          "delta_bytes": 63433,
+          "delta_sha256": "f5fd50753c8b43fb643aeca7bba03ecabcd629765c848d33f1bbffd34b7db0b2",
+          "bytes": 1398620
+        },
+        "AnatomyBuilding_LOD1.fbx": {
+          "delta_bytes": 41173,
+          "delta_sha256": "2440660ee467eafd401b40c22164e227c9ae76dc7ffc1f16f5248930b6226f94",
+          "bytes": 431100
+        },
+        "AnatomyBuilding_LOD2.fbx": {
+          "delta_bytes": 21077,
+          "delta_sha256": "fc73fd06ead20e412c8892f789691dc28d750294fd2d6baae09650cce36a8568",
+          "bytes": 37692
+        },
+        "AnatomyBuilding_LOD2_BaseColor.png": {
+          "delta_bytes": 459867,
+          "delta_sha256": "996805854a3dcd5d0b062c3567425aa1e72c9ce53c94e514cddfb2df7deb1f88",
+          "bytes": 459841
+        },
+        "AnatomyBuilding_LOD2_ControlMask.png": {
+          "delta_bytes": 155,
+          "delta_sha256": "42ac9dff1732853ae045f6dfd5caeb22d74a36f93a5b5a0410f5f03e40d5ee23",
+          "bytes": 4144
+        },
+        "AnatomyBuilding_LOD2_Emissive.png": {
+          "delta_bytes": 122,
+          "delta_sha256": "25d1c8eb21cb06291cd5fc513107653c1d835d1720052fe61ef548b8ea0d944e",
+          "bytes": 3129
+        },
+        "AnatomyBuilding_LOD2_MaskMap.png": {
+          "delta_bytes": 39095,
+          "delta_sha256": "85eba19f338a4c3b06b3a71f88e0436ab410e18167e091438964a15048940fe9",
+          "bytes": 40787
+        },
+        "AnatomyBuilding_LOD2_Normal.png": {
+          "delta_bytes": 247650,
+          "delta_sha256": "7855b13a958ade421bc237c5c72732d5f1dacd7fde48f237521f31c941a03b31",
+          "bytes": 247630
+        }
+      },
+      "removed": []
+    },
+    "Chicago/BeecherHall": {
+      "base": "BeecherHall",
+      "original": {
+        "BeecherHall.fbx": "341041c92b6d0c499be401bb34bd11fb26703e75de40835178951fe10b40175d",
+        "BeecherHall_BaseColor.png": "212db73c6c23a76c229f498680c36262fc3b366ad6933109752d0d2ec4f06a1b",
+        "BeecherHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "BeecherHall_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "BeecherHall_LOD1.fbx": "4f414f91fab5f1e5c5898d93bfeeb2f8c37ee85a4fe792ab17b942a6244575b1",
+        "BeecherHall_LOD1_Win.fbx": "0374eef4140a41b62b665142460bf6440e1ea8a49358e8724cce4a691ebc80f3",
+        "BeecherHall_LOD2.fbx": "af65a5a890d9969d311e6cbbd186b35c7414aecc521c05673651e1d0ddcd46de",
+        "BeecherHall_LOD2_BaseColor.png": "0cbfd20037f5cca869f51d0225f4d7200e151f7f3307163569908ded79c567d2",
+        "BeecherHall_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "BeecherHall_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "BeecherHall_LOD2_MaskMap.png": "91550e78232063a3c23655b4d0fad5376ad1af1ad7d9efe31e8c007d5544f0c6",
+        "BeecherHall_LOD2_Normal.png": "82342bf7275f7bbf7bcf63a3e4d2e35b6f5dccb162c97918126e818f8eeebcde",
+        "BeecherHall_LOD2_Win.fbx": "13fab72654f77884431567757925c6004e7d6012e05f704cb493fc8fc0a58fcd",
+        "BeecherHall_MaskMap.png": "d1bdbda6e3077e752c4d284ef0fbbce59d286e13e94d2f89c2a645681e1a012b",
+        "BeecherHall_Normal.png": "57273bbfc349c2ba0a37daf273d80399a2198268198794d0e4296c11efa4b666",
+        "BeecherHall_Win.fbx": "e20d6cdf87cbd9f9f472a477d70a6c16b21b05516139aaea88e87e41db74cd93",
+        "settings.json": "1f05590686bcb99ce7184d9b0b09c95e5f7af0c83d309791911b9ad1103d615f"
+      },
+      "final": {
+        "BeecherHall.fbx": "801c450d805675a2ecf22edf8cb4e70e02ca5e66ce1a72307c6be9f713de3b80",
+        "BeecherHall_BaseColor.png": "212db73c6c23a76c229f498680c36262fc3b366ad6933109752d0d2ec4f06a1b",
+        "BeecherHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "BeecherHall_Emissive.png": "6e84541fac14f31507b9d68f110245775261bfd6f75fb997b4b053e25a0614b0",
+        "BeecherHall_LOD1.fbx": "ef6539df47b0d52eb1e705b0c2b42a3c664a3b94e89616c694708b4167d572b2",
+        "BeecherHall_LOD1_Win.fbx": "ee6de9aaaeeeb1ca701909a1ab9c3045915abf4350035d43406fea533c0d63a0",
+        "BeecherHall_LOD2.fbx": "4ba57be3c5b889359066cdadfa9cbca1bfe62f664a98b119a03dd48383242276",
+        "BeecherHall_LOD2_BaseColor.png": "575aae3452288201a36b4adc058345ca56ceec7d64eba7a837b5dede77a554c6",
+        "BeecherHall_LOD2_ControlMask.png": "9b04f10d403456a5dc17495d1e558b3c412862e34be805faae06e263a2668920",
+        "BeecherHall_LOD2_Emissive.png": "57b5e40e68e97c62837b9d0a5a8f7aac22471c1633897f9bcf4fa62864ecc974",
+        "BeecherHall_LOD2_MaskMap.png": "46ee9245a6d612b0bbaa6074fe9cd11a31115c5d751d8468112b5258c1c2349a",
+        "BeecherHall_LOD2_Normal.png": "d2055a709fff23743d141a56edc1c246e084db738493c668785a5d478848717d",
+        "BeecherHall_LOD2_Win.fbx": "cee944e28183619836c44b6b7007335e11abba5837c279f4e687ebd0548eb645",
+        "BeecherHall_MaskMap.png": "d1bdbda6e3077e752c4d284ef0fbbce59d286e13e94d2f89c2a645681e1a012b",
+        "BeecherHall_Normal.png": "57273bbfc349c2ba0a37daf273d80399a2198268198794d0e4296c11efa4b666",
+        "BeecherHall_Win.fbx": "44fa643e954ba5e56fac36d302c0e3e34a56f5a33f39b7841375e4a929a09b91",
+        "settings.json": "1f05590686bcb99ce7184d9b0b09c95e5f7af0c83d309791911b9ad1103d615f"
+      },
+      "patches": {
+        "BeecherHall.fbx": {
+          "delta_bytes": 238406,
+          "delta_sha256": "25ea0ea30298dcaf65847c6e039e04c54962533170c29e5d2c8d79847426f351",
+          "bytes": 1217612
+        },
+        "BeecherHall_LOD1.fbx": {
+          "delta_bytes": 404914,
+          "delta_sha256": "7ffb9f1baed604b563402d63a0741e3b23d468a784b11c2aea08fd80f74dad31",
+          "bytes": 404892
+        },
+        "BeecherHall_LOD1_Win.fbx": {
+          "delta_bytes": 63961,
+          "delta_sha256": "739fbfd2c1e9a6b2e3d447919417e2047c6e5dc2564b3fba492f78d09d794219",
+          "bytes": 63948
+        },
+        "BeecherHall_LOD2.fbx": {
+          "delta_bytes": 27128,
+          "delta_sha256": "2df04c0c51ea2dc21ecb20406f040b1615def99f5b039e0b8fe4a6341b2326d7",
+          "bytes": 48380
+        },
+        "BeecherHall_LOD2_BaseColor.png": {
+          "delta_bytes": 105307,
+          "delta_sha256": "84e2c1acab2fae75ca685c99d19461252e67b2791f7d925de9ca18128cb8bc29",
+          "bytes": 105290
+        },
+        "BeecherHall_LOD2_MaskMap.png": {
+          "delta_bytes": 17209,
+          "delta_sha256": "d8f030a3afb11c8db99cea4490ebebef099e57ab23c71c49447c61d32a740e46",
+          "bytes": 17194
+        },
+        "BeecherHall_LOD2_Normal.png": {
+          "delta_bytes": 45303,
+          "delta_sha256": "871b23f4392b8f4bca849c4d330cfeca4d217a3aee52d0728a7d2a829dcce96c",
+          "bytes": 45288
+        },
+        "BeecherHall_LOD2_Win.fbx": {
+          "delta_bytes": 64377,
+          "delta_sha256": "c9f10993195c7223f997c039afd172743a62ea06e857b8c9cec03af22084196a",
+          "bytes": 64364
+        },
+        "BeecherHall_Win.fbx": {
+          "delta_bytes": 63945,
+          "delta_sha256": "52208b1c403428827fb554e5433c9c0e7d6c0c436a92da1f0b7df841ec196037",
+          "bytes": 63932
+        }
+      },
+      "removed": []
+    },
+    "Chicago/CobbGate": {
+      "base": "CobbGate",
+      "original": {
+        "CobbGate.fbx": "f9a89fe9d76519b7fe2ead72c6165f81f8ad92647e5e77bf8cfea8f519ba01e6",
+        "CobbGate_BaseColor.png": "1308f72de678334f1f4605b16b4bc3eb8b4531f6d0105302547dafc13f9906bc",
+        "CobbGate_ControlMask.png": "38b71c678d03e6d720929c80dabeb72fdd0c8d2b2c1d04cd54f64713cbdb8f7d",
+        "CobbGate_Emissive.png": "1ef3c7f53334c9bf953310612452515fb8e924e0be881a9649f33c1cd64fbc2b",
+        "CobbGate_LOD1.fbx": "ed12200d1aa29eb4777b2ca18978216cb89ddde9e3851db63fd6cc9d6174e605",
+        "CobbGate_LOD2.fbx": "530f68fd5aa96c3b05cca04c649cba5554a1e905cd9b4d06ae2a0998d79ef81d",
+        "CobbGate_LOD2_BaseColor.png": "1bcce22de188ce2e96fc2b95f1c02dcacd18b7f8c3995822032287651e1ce212",
+        "CobbGate_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "CobbGate_LOD2_Emissive.png": "145b79a7a73a65820f5bd00688030e14ad6bc59ca7a6b3f5599213bd0bd54645",
+        "CobbGate_LOD2_MaskMap.png": "ef6c54706dcea4ca28a279e31350c7f5dbbb4e0f2f7b108c332766b11c7cffcc",
+        "CobbGate_LOD2_Normal.png": "0812a8dbec7bde4aa4f2bd858b7f9ee21a270ab3527e18ce642e00e6d6a52b0f",
+        "CobbGate_MaskMap.png": "29d7018cb6f0940a5be14454191fb64443e99336c5a2f99d8d4816ff2038f814",
+        "CobbGate_Normal.png": "913ce9c4f906dee99fc395eacb4d2bb77f6bcfdf25803cef56d10e57783550ba",
+        "settings.json": "e8e67e7e2e6aebde6ca049d1383972f8261874d76ad3aa375f383b68e853098a"
+      },
+      "final": {
+        "CobbGate.fbx": "96da2f67466b0086d1c0648fefe9be60324aaf7b14eb305f275139aaa08d3529",
+        "CobbGate_BaseColor.png": "1308f72de678334f1f4605b16b4bc3eb8b4531f6d0105302547dafc13f9906bc",
+        "CobbGate_ControlMask.png": "38b71c678d03e6d720929c80dabeb72fdd0c8d2b2c1d04cd54f64713cbdb8f7d",
+        "CobbGate_Emissive.png": "1ef3c7f53334c9bf953310612452515fb8e924e0be881a9649f33c1cd64fbc2b",
+        "CobbGate_LOD1.fbx": "51faf26055ccbf9f5d7558b8fab8a8e2e71d77088ae7348faef57205dbfdd923",
+        "CobbGate_LOD2.fbx": "393ad4b0a9c5f90b81874446c109dbf518b0ba8c86efb0e5f136846b2d05e3eb",
+        "CobbGate_LOD2_BaseColor.png": "0e95a3aea0f277690d8c7e6104f26b43c0270532c49677b04d989b5244cc63be",
+        "CobbGate_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "CobbGate_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "CobbGate_LOD2_MaskMap.png": "b88d8c9b754340e8ddfa8dfd908f2f1a8f82348b040bb115cca60bde6a6ced63",
+        "CobbGate_LOD2_Normal.png": "7edf326c422d7a04c7a8c7d079ecf82d27a812d3ea1e8c7e9f929d0ce46a2c35",
+        "CobbGate_MaskMap.png": "29d7018cb6f0940a5be14454191fb64443e99336c5a2f99d8d4816ff2038f814",
+        "CobbGate_Normal.png": "913ce9c4f906dee99fc395eacb4d2bb77f6bcfdf25803cef56d10e57783550ba",
+        "settings.json": "e8e67e7e2e6aebde6ca049d1383972f8261874d76ad3aa375f383b68e853098a"
+      },
+      "patches": {
+        "CobbGate.fbx": {
+          "delta_bytes": 487736,
+          "delta_sha256": "09bd7bb2622a48e95d94dae227c294ac6c38c9167b352ea22782f9f56dcc848f",
+          "bytes": 1812268
+        },
+        "CobbGate_LOD1.fbx": {
+          "delta_bytes": 145172,
+          "delta_sha256": "50d06ad4b5820caeb7024e94c3270185f16dc35d738cd004419df021c38a8e4f",
+          "bytes": 333772
+        },
+        "CobbGate_LOD2.fbx": {
+          "delta_bytes": 39032,
+          "delta_sha256": "fa21fa79fe07a681aa1aa691ddd52049d13a506b9f50f35471168c678d8f54db",
+          "bytes": 60172
+        },
+        "CobbGate_LOD2_BaseColor.png": {
+          "delta_bytes": 224061,
+          "delta_sha256": "6095918b18aaaa9fecfa6655475660172787e22511350f5c4dd8be4c4ba6e313",
+          "bytes": 224041
+        },
+        "CobbGate_LOD2_Emissive.png": {
+          "delta_bytes": 3142,
+          "delta_sha256": "fe3cc3006579e18d39cb173fce4cce88b6e82678f2d49a2e10142d7b4dabb31b",
+          "bytes": 3129
+        },
+        "CobbGate_LOD2_MaskMap.png": {
+          "delta_bytes": 41705,
+          "delta_sha256": "7f06743d7a9e140eaf8a4e0efa29ae184b4aec9de849d8955e95ef5a440bdc51",
+          "bytes": 42900
+        },
+        "CobbGate_LOD2_Normal.png": {
+          "delta_bytes": 111303,
+          "delta_sha256": "a678b547ed42f24791bb354837a3d4a37c654c77f426ce460c7514f17205dd2f",
+          "bytes": 111286
+        }
+      },
+      "removed": []
+    },
+    "Chicago/CulverHall": {
+      "base": "CulverHall",
+      "original": {
+        "CulverHall.fbx": "0e251049da487fc0b45eb934530d6fd1f7de3c4344f197b98f091e50d387d0ad",
+        "CulverHall_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "CulverHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "CulverHall_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "CulverHall_LOD1.fbx": "f39a21c7e5dc41c0139fca26258184978f80ca400218b1030c760b4124fad510",
+        "CulverHall_LOD1_Win.fbx": "812f58bdf0f11598122715fc851da57c17270b48c2906e45e7623de59be2627f",
+        "CulverHall_LOD2.fbx": "a28309323f9cd65992521c45f4db95838285629c22c1a29eed0a010980afe7cf",
+        "CulverHall_LOD2_BaseColor.png": "f1dc46c3b95e34b4633a1f2e586961db3ecc701b8fa4210de2c2c5bb099ddd8e",
+        "CulverHall_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "CulverHall_LOD2_Emissive.png": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+        "CulverHall_LOD2_MaskMap.png": "33f7cf9d32114f36a837f224e2692b2a910d31b411421f80e9405d90bdf26f66",
+        "CulverHall_LOD2_Normal.png": "8c756b655ed00e90d6d17e925491028db74b3ede15b787f544349b1137c629ad",
+        "CulverHall_LOD2_Win.fbx": "f023e045ba6179dfb872cf433e3709a00cfaccf23b758c66c8516b95316e2a42",
+        "CulverHall_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "CulverHall_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "CulverHall_Win.fbx": "af0a32498c79979ba2d8292581899a085acd81338375c934745a6b2df802c08d",
+        "settings.json": "e037adc5efec98e578dd81f06ac6e0ac14d28af35623201d2430ffb7380cb417"
+      },
+      "final": {
+        "CulverHall.fbx": "7967a5ec00ffe287ac09cfe77b5856a28d7414893906d26bf4d862f99c423bbc",
+        "CulverHall_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "CulverHall_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "CulverHall_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "CulverHall_LOD1.fbx": "711d080cba2d153245de96b17570db96966337d77d9241ec6592df297d91b651",
+        "CulverHall_LOD1_Win.fbx": "f41cb03cf5d37c5d3e08b7377ebe39031a45a4e2e6b7e25f496e2d71e026c6e8",
+        "CulverHall_LOD2.fbx": "d0fcd27ead23da6b76c3ea5c5e006393ffceae437dcffdab8d8be85894c39066",
+        "CulverHall_LOD2_BaseColor.png": "a7275d625c97212c459539d557988eccd774f8d82960aa057d6e9758c7c1d1c9",
+        "CulverHall_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "CulverHall_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "CulverHall_LOD2_MaskMap.png": "3ddbee5be9450e214bad06f524494259998143ffa90e60fc4a5cfc025c34dd6b",
+        "CulverHall_LOD2_Normal.png": "0cf0ed97dfbc376970c620ceba65fb250a9b486437642ecf24bdf28b9181a7a3",
+        "CulverHall_LOD2_Win.fbx": "6e90f0e367fc6a39181c0ea3c7a88853d609c446bf539f5663cede4748256b66",
+        "CulverHall_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "CulverHall_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "CulverHall_Win.fbx": "b1ffe12efd3dd922e0a86b0dc5fbfbed907b36ccdf4511ca2061be31ec949c7b",
+        "settings.json": "e037adc5efec98e578dd81f06ac6e0ac14d28af35623201d2430ffb7380cb417"
+      },
+      "patches": {
+        "CulverHall.fbx": {
+          "delta_bytes": 1353767,
+          "delta_sha256": "8097c517e79b58871eaf78a1565761a9ecb249dc2224abd7aecfab75c6aca31e",
+          "bytes": 1353724
+        },
+        "CulverHall_LOD1.fbx": {
+          "delta_bytes": 366511,
+          "delta_sha256": "c200efa54ffb7a14a9e9b412f4b43ef4dd63fecbb58984bd2108b1eed23c5af9",
+          "bytes": 366492
+        },
+        "CulverHall_LOD1_Win.fbx": {
+          "delta_bytes": 20393,
+          "delta_sha256": "54ee9a237b9d0edab81c2ff7d8430e7434b97b9952f2284b68abe117051758a0",
+          "bytes": 20380
+        },
+        "CulverHall_LOD2.fbx": {
+          "delta_bytes": 28078,
+          "delta_sha256": "881a2eff58b99748a0e48cb4ded2a15be3db2ff0c95c392918413b264cd1ac61",
+          "bytes": 44444
+        },
+        "CulverHall_LOD2_BaseColor.png": {
+          "delta_bytes": 407685,
+          "delta_sha256": "419749792492a29b450eb7abd73729bc2e9a089679ae9dd610a9ccdc42aedd02",
+          "bytes": 407659
+        },
+        "CulverHall_LOD2_ControlMask.png": {
+          "delta_bytes": 155,
+          "delta_sha256": "42ac9dff1732853ae045f6dfd5caeb22d74a36f93a5b5a0410f5f03e40d5ee23",
+          "bytes": 4144
+        },
+        "CulverHall_LOD2_Emissive.png": {
+          "delta_bytes": 122,
+          "delta_sha256": "25d1c8eb21cb06291cd5fc513107653c1d835d1720052fe61ef548b8ea0d944e",
+          "bytes": 3129
+        },
+        "CulverHall_LOD2_MaskMap.png": {
+          "delta_bytes": 45808,
+          "delta_sha256": "e60a26f46b976065736ac5f2975612d43f18228d3c3be587b73bc8bb663033c5",
+          "bytes": 46943
+        },
+        "CulverHall_LOD2_Normal.png": {
+          "delta_bytes": 214876,
+          "delta_sha256": "0ce9e44ec73135f78cf661f222960e7e37c8424ec0b61768a3d59a042735c6a3",
+          "bytes": 214856
+        },
+        "CulverHall_LOD2_Win.fbx": {
+          "delta_bytes": 20489,
+          "delta_sha256": "97fc59e332d38d243f981c7ced8d481f0779fad14fe3c1359a4d90ab023a19b8",
+          "bytes": 20476
+        },
+        "CulverHall_Win.fbx": {
+          "delta_bytes": 20377,
+          "delta_sha256": "fa32c63369adb36072365bfc123e0f5c41d9ff128174b31e09836a68280d3aea",
+          "bytes": 20364
+        }
+      },
+      "removed": []
+    },
+    "Chicago/ErmanBiologyCenter": {
+      "base": "ErmanBiologyCenter",
+      "original": {
+        "ErmanBiologyCenter.fbx": "315a90b99bf92ae6f4c6c8ad04f4fe296e0d87899995f4d9d6a818b66713de8a",
+        "ErmanBiologyCenter_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "ErmanBiologyCenter_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "ErmanBiologyCenter_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "ErmanBiologyCenter_LOD1.fbx": "bfc55f366e10986d1ed0762b108c094b2b6d7e7d79349e7cdc079e30bcb84588",
+        "ErmanBiologyCenter_LOD1_Win.fbx": "5a16fa56b4d25aacb3cfb8b98d3b249006061a67d4f34364a23cd5f016ab6d4f",
+        "ErmanBiologyCenter_LOD2.fbx": "b4d76a7a527eee1b1147d00146df45e5e58292cdcdc78d83b64fa9b397380958",
+        "ErmanBiologyCenter_LOD2_BaseColor.png": "c5399b1121d892be851d638d033c2f940be9541d7149e58f01fd4074132539b1",
+        "ErmanBiologyCenter_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "ErmanBiologyCenter_LOD2_Emissive.png": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+        "ErmanBiologyCenter_LOD2_MaskMap.png": "6e4fb55ba8759113290bbe08bc9ccbdf5b9f4f95c2bfa0a3cddbfa280e085573",
+        "ErmanBiologyCenter_LOD2_Normal.png": "8c756b655ed00e90d6d17e925491028db74b3ede15b787f544349b1137c629ad",
+        "ErmanBiologyCenter_LOD2_Win.fbx": "19703f8d6af9901bfb0462851d0bd5213ac14796cb731fc68a06ffe6ea4a9ea6",
+        "ErmanBiologyCenter_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "ErmanBiologyCenter_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "ErmanBiologyCenter_Win.fbx": "11bcd8bd46e2e52f2abd6f04c01e6c30e41353bdfec1fc853c37b8b7a1099095",
+        "settings.json": "442754a90e49de84a9ac6f046bab535d77db5e0ea1d4701d5958c49cb4b60ba4"
+      },
+      "final": {
+        "ErmanBiologyCenter.fbx": "6fa8eb43561d2f90fa227f974f61681ff7bfd712839fe30e1185a303b08f2994",
+        "ErmanBiologyCenter_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "ErmanBiologyCenter_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "ErmanBiologyCenter_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "ErmanBiologyCenter_LOD1.fbx": "9ce858dfb5c07f59e6e85accde8368f6fbf7849831aeb6573d3d1932bfe74139",
+        "ErmanBiologyCenter_LOD1_Win.fbx": "b5ab68bb09fd075249edcc63f88c70e60394bcec23f1fe87915bcd8ebf479251",
+        "ErmanBiologyCenter_LOD2.fbx": "4f5807fcf77c7cfc8155e9139a47fd035facc5119290d1e717e1ed00ddd2d4dc",
+        "ErmanBiologyCenter_LOD2_BaseColor.png": "db84f7913c153b0ab2b92385931000528edaaeb95b6b298c1eb1a338b3b9fa5d",
+        "ErmanBiologyCenter_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "ErmanBiologyCenter_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "ErmanBiologyCenter_LOD2_MaskMap.png": "73fdbcf5637862bb8cda67484ed4581bcee01c877969abcb00a050d9f4a9b140",
+        "ErmanBiologyCenter_LOD2_Normal.png": "607323cf2baf5987860dcd4aa9022e4c18b894fc5957e2434e1945efe0da0534",
+        "ErmanBiologyCenter_LOD2_Win.fbx": "d3e59fbd61acf51ef2aac1d10fe733f0055f4c5f3d7ea42eda53875c6bac931b",
+        "ErmanBiologyCenter_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "ErmanBiologyCenter_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "ErmanBiologyCenter_Win.fbx": "5afcac554b4bd72dedda102f49c9023c78afc016d4322b1ee285ba49272ff19b",
+        "settings.json": "442754a90e49de84a9ac6f046bab535d77db5e0ea1d4701d5958c49cb4b60ba4"
+      },
+      "patches": {
+        "ErmanBiologyCenter.fbx": {
+          "delta_bytes": 1349911,
+          "delta_sha256": "2b8ecb9a607fa5665471caad964acfff2a9376a4b97385370eee03474d246619",
+          "bytes": 1349868
+        },
+        "ErmanBiologyCenter_LOD1.fbx": {
+          "delta_bytes": 367183,
+          "delta_sha256": "c1d64fe1026572fd28338bff224dd758b967f8702ebb92bf2084816e4949c780",
+          "bytes": 367164
+        },
+        "ErmanBiologyCenter_LOD1_Win.fbx": {
+          "delta_bytes": 20425,
+          "delta_sha256": "b05c13aa1f1e67fe854299bb22f624e47c528e53b9626c039d881b92911a95bc",
+          "bytes": 20412
+        },
+        "ErmanBiologyCenter_LOD2.fbx": {
+          "delta_bytes": 27718,
+          "delta_sha256": "57f02392ef1fee8cdc3dd400fdd3ec5e67093b5ee8f3742c7a5d6ec1a41a6485",
+          "bytes": 44300
+        },
+        "ErmanBiologyCenter_LOD2_BaseColor.png": {
+          "delta_bytes": 398273,
+          "delta_sha256": "944f99dff438a220bb415cc77143c69797f7893df7d4d1c54e50dd781467a3c0",
+          "bytes": 398247
+        },
+        "ErmanBiologyCenter_LOD2_ControlMask.png": {
+          "delta_bytes": 155,
+          "delta_sha256": "42ac9dff1732853ae045f6dfd5caeb22d74a36f93a5b5a0410f5f03e40d5ee23",
+          "bytes": 4144
+        },
+        "ErmanBiologyCenter_LOD2_Emissive.png": {
+          "delta_bytes": 122,
+          "delta_sha256": "25d1c8eb21cb06291cd5fc513107653c1d835d1720052fe61ef548b8ea0d944e",
+          "bytes": 3129
+        },
+        "ErmanBiologyCenter_LOD2_MaskMap.png": {
+          "delta_bytes": 42897,
+          "delta_sha256": "e3b386090f7d07c76cafda52a9f207223f8136e6cc8dab4afc413837cc042bb6",
+          "bytes": 44203
+        },
+        "ErmanBiologyCenter_LOD2_Normal.png": {
+          "delta_bytes": 209282,
+          "delta_sha256": "17e69780047df9eb24109d2d68ce093cbb31c3c685a4e02f16ea96271ba71844",
+          "bytes": 209262
+        },
+        "ErmanBiologyCenter_LOD2_Win.fbx": {
+          "delta_bytes": 20521,
+          "delta_sha256": "654828c5890e5aadb9c49ae88bbd2cc3c7cf73d7e813e7fe164411ccec0b907f",
+          "bytes": 20508
+        },
+        "ErmanBiologyCenter_Win.fbx": {
+          "delta_bytes": 20409,
+          "delta_sha256": "898a31d673c9a845e09c493f21bf905bad97342b821c21071c01e0939b114889",
+          "bytes": 20396
+        }
+      },
+      "removed": []
+    },
+    "Chicago/SearleChemistry": {
+      "base": "SearleChemistry",
+      "original": {
+        "SearleChemistry.fbx": "889ee4cef8acd6e6e883a1bb48768366b64cf2c8e1d06873feca6e44d1197a0a",
+        "SearleChemistry_BaseColor.png": "b80b15ebcea9fca48d6ffb61e795ad540d8accba59cc586d50cc9348d506ec92",
+        "SearleChemistry_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "SearleChemistry_Emissive.png": "3c68b7bace128a846bb72e38985cb6d379af0b08e215a54988a078380aea0f59",
+        "SearleChemistry_LOD1.fbx": "601607b0273ca3ab1ab7bb87867342f0d4f3f0a99409297d2c62d79234546dac",
+        "SearleChemistry_LOD1_Win.fbx": "5ad3550ff51184a52e2fa7d284d2d251a79caaa173c9270c0d0bd412197072b8",
+        "SearleChemistry_LOD2.fbx": "c2ff9d43fa761951ccd176554c8ba372cef3f931f116634d95f8e603631a669d",
+        "SearleChemistry_LOD2_BaseColor.png": "3c1cfb5b7d261e0f2551b07c350c27338b5d4f8492401762abfc2c5046901f3e",
+        "SearleChemistry_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "SearleChemistry_LOD2_Emissive.png": "ad196c6c5e07280988c497d16740c7452499af70851c1e60f1d334fe5c8a9ba5",
+        "SearleChemistry_LOD2_MaskMap.png": "ba5caac37ad9a8d9d620d0478afd284e7a7d50214f008b39e6c6e4be8fe07cf9",
+        "SearleChemistry_LOD2_Normal.png": "da6111b44bc2801ff1b8eaf98f6f8218d2f2e69060d665cf43bd454897ba51f6",
+        "SearleChemistry_LOD2_Win.fbx": "0f5e6c8fb95834f67983fc687ca68ffe5f726566d76e9e08a914d61447cf172b",
+        "SearleChemistry_MaskMap.png": "ffadb5e4d67e52951a100429cb50dd8cc712976921f5ac86ccb1090890aa1b47",
+        "SearleChemistry_Normal.png": "cd2576740cd7269e7b48c7befb7f5a1af0078b2b43a6abe5f8d3556e06c80b47",
+        "SearleChemistry_Win.fbx": "f0d7b720a9a7c4f3bf622bfeedcb7491b3040a6306d6cf6684b3a7e2a83548b2",
+        "settings.json": "d5aa1e42dae0fcf6cdb5cefb63f67021d14f2e9b80cd63e7c2382b9854fc3b83"
+      },
+      "final": {
+        "SearleChemistry.fbx": "889ee4cef8acd6e6e883a1bb48768366b64cf2c8e1d06873feca6e44d1197a0a",
+        "SearleChemistry_BaseColor.png": "b80b15ebcea9fca48d6ffb61e795ad540d8accba59cc586d50cc9348d506ec92",
+        "SearleChemistry_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "SearleChemistry_Emissive.png": "3c68b7bace128a846bb72e38985cb6d379af0b08e215a54988a078380aea0f59",
+        "SearleChemistry_LOD1.fbx": "634212a7d16009bd3ac1c05c758dc369197264f8990d7d517263e80e2eab2de1",
+        "SearleChemistry_LOD1_Win.fbx": "7522e7dcf2e8c9bf1b559117c015d9dcd7abe14e5c8de48308574685ec6454c3",
+        "SearleChemistry_LOD2.fbx": "b2a72e1f394cc53979316737907b5e923d90344441c9ae9b019e251601e1b255",
+        "SearleChemistry_LOD2_BaseColor.png": "74a675922cdadb0763256b302621e235e44cd2eea021dec0852fd4c133d7c7d5",
+        "SearleChemistry_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "SearleChemistry_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "SearleChemistry_LOD2_MaskMap.png": "42bbd64f14a53505b525c7be81dd6980cc459526c8fceac3f692f4f3d51c29fb",
+        "SearleChemistry_LOD2_Normal.png": "3b00bc46f2c970bd6da6bd27d5f95eb931b5aa69db9d1590e121ecdd7b287a02",
+        "SearleChemistry_LOD2_Win.fbx": "9a4311086a430ffe84721bb491933863fe69733db55a3ebc5a14b664ab577566",
+        "SearleChemistry_MaskMap.png": "ffadb5e4d67e52951a100429cb50dd8cc712976921f5ac86ccb1090890aa1b47",
+        "SearleChemistry_Normal.png": "cd2576740cd7269e7b48c7befb7f5a1af0078b2b43a6abe5f8d3556e06c80b47",
+        "SearleChemistry_Win.fbx": "2062ac731b3a7823a7d0ad81e7f349532496abb6149d091997a59950f7e54423",
+        "settings.json": "d5aa1e42dae0fcf6cdb5cefb63f67021d14f2e9b80cd63e7c2382b9854fc3b83"
+      },
+      "patches": {
+        "SearleChemistry_LOD1.fbx": {
+          "delta_bytes": 298735,
+          "delta_sha256": "e41888e110fab57e3972d762279939540dc343fa4dc3d71a9419f14a2922fe3b",
+          "bytes": 298716
+        },
+        "SearleChemistry_LOD1_Win.fbx": {
+          "delta_bytes": 30761,
+          "delta_sha256": "a321f984ade7701ce8890f1ecc0c56db3579d27b1e3f3bedd89d99b3593ad34d",
+          "bytes": 30748
+        },
+        "SearleChemistry_LOD2.fbx": {
+          "delta_bytes": 27972,
+          "delta_sha256": "7b7f01074a132081b5c6fc4b411ac47e7ec5451cde964abcc5c8a4c454bf4f6a",
+          "bytes": 44220
+        },
+        "SearleChemistry_LOD2_BaseColor.png": {
+          "delta_bytes": 221396,
+          "delta_sha256": "3c148c9477db8f4f92575cbb9dbd2c04d18b5c1e1bd0fe85e9b6ab3421d9acf4",
+          "bytes": 223569
+        },
+        "SearleChemistry_LOD2_Emissive.png": {
+          "delta_bytes": 122,
+          "delta_sha256": "ec94a955c0e30655fd3e8cdd68e98c5c981ccee85ec5d78022f09eac4ea4c94e",
+          "bytes": 3129
+        },
+        "SearleChemistry_LOD2_MaskMap.png": {
+          "delta_bytes": 21418,
+          "delta_sha256": "de8144571b93f02d42ca04a4a06a537c8084f8d4a151b9d7b855459202b02d88",
+          "bytes": 23865
+        },
+        "SearleChemistry_LOD2_Normal.png": {
+          "delta_bytes": 36830,
+          "delta_sha256": "6147ab53774fc5844ceef73fa41d098561bf696c33c124175f666859d1c027a7",
+          "bytes": 37626
+        },
+        "SearleChemistry_LOD2_Win.fbx": {
+          "delta_bytes": 14875,
+          "delta_sha256": "cc0eed1f2a0164a10c01accf8bbe974bbd59b469bd6adba0ae99a50952331f3f",
+          "bytes": 29436
+        },
+        "SearleChemistry_Win.fbx": {
+          "delta_bytes": 14692,
+          "delta_sha256": "a7462d1d0e0e6fa0fc24c2fb913e32634d1728b7f8a5c969d853536887e5cb27",
+          "bytes": 29388
+        }
+      },
+      "removed": []
+    },
+    "Chicago/ZoologyBuilding": {
+      "base": "ZoologyBuilding",
+      "original": {
+        "ZoologyBuilding.fbx": "168570ee1f2cf13fc2c8aa472852586d9fcd8a4900ef334a0e7990307e18fb97",
+        "ZoologyBuilding_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "ZoologyBuilding_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "ZoologyBuilding_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "ZoologyBuilding_LOD1.fbx": "9d0a70f03934a1d0a87daf85fb0bb75013140caa4ee2ab3e81e4ddcad5ee39aa",
+        "ZoologyBuilding_LOD1_Win.fbx": "237f4de687c2fc9ca52c5d436045a783a8cdf1c303c5acbaef4a9581c07bec70",
+        "ZoologyBuilding_LOD2.fbx": "8ab5865a74e5fc288e281c58fd6a211173063b2ee8eca9e7df695fdb6447efe9",
+        "ZoologyBuilding_LOD2_BaseColor.png": "f1dc46c3b95e34b4633a1f2e586961db3ecc701b8fa4210de2c2c5bb099ddd8e",
+        "ZoologyBuilding_LOD2_ControlMask.png": "59141e9a74fea7b8e5ccee9078846a0efaaab2e3628f0fd0f6c472b4c1ca8322",
+        "ZoologyBuilding_LOD2_Emissive.png": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
+        "ZoologyBuilding_LOD2_MaskMap.png": "33f7cf9d32114f36a837f224e2692b2a910d31b411421f80e9405d90bdf26f66",
+        "ZoologyBuilding_LOD2_Normal.png": "8c756b655ed00e90d6d17e925491028db74b3ede15b787f544349b1137c629ad",
+        "ZoologyBuilding_LOD2_Win.fbx": "d00587626c3343fd5eb35b261fcff68a57a6505c46f8b1bdd121cf376e0627b6",
+        "ZoologyBuilding_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "ZoologyBuilding_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "ZoologyBuilding_Win.fbx": "e23438802c585fd37ae09e2bdf9ddbaae704e53782317d4b2a61e2778854d413",
+        "settings.json": "405bd83268fb61cbfc1787c29a7a97fee78707a2a26187c2b3c1e601a8a4aecc"
+      },
+      "final": {
+        "ZoologyBuilding.fbx": "24b02ca7f895de1609a62edee5ddbd8d5896f3506be2fd2675675ae7f2265c90",
+        "ZoologyBuilding_BaseColor.png": "e0a02a778fc854c96c79b21130f8c5fa7d3d55698aa97914fd91ae20c1f66006",
+        "ZoologyBuilding_ControlMask.png": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa",
+        "ZoologyBuilding_Emissive.png": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e",
+        "ZoologyBuilding_LOD1.fbx": "330d834cabd8611a3dca829b9a2ae755aac1b9ea82d4ce35556a5d7d23f803a8",
+        "ZoologyBuilding_LOD1_Win.fbx": "237f4de687c2fc9ca52c5d436045a783a8cdf1c303c5acbaef4a9581c07bec70",
+        "ZoologyBuilding_LOD2.fbx": "57702b909bbf98b4f14ee154191f5c4e8efc07d45c63b9ade878e666d786f4bb",
+        "ZoologyBuilding_LOD2_BaseColor.png": "f23556811f512a9375fe195770737440b6076b908ec1e76d44694d52359f5dd7",
+        "ZoologyBuilding_LOD2_ControlMask.png": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+        "ZoologyBuilding_LOD2_Emissive.png": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+        "ZoologyBuilding_LOD2_MaskMap.png": "e9ccb74d2ed3bac4cd2e066bc02c10aca8071861dcfc274d0667ec187ac63db8",
+        "ZoologyBuilding_LOD2_Normal.png": "54eb1eca2de16d18a00b7b0d390764b900610e295ffa82819db9145179424985",
+        "ZoologyBuilding_LOD2_Win.fbx": "d00587626c3343fd5eb35b261fcff68a57a6505c46f8b1bdd121cf376e0627b6",
+        "ZoologyBuilding_MaskMap.png": "65cca12f73103a45eea0b3dd406d5f453b16e24e1655fd10d74cb6e732e6b6ec",
+        "ZoologyBuilding_Normal.png": "e06b1ed855958dd5090a69e5749f53f7c2ce63382cd74a8380af2b12ebd22488",
+        "ZoologyBuilding_Win.fbx": "e23438802c585fd37ae09e2bdf9ddbaae704e53782317d4b2a61e2778854d413",
+        "settings.json": "405bd83268fb61cbfc1787c29a7a97fee78707a2a26187c2b3c1e601a8a4aecc"
+      },
+      "patches": {
+        "ZoologyBuilding.fbx": {
+          "delta_bytes": 62317,
+          "delta_sha256": "c8756875d9aa95815ead049d762d77d807bda1894936dfbcfcc1dcd8427c7386",
+          "bytes": 1484892
+        },
+        "ZoologyBuilding_LOD1.fbx": {
+          "delta_bytes": 39700,
+          "delta_sha256": "9dbf49f706f0f47c179ae1bb78c3ac01bd5a0fc23b707e0751c92c1ec4708ce3",
+          "bytes": 422876
+        },
+        "ZoologyBuilding_LOD2.fbx": {
+          "delta_bytes": 18826,
+          "delta_sha256": "bbb17f76b4c4fc3ac76e93dcc27816c5c14f195510f920eb68bc41b94bd2323e",
+          "bytes": 35340
+        },
+        "ZoologyBuilding_LOD2_BaseColor.png": {
+          "delta_bytes": 460164,
+          "delta_sha256": "dd2a296123960e9204f75967c67d5c2d16cfc1487c1dc0832bf98eaeb0fa1fb3",
+          "bytes": 460138
+        },
+        "ZoologyBuilding_LOD2_ControlMask.png": {
+          "delta_bytes": 155,
+          "delta_sha256": "42ac9dff1732853ae045f6dfd5caeb22d74a36f93a5b5a0410f5f03e40d5ee23",
+          "bytes": 4144
+        },
+        "ZoologyBuilding_LOD2_Emissive.png": {
+          "delta_bytes": 122,
+          "delta_sha256": "25d1c8eb21cb06291cd5fc513107653c1d835d1720052fe61ef548b8ea0d944e",
+          "bytes": 3129
+        },
+        "ZoologyBuilding_LOD2_MaskMap.png": {
+          "delta_bytes": 38492,
+          "delta_sha256": "f1ad06c4ddd589d7ad92ab4a59220e228d71b85ddd75b3aec45a359cebfb80a4",
+          "bytes": 40515
+        },
+        "ZoologyBuilding_LOD2_Normal.png": {
+          "delta_bytes": 245889,
+          "delta_sha256": "2b7c1e601e23043e08c5dea731a1004e47773c4eab64ad5da0ced21a8a5354d4",
+          "bytes": 245869
+        }
+      },
+      "removed": []
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "normal_move": [
+  [
+   0,
+   100
+  ],
+  [
+   0,
+   100
+  ]
+ ],
+ "share_same_uv": true,
+ "triangles": 332,
+ "max_shift": 0.6230001451687164,
+ "before": {
+  "samples": 1328,
+  "area_m2": 465.3183,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 0.0,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 5e-07,
+  "offset_m_p95": 0.623
+ },
+ "after": {
+  "samples": 1328,
+  "area_m2": 465.3182,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 0.0,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 5e-07,
+  "offset_m_p95": 0.492
+ },
+ "upper_moved": 28,
+ "model": {
+  "before": 332,
+  "after": 332,
+  "before_topology": {
+   "open_edges": 664,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 664,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "4a3a3fbd88293bf04997baffc69580a9abecf56d1e2d9e7812a9d1dfeeafd15c",
+  "after_sha": "a573a7a668b5691c53af3fa50ea9b33514991423d2eb2910fe91757a8536e9c1",
+  "delta_bytes": 1088
+ }
+}

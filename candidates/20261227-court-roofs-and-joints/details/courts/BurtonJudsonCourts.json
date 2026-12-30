@@ -1,0 +1,654 @@
+{
+ "asset": "Chicago/BurtonJudsonCourts",
+ "scope": "Body-only ray tests, metres, after a fresh Blender import. BaseColor alpha is thresholded at 0.5 for openings. Not an Editor test.",
+ "before": {
+  "slots": [
+   {
+    "outward": [
+     0,
+     -1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508448271607506
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508448271607506
+     },
+     {
+      "narrow_hits": 0,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "median_luma": 165.85763443963197
+     }
+    ]
+   },
+   {
+    "outward": [
+     0,
+     1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508438372111826
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508438372111826
+     },
+     {
+      "narrow_hits": 0,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "median_luma": 165.86561546006544
+     }
+    ]
+   },
+   {
+    "outward": [
+     1,
+     -1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000385896786
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000385896786
+     },
+     {
+      "narrow_hits": 0,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "median_luma": 166.40227035636474
+     }
+    ]
+   },
+   {
+    "outward": [
+     1,
+     1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000460994437
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000460994437
+     },
+     {
+      "narrow_hits": 0,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "median_luma": 166.4073674379943
+     }
+    ]
+   }
+  ],
+  "deck": [
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     28.49,
+     34.49,
+     34.49
+    ]
+   },
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     28.49,
+     34.49,
+     34.49
+    ]
+   },
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     82.74,
+     65.91,
+     51.04
+    ]
+   }
+  ],
+  "coplanar": {
+   "same": {
+    "count": 59,
+    "pairwise_m2": 22.804595,
+    "largest": [
+     [
+      2.2829274,
+      2736,
+      2781
+     ],
+     [
+      2.2829261,
+      2738,
+      2783
+     ],
+     [
+      2.1756329,
+      2725,
+      2779
+     ],
+     [
+      1.5037757,
+      400,
+      403
+     ],
+     [
+      1.5037754,
+      176,
+      401
+     ],
+     [
+      1.4859088,
+      385,
+      388
+     ],
+     [
+      1.4859088,
+      159,
+      386
+     ],
+     [
+      1.232593,
+      2737,
+      2783
+     ],
+     [
+      1.2325928,
+      2735,
+      2781
+     ],
+     [
+      0.9229137,
+      2726,
+      2779
+     ],
+     [
+      0.6444825,
+      2738,
+      2784
+     ],
+     [
+      0.6444807,
+      2736,
+      2782
+     ]
+    ]
+   },
+   "opposed": {
+    "count": 243,
+    "pairwise_m2": 1792.175139,
+    "largest": [
+     [
+      67.4339638,
+      50,
+      70
+     ],
+     [
+      65.3743019,
+      308,
+      320
+     ],
+     [
+      60.1297414,
+      79,
+      86
+     ],
+     [
+      53.8682521,
+      86,
+      322
+     ],
+     [
+      52.20702,
+      50,
+      315
+     ],
+     [
+      46.6861395,
+      68,
+      88
+     ],
+     [
+      45.8214144,
+      77,
+      308
+     ],
+     [
+      43.263483,
+      261,
+      307
+     ],
+     [
+      41.931144,
+      251,
+      300
+     ],
+     [
+      41.4792134,
+      60,
+      261
+     ],
+     [
+      39.6107801,
+      10,
+      60
+     ],
+     [
+      38.478087,
+      41,
+      264
+     ]
+    ]
+   }
+  }
+ },
+ "after": {
+  "slots": [
+   {
+    "outward": [
+     0,
+     -1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508448271607506
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508448271607506
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000700155131
+     }
+    ]
+   },
+   {
+    "outward": [
+     0,
+     1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508438372111826
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.508438372111826
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.500006850278204
+     }
+    ]
+   },
+   {
+    "outward": [
+     1,
+     -1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000385896786
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000385896786
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.32862769957495
+     }
+    ]
+   },
+   {
+    "outward": [
+     1,
+     1
+    ],
+    "tests_slots": 156,
+    "tests_spaces": 130,
+    "results": [
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000460994437
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.50000460994437
+     },
+     {
+      "narrow_hits": 156,
+      "spacing_dark": 0,
+      "dark_by_slot": [
+       26,
+       26,
+       26,
+       26,
+       26,
+       26
+      ],
+      "median_luma": 32.3286210862118
+     }
+    ]
+   }
+  ],
+  "deck": [
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     28.49,
+     34.49,
+     34.49
+    ]
+   },
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     28.49,
+     34.49,
+     34.49
+    ]
+   },
+   {
+    "tests": 1628,
+    "on_deck": 1628,
+    "median_RGB": [
+     28.47,
+     34.47,
+     34.47
+    ]
+   }
+  ],
+  "coplanar": {
+   "same": {
+    "count": 0,
+    "pairwise_m2": 0,
+    "largest": []
+   },
+   "opposed": {
+    "count": 9,
+    "pairwise_m2": 259.439986,
+    "largest": [
+     [
+      59.3315683,
+      72,
+      85
+     ],
+     [
+      56.1799009,
+      44,
+      99
+     ],
+     [
+      38.7150059,
+      49,
+      98
+     ],
+     [
+      28.4741802,
+      77,
+      86
+     ],
+     [
+      24.8184311,
+      71,
+      85
+     ],
+     [
+      20.4758144,
+      78,
+      86
+     ],
+     [
+      20.3201014,
+      44,
+      98
+     ],
+     [
+      9.0915074,
+      51,
+      98
+     ],
+     [
+      2.0334763,
+      53,
+      98
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1031 @@
+{
+ "record": {
+  "asset": "Chicago/BillingsHospital",
+  "fbx": 6,
+  "png": 10,
+  "body0": 195965,
+  "body1": 41843,
+  "body2": 5438,
+  "all0": 201151,
+  "all1": 47029,
+  "all2": 10624,
+  "changed_files": 0,
+  "source_zip_bytes": 10653251,
+  "zip_bytes": 10653251,
+  "unpacked_bytes": 11670094,
+  "zip_sha256": "6b1bd0a76bc30ad27b2dae195dbd077903cbd9dcdb5991eb17607bd9390196c5",
+  "reversed_faces_before": 0,
+  "reversed_faces_after": 0,
+  "normal_pixels_B_lt127_before": 0,
+  "normal_pixels_B_lt127_after": 0,
+  "zmin0": -3e-05,
+  "zmin1": -3e-05,
+  "zmin2": -3e-05,
+  "zmax0": 42.00002,
+  "zmax1": 42.00002,
+  "zmax2": 42.00002,
+  "plan_gt1_before_m2": 11.51,
+  "plan_gt1_after_m2": 11.51,
+  "iou_min01": 0.96901,
+  "iou_min12": 0.985441,
+  "iou_mean12": 0.992893,
+  "far_side": 1024,
+  "fp16_zero_simulated": 0,
+  "editor": "NOT_RUN"
+ },
+ "original_zip": {
+  "zip_bytes": 10653251,
+  "zip_sha256": "6b1bd0a76bc30ad27b2dae195dbd077903cbd9dcdb5991eb17607bd9390196c5",
+  "bytes": 11670094
+ },
+ "fbx": {
+  "BillingsHospital.fbx": {
+   "sha": "e079e940820bc2b8e648c59e3a31a6cff16825eb87e3c05ec584c43e7cb15663",
+   "bytes": 8813292,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "BillingsHospital_BaseColor.png",
+    "BillingsHospital_Emissive.png",
+    "BillingsHospital_Normal.png"
+   ],
+   "objects": [
+    [
+     "BillingsHospital",
+     195965,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 195965,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -30.459999,
+     -48.327484,
+     -3.1e-05
+    ],
+    [
+     30.459999,
+     48.327515,
+     42.000015
+    ]
+   ],
+   "pos_sha": "92c8eabbf8176e3eb7b3b48853310584d8368fa70f77fb87e0fd85deee0eff85",
+   "normal_sha": "ebadeb04d71be75cfde8f6d4b934ac0a2625b8657978763f82327317ba583fcb",
+   "uv_sha": "b0d195704676cd27d407e7d9a001786e222a0ab51a377bdda0f4f1433372f6db"
+  },
+  "BillingsHospital_LOD1.fbx": {
+   "sha": "085b091634a80982df70480cc7049a7b0c23ef5d5bae31c2055a9442f5ea495f",
+   "bytes": 1939308,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "BillingsHospital_BaseColor.png",
+    "BillingsHospital_Emissive.png",
+    "BillingsHospital_Normal.png"
+   ],
+   "objects": [
+    [
+     "BillingsHospital_LOD1",
+     41843,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 41843,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -30.455,
+     -48.249985,
+     -3.1e-05
+    ],
+    [
+     30.455,
+     48.250015,
+     42.000015
+    ]
+   ],
+   "pos_sha": "9d6897b88e9144d876f32634e79f64e98bf2e68c45aa2316e30cf900af6dc255",
+   "normal_sha": "dd91d696c6be5531d62ac832fcf8a39e64a1ad4296d2e59e1be5ba689ed5f795",
+   "uv_sha": "1fe98d15be98382009fffc14958a54ef1edaf441636753d17f41bdf4eb2d6f59"
+  },
+  "BillingsHospital_LOD1_Win.fbx": {
+   "sha": "dfcb481a691825c314ba16afdaf32f2424f81a35dc8e3329a706de1531a82faa",
+   "bytes": 142556,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "BillingsHospital_LOD1_Win",
+     5186,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5186,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -29.780001,
+     -47.779999,
+     0.999977
+    ],
+    [
+     29.780001,
+     47.78001,
+     24.300005
+    ]
+   ],
+   "pos_sha": "5e707b93157e4f47550f85493e7e415dcb0244b1c37bdc359e6d148e39f2fc3b",
+   "normal_sha": "1950fd7808766704a3313b1ae8f798b33fb41114705d6159f9652d5f69b302ca",
+   "uv_sha": "2abb1f7442f7aa6dfdd8678176d2c785d937a59ab9f19ef8eb0afb25985ffd31"
+  },
+  "BillingsHospital_LOD2.fbx": {
+   "sha": "0d901c01ba4c8912574b5a55d0fab789c91088428befdc993fe6c8009c16fd2c",
+   "bytes": 299372,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [
+    "BillingsHospital_LOD2_BaseColor.png",
+    "BillingsHospital_LOD2_Emissive.png",
+    "BillingsHospital_LOD2_Normal.png"
+   ],
+   "objects": [
+    [
+     "BillingsHospital_LOD2",
+     5438,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5438,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -30.014,
+     -48.049984,
+     -3.1e-05
+    ],
+    [
+     30.014,
+     48.050014,
+     42.000015
+    ]
+   ],
+   "pos_sha": "3173761584bd74f42b6df932dfcfebec741b24be4dd49abc848fcd029396ca06",
+   "normal_sha": "9a50641315419ea2dec98bd35fc259e702887ae9b43d428334fad1e2af2fde9a",
+   "uv_sha": "06d18aac80026db717632605d61d85d5a39ab4895d4bfe9e4c337664696a6973"
+  },
+  "BillingsHospital_LOD2_Win.fbx": {
+   "sha": "2042308aab73b0811f30f70c093ed81b99092f1826d90ae14f6ad88100c02370",
+   "bytes": 141484,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "BillingsHospital_LOD2_Win",
+     5186,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5186,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -30.02,
+     -48.02,
+     0.999977
+    ],
+    [
+     30.02,
+     48.020012,
+     24.300005
+    ]
+   ],
+   "pos_sha": "e797530a6233d2d9efc86b99ba4ed4fa86b660c5ff99a9f684982631a52781f7",
+   "normal_sha": "9007973e451a49dd589d2a1a0a48a6a8b595f0d84c3b93aeb4a35dde6f88c20c",
+   "uv_sha": "2abb1f7442f7aa6dfdd8678176d2c785d937a59ab9f19ef8eb0afb25985ffd31"
+  },
+  "BillingsHospital_Win.fbx": {
+   "sha": "969b588a6353a2f8974d7d266b621327021917cc0d7b4313957e2e215eef9c3a",
+   "bytes": 142540,
+   "version": 7400,
+   "units_cm": 1.0,
+   "images": [],
+   "objects": [
+    [
+     "BillingsHospital_Win",
+     5186,
+     [
+      1.0,
+      1.0,
+      1.0
+     ],
+     1
+    ]
+   ],
+   "triangles": 5186,
+   "zero": 0,
+   "bad_uv": 0,
+   "uv_1e12": 0,
+   "uv_half_zero": 0,
+   "point": 0,
+   "bounds": [
+    [
+     -29.780001,
+     -47.779999,
+     0.999977
+    ],
+    [
+     29.780001,
+     47.78001,
+     24.300005
+    ]
+   ],
+   "pos_sha": "5e707b93157e4f47550f85493e7e415dcb0244b1c37bdc359e6d148e39f2fc3b",
+   "normal_sha": "1950fd7808766704a3313b1ae8f798b33fb41114705d6159f9652d5f69b302ca",
+   "uv_sha": "2abb1f7442f7aa6dfdd8678176d2c785d937a59ab9f19ef8eb0afb25985ffd31"
+  }
+ },
+ "png": {
+  "BillingsHospital_BaseColor.png": {
+   "mode": "RGBA",
+   "width": 2048,
+   "height": 2048,
+   "sha256": "bce14c5ad08956c46485edcb4cde7a2a6e2c25c060553717ad4e7069805ccdda"
+  },
+  "BillingsHospital_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 2048,
+   "height": 2048,
+   "sha256": "4366893496c99f69cef48e1359ec843e15879ba94879171d8596e5514ea615aa"
+  },
+  "BillingsHospital_Emissive.png": {
+   "mode": "RGB",
+   "width": 2048,
+   "height": 2048,
+   "sha256": "f57ca1fb2a21ab3c7da1b0ac1ed3859b816a4ed6eb7b09700419e86f0b0e1c8e"
+  },
+  "BillingsHospital_LOD2_BaseColor.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "6b63aab46580cb6979f37852e72a596d9ceaeaeec7ad9a6238df4c9e33695fc7"
+  },
+  "BillingsHospital_LOD2_ControlMask.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f"
+  },
+  "BillingsHospital_LOD2_Emissive.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82"
+  },
+  "BillingsHospital_LOD2_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "ba5caac37ad9a8d9d620d0478afd284e7a7d50214f008b39e6c6e4be8fe07cf9"
+  },
+  "BillingsHospital_LOD2_Normal.png": {
+   "mode": "RGB",
+   "width": 1024,
+   "height": 1024,
+   "sha256": "87b31070ff3e3719c704eca2af272dcee10b0280bc42a3744a29e7eef7598203"
+  },
+  "BillingsHospital_MaskMap.png": {
+   "mode": "RGBA",
+   "width": 2048,
+   "height": 2048,
+   "sha256": "ffadb5e4d67e52951a100429cb50dd8cc712976921f5ac86ccb1090890aa1b47"
+  },
+  "BillingsHospital_Normal.png": {
+   "mode": "RGB",
+   "width": 2048,
+   "height": 2048,
+   "sha256": "3256c26456c91067e65722f92c54b3221c5f5b18344c198bf72dad6339727552"
+  }
+ },
+ "shading": {
+  "BillingsHospital.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 195965
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 195965
+   }
+  },
+  "BillingsHospital_LOD1.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 41843
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 41843
+   }
+  },
+  "BillingsHospital_LOD1_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   }
+  },
+  "BillingsHospital_LOD2.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5438
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5438
+   }
+  },
+  "BillingsHospital_LOD2_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   }
+  },
+  "BillingsHospital_Win.fbx": {
+   "before": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   },
+   "after": {
+    "min_cosine": 1.0,
+    "reversed_corners": 0,
+    "grazing_corners": 0,
+    "reversed_all": 0,
+    "reversed_face_area_m2": 0.0,
+    "reversed_faces": 0,
+    "count": 5186
+   }
+  }
+ },
+ "normals": {
+  "BillingsHospital_LOD2_Normal.png": {
+   "before": {
+    "size": 1024,
+    "minimum_blue": 255,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "87b31070ff3e3719c704eca2af272dcee10b0280bc42a3744a29e7eef7598203"
+   },
+   "after": {
+    "size": 1024,
+    "minimum_blue": 255,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "87b31070ff3e3719c704eca2af272dcee10b0280bc42a3744a29e7eef7598203"
+   }
+  },
+  "BillingsHospital_Normal.png": {
+   "before": {
+    "size": 2048,
+    "minimum_blue": 253,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "3256c26456c91067e65722f92c54b3221c5f5b18344c198bf72dad6339727552"
+   },
+   "after": {
+    "size": 2048,
+    "minimum_blue": 253,
+    "negative_possible": 0,
+    "covered_neg": 0,
+    "source_sha": "3256c26456c91067e65722f92c54b3221c5f5b18344c198bf72dad6339727552"
+   }
+  }
+ },
+ "prior": {
+  "plan_step_m": 0.127851,
+  "bounds_m": [
+   [
+    [
+     -30.46,
+     -48.32748,
+     -3e-05
+    ],
+    [
+     30.46,
+     48.32751,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.455,
+     -48.24998,
+     -3e-05
+    ],
+    [
+     30.455,
+     48.25002,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.02,
+     -48.04998,
+     -3e-05
+    ],
+    [
+     30.02,
+     48.05001,
+     42.00002
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3736.084,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3613.524,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3599.172,
+    "observed_bottom_at_or_below_5cm_m2": 3591.98,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 3613.52,
+    "roof_iou_above_2m": 0.967195,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 20.37,
+    "only_first_m2": 122.56,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.996028,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 11.51,
+    "only_first_m2": 14.35,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.963354,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 25.37,
+    "only_first_m2": 136.91,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.96901,
+   0.985441
+  ],
+  "silhouette_mean": [
+   0.995065,
+   0.992893
+  ]
+ },
+ "body": {
+  "plan_step_m": 0.127851,
+  "bounds_m": [
+   [
+    [
+     -30.46,
+     -48.32748,
+     -3e-05
+    ],
+    [
+     30.46,
+     48.32751,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.455,
+     -48.24998,
+     -3e-05
+    ],
+    [
+     30.455,
+     48.25002,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.014,
+     -48.04998,
+     -3e-05
+    ],
+    [
+     30.014,
+     48.05001,
+     42.00002
+    ]
+   ]
+  ],
+  "ground": [
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3736.084,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3613.524,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3599.172,
+    "observed_bottom_at_or_below_5cm_m2": 3591.98,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 3613.52,
+    "roof_iou_above_2m": 0.967195,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 20.37,
+    "only_first_m2": 122.56,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.996028,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 11.51,
+    "only_first_m2": 14.35,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.963354,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 25.37,
+    "only_first_m2": 136.91,
+    "only_second_m2": 0.0
+   }
+  ],
+  "silhouette_min": [
+   0.96901,
+   0.985441
+  ],
+  "silhouette_mean": [
+   0.995065,
+   0.992893
+  ]
+ },
+ "complete": {
+  "bounds_m": [
+   [
+    [
+     -30.46,
+     -48.32748,
+     -3e-05
+    ],
+    [
+     30.46,
+     48.32751,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.455,
+     -48.24998,
+     -3e-05
+    ],
+    [
+     30.455,
+     48.25002,
+     42.00002
+    ]
+   ],
+   [
+    [
+     -30.02,
+     -48.04998,
+     -3e-05
+    ],
+    [
+     30.02,
+     48.05001,
+     42.00002
+    ]
+   ]
+  ],
+  "views": [
+   {
+    "az": 0,
+    "el": 0,
+    "step_m": 0.12184,
+    "iou": [
+     0.99337,
+     0.985441
+    ],
+    "depth_p90_m": [
+     0.115,
+     0.3
+    ]
+   },
+   {
+    "az": 45,
+    "el": 0,
+    "step_m": 0.221402,
+    "iou": [
+     1.0,
+     0.99284
+    ],
+    "depth_p90_m": [
+     0.1626,
+     0.3394
+    ]
+   },
+   {
+    "az": 90,
+    "el": 0,
+    "step_m": 0.19331,
+    "iou": [
+     0.995095,
+     0.990323
+    ],
+    "depth_p90_m": [
+     0.115,
+     0.24
+    ]
+   },
+   {
+    "az": 135,
+    "el": 0,
+    "step_m": 0.221402,
+    "iou": [
+     1.0,
+     0.99284
+    ],
+    "depth_p90_m": [
+     0.1626,
+     0.3394
+    ]
+   },
+   {
+    "az": 180,
+    "el": 0,
+    "step_m": 0.12184,
+    "iou": [
+     0.99337,
+     0.985441
+    ],
+    "depth_p90_m": [
+     0.09,
+     0.24
+    ]
+   },
+   {
+    "az": 225,
+    "el": 0,
+    "step_m": 0.221402,
+    "iou": [
+     1.0,
+     0.99284
+    ],
+    "depth_p90_m": [
+     0.1626,
+     0.3394
+    ]
+   },
+   {
+    "az": 270,
+    "el": 0,
+    "step_m": 0.19331,
+    "iou": [
+     0.995095,
+     0.990323
+    ],
+    "depth_p90_m": [
+     0.115,
+     0.24
+    ]
+   },
+   {
+    "az": 315,
+    "el": 0,
+    "step_m": 0.221402,
+    "iou": [
+     1.0,
+     0.99284
+    ],
+    "depth_p90_m": [
+     0.1626,
+     0.3394
+    ]
+   },
+   {
+    "az": 0,
+    "el": 32,
+    "step_m": 0.148828,
+    "iou": [
+     0.992117,
+     0.993102
+    ],
+    "depth_p90_m": [
+     0.1061,
+     0.283
+    ]
+   },
+   {
+    "az": 45,
+    "el": 32,
+    "step_m": 0.221402,
+    "iou": [
+     0.998841,
+     0.997554
+    ],
+    "depth_p90_m": [
+     0.1918,
+     0.4002
+    ]
+   },
+   {
+    "az": 90,
+    "el": 32,
+    "step_m": 0.19331,
+    "iou": [
+     0.994571,
+     0.996398
+    ],
+    "depth_p90_m": [
+     0.0972,
+     0.283
+    ]
+   },
+   {
+    "az": 135,
+    "el": 32,
+    "step_m": 0.221402,
+    "iou": [
+     0.998856,
+     0.997428
+    ],
+    "depth_p90_m": [
+     0.1918,
+     0.4002
+    ]
+   },
+   {
+    "az": 180,
+    "el": 32,
+    "step_m": 0.148829,
+    "iou": [
+     0.993518,
+     0.987602
+    ],
+    "depth_p90_m": [
+     0.0943,
+     0.283
+    ]
+   },
+   {
+    "az": 225,
+    "el": 32,
+    "step_m": 0.221402,
+    "iou": [
+     0.998856,
+     0.997428
+    ],
+    "depth_p90_m": [
+     0.1918,
+     0.4002
+    ]
+   },
+   {
+    "az": 270,
+    "el": 32,
+    "step_m": 0.19331,
+    "iou": [
+     0.994571,
+     0.996398
+    ],
+    "depth_p90_m": [
+     0.0972,
+     0.283
+    ]
+   },
+   {
+    "az": 315,
+    "el": 32,
+    "step_m": 0.221402,
+    "iou": [
+     0.998841,
+     0.997554
+    ],
+    "depth_p90_m": [
+     0.1918,
+     0.4002
+    ]
+   },
+   {
+    "az": 0,
+    "el": 90,
+    "step_m": 0.19331,
+    "iou": [
+     0.96901,
+     0.992835
+    ],
+    "depth_p90_m": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "plan_step_m": 0.127851,
+  "ground": [
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3736.084,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3613.524,
+    "observed_bottom_at_or_below_5cm_m2": 3602.016,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   },
+   {
+    "bottom_m": -3e-05,
+    "top_m": 42.00002,
+    "roof_above_2m_m2": 3599.172,
+    "observed_bottom_at_or_below_5cm_m2": 3591.98,
+    "observed_bottom_below_minus_5cm_m2": 0.0
+   }
+  ],
+  "roof": [
+   {
+    "pair": "01",
+    "common_m2": 3613.52,
+    "roof_iou_above_2m": 0.967195,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 20.37,
+    "only_first_m2": 122.56,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "12",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.996028,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 11.51,
+    "only_first_m2": 14.35,
+    "only_second_m2": 0.0
+   },
+   {
+    "pair": "02",
+    "common_m2": 3599.17,
+    "roof_iou_above_2m": 0.963354,
+    "roof_abs_p90_m": 0.0,
+    "delta_gt_1m_m2": 25.37,
+    "only_first_m2": 136.91,
+    "only_second_m2": 0.0
+   }
+  ]
+ }
+}

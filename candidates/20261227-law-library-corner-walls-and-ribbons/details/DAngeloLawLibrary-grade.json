@@ -1,0 +1,508 @@
+{
+ "previous": {
+  "asset": "Chicago/DAngeloLawLibrary",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.058578,
+  "body_bounds_m": [
+   [
+    [
+     -21.69,
+     -21.625,
+     -1e-05
+    ],
+    [
+     21.69,
+     22.66,
+     21.47
+    ]
+   ],
+   [
+    [
+     -21.69,
+     -21.625,
+     -1e-05
+    ],
+    [
+     21.69,
+     22.66,
+     21.47
+    ]
+   ],
+   [
+    [
+     -21.46338,
+     -21.514,
+     -2e-05
+    ],
+    [
+     21.46338,
+     22.66,
+     21.30001
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 2637,
+      "profile_length_m": 461.92,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       16.5599,
+       19.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 2637,
+      "profile_length_m": 461.92,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       16.5599,
+       19.0
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 1780,
+      "profile_length_m": 312.6,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -7.49,
+       19.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 1780,
+      "profile_length_m": 312.6,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -7.49,
+       19.0
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1740,
+      "profile_length_m": 276.7276,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -16.0154,
+       19.0129
+      ]
+     },
+     "target_to_source": {
+      "probes": 1740,
+      "profile_length_m": 276.7276,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -16.0154,
+       19.0129
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 49.288,
+   "lower_of_two_at_or_below_35cm_m2": 49.288,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 49.288,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 49.288,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 2637,
+      "profile_length_m": 461.92,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.001,
+      "xy": [
+       -18.6051,
+       -10.001
+      ]
+     },
+     "target_to_source": {
+      "probes": 2819,
+      "profile_length_m": 491.9206,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.013,
+      "xy": [
+       -21.014,
+       -9.9918
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 1780,
+      "profile_length_m": 312.6,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.001,
+      "xy": [
+       -18.8176,
+       -10.001
+      ]
+     },
+     "target_to_source": {
+      "probes": 1960,
+      "profile_length_m": 342.6006,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.013,
+      "xy": [
+       -21.014,
+       -9.9424
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1740,
+      "profile_length_m": 276.7276,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.15967,
+      "xy": [
+       -11.5917,
+       19.1717
+      ]
+     },
+     "target_to_source": {
+      "probes": 2641,
+      "profile_length_m": 449.4944,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.013,
+      "xy": [
+       -20.2599,
+       0.014
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "current": {
+  "asset": "Chicago/DAngeloLawLibrary",
+  "scope": "opaque FBX body only. Four local sections, including internal edges and repetitions. No cutouts, special layers or in-game terrain.",
+  "grid_step_m": 0.058578,
+  "body_bounds_m": [
+   [
+    [
+     -21.69,
+     -21.625,
+     -1e-05
+    ],
+    [
+     21.69,
+     22.66,
+     21.47
+    ]
+   ],
+   [
+    [
+     -21.69,
+     -21.625,
+     -1e-05
+    ],
+    [
+     21.69,
+     22.66,
+     21.47
+    ]
+   ],
+   [
+    [
+     -21.45,
+     -21.5,
+     -0.0
+    ],
+    [
+     21.45,
+     22.66,
+     21.30001
+    ]
+   ]
+  ],
+  "near_mid": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.0,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 2421,
+      "profile_length_m": 427.144,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -20.9978,
+       0.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 2421,
+      "profile_length_m": 427.144,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -20.9978,
+       0.0
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 1572,
+      "profile_length_m": 277.824,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -20.9483,
+       0.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 1572,
+      "profile_length_m": 277.824,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -20.9483,
+       0.0
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1740,
+      "profile_length_m": 276.7516,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -16.0154,
+       19.0129
+      ]
+     },
+     "target_to_source": {
+      "probes": 1740,
+      "profile_length_m": 276.7516,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.0,
+      "xy": [
+       -16.0154,
+       19.0129
+      ]
+     }
+    }
+   ]
+  },
+  "mid_far": {
+   "all_bottom_gt5cm_m2": 0.0,
+   "lower_of_two_at_or_below_35cm_m2": 0.0,
+   "both_above_35cm_m2": 0.0,
+   "body_rises_past_2m_contact_lost_m2": 0.0,
+   "body_rises_past_2m_contact_gained_m2": 0.0,
+   "shift_over_1m_bottom_below_35cm_m2": 0.0,
+   "high_over_1m_m2": 0.295,
+   "sections": [
+    {
+     "z_m": -0.125,
+     "source_to_target": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     },
+     "target_to_source": {
+      "probes": 0,
+      "profile_length_m": 0.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": null,
+      "xy": null
+     }
+    },
+    {
+     "z_m": 0.025,
+     "source_to_target": {
+      "probes": 2421,
+      "profile_length_m": 427.144,
+      "beyond_25cm_m": 183.2407,
+      "beyond_1m_m": 34.9147,
+      "max_m": 3.66,
+      "xy": [
+       14.7665,
+       19.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 1271,
+      "profile_length_m": 222.144,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.004,
+      "xy": [
+       18.504,
+       22.6353
+      ]
+     }
+    },
+    {
+     "z_m": 0.35,
+     "source_to_target": {
+      "probes": 1572,
+      "profile_length_m": 277.824,
+      "beyond_25cm_m": 36.6411,
+      "beyond_1m_m": 34.8467,
+      "max_m": 3.0,
+      "xy": [
+       -7.49,
+       19.0
+      ]
+     },
+     "target_to_source": {
+      "probes": 1252,
+      "profile_length_m": 220.824,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.004,
+      "xy": [
+       -18.504,
+       17.9126
+      ]
+     }
+    },
+    {
+     "z_m": 1.25,
+     "source_to_target": {
+      "probes": 1740,
+      "profile_length_m": 276.7516,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.08057,
+      "xy": [
+       18.5046,
+       19.0804
+      ]
+     },
+     "target_to_source": {
+      "probes": 1474,
+      "profile_length_m": 254.0,
+      "beyond_25cm_m": 0.0,
+      "beyond_1m_m": 0.0,
+      "max_m": 0.04169,
+      "xy": [
+       -11.54,
+       19.061
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1325 @@
+{
+ "asset": "Chicago/IdaNoyesHall",
+ "scope": "Body-only ray tests, metres, after a fresh Blender import. BaseColor alpha is thresholded at 0.5 for openings. Not an Editor test.",
+ "before": {
+  "openings": [
+   {
+    "axis": 0,
+    "span": [
+     -36.225,
+     -33.175
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.77078,
+     0.80545
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.785
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -32.625,
+     -29.575
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.8254
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.56015,
+     0.58131
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.6326
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -29.025,
+     -25.975
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.7937
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     3.852
+    ],
+    "opening_iou": [
+     0.57358,
+     0.58195
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.567
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -25.425,
+     -22.375
+    ],
+    "low_expected_m": 0.0,
+    "points": 8325,
+    "lower_clear_fraction": [
+     1.0,
+     1.0,
+     0.7937
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     3.852
+    ],
+    "opening_iou": [
+     0.595,
+     0.59388
+    ],
+    "upper_clear_fraction": [
+     0.7777,
+     0.7744,
+     0.567
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -21.825,
+     -18.775
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.8254
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.56015,
+     0.58131
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.6326
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -18.225,
+     -15.175
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.7143
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.72524,
+     0.76741
+    ],
+    "upper_clear_fraction": [
+     0.4692,
+     0.5023,
+     0.6135
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     -5.125,
+     -1.875
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.7591,
+     0.79228
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7876
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     -1.325,
+     1.925
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.8
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.0545
+    ],
+    "opening_iou": [
+     0.55239,
+     0.56465
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.6112
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     2.475,
+     5.725
+    ],
+    "low_expected_m": 0.0,
+    "points": 8325,
+    "lower_clear_fraction": [
+     1.0,
+     1.0,
+     0.8
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     3.609
+    ],
+    "opening_iou": [
+     0.5914,
+     0.59181
+    ],
+    "upper_clear_fraction": [
+     0.7777,
+     0.7751,
+     0.5557
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     6.275,
+     9.525
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.8
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.0545
+    ],
+    "opening_iou": [
+     0.55239,
+     0.56465
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.6112
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     10.075,
+     13.325
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.095
+    ],
+    "opening_iou": [
+     0.7591,
+     0.79228
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7876
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "height_m": 0.2,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.476764678959297e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.476764678959297e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.3,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.467227935797455e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.467227935797455e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.4,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4338493347199055e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4338493347199055e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.5,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4183521270805244e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4183521270805244e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.6,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4028549194411433e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.4028549194411433e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.7,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.3813972473242231e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.3813972473242231e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   },
+   {
+    "height_m": 0.8,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.3659000396737397e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.3659000396737397e-05
+     },
+     {
+      "on_step": 0,
+      "miss": 195,
+      "max_error_if_hit_m": null
+     }
+    ]
+   }
+  ],
+  "narrow_beams": [
+   [
+    {
+     "start_face": 762,
+     "count": 36,
+     "low": [
+      -36.58,
+      13.41,
+      7.41
+     ],
+     "high": [
+      -10.72,
+      13.63,
+      7.59
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.9691,
+     "matching_at_lower_z": [
+      0.51,
+      6.01
+     ],
+     "span_m": 25.86
+    },
+    {
+     "start_face": 780,
+     "count": 36,
+     "low": [
+      -36.58,
+      26.77,
+      7.41
+     ],
+     "high": [
+      -10.72,
+      26.99,
+      7.59
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.9691,
+     "matching_at_lower_z": [
+      0.51,
+      6.01
+     ],
+     "span_m": 25.86
+    }
+   ],
+   [
+    {
+     "start_face": 762,
+     "count": 36,
+     "low": [
+      -36.58,
+      13.41,
+      7.41
+     ],
+     "high": [
+      -10.72,
+      13.63,
+      7.59
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.9691,
+     "matching_at_lower_z": [
+      0.51,
+      6.01
+     ],
+     "span_m": 25.86
+    },
+    {
+     "start_face": 780,
+     "count": 36,
+     "low": [
+      -36.58,
+      26.77,
+      7.41
+     ],
+     "high": [
+      -10.72,
+      26.99,
+      7.59
+     ],
+     "fraction_open_24cm": 1.0,
+     "median_below_m": 0.9691,
+     "matching_at_lower_z": [
+      0.51,
+      6.01
+     ],
+     "span_m": 25.86
+    }
+   ],
+   []
+  ],
+  "stacks": [
+   {
+    "center": [
+     -36.48,
+     -17.95
+    ],
+    "tests": 625,
+    "tops_m": [
+     24.43001,
+     24.43001,
+     24.30001
+    ]
+   },
+   {
+    "center": [
+     36.48,
+     -17.95
+    ],
+    "tests": 625,
+    "tops_m": [
+     24.43001,
+     24.43001,
+     24.30001
+    ]
+   },
+   {
+    "center": [
+     -12.0,
+     -16.2
+    ],
+    "tests": 625,
+    "tops_m": [
+     23.73001,
+     23.73001,
+     23.60001
+    ]
+   },
+   {
+    "center": [
+     16.0,
+     -16.2
+    ],
+    "tests": 625,
+    "tops_m": [
+     23.73001,
+     23.73001,
+     20.44241
+    ]
+   }
+  ],
+  "coplanar": {
+   "same": {
+    "count": 39,
+    "pairwise_m2": 8.471669,
+    "largest": [
+     [
+      0.982299,
+      286,
+      296
+     ],
+     [
+      0.982299,
+      54,
+      285
+     ],
+     [
+      0.6012498,
+      117,
+      360
+     ],
+     [
+      0.5448135,
+      806,
+      818
+     ],
+     [
+      0.5448134,
+      838,
+      850
+     ],
+     [
+      0.5448134,
+      822,
+      834
+     ],
+     [
+      0.5448134,
+      662,
+      851
+     ],
+     [
+      0.5448134,
+      644,
+      835
+     ],
+     [
+      0.5448134,
+      626,
+      819
+     ],
+     [
+      0.5087502,
+      112,
+      117
+     ],
+     [
+      0.3148416,
+      50,
+      296
+     ],
+     [
+      0.3148416,
+      49,
+      54
+     ]
+    ]
+   },
+   "opposed": {
+    "count": 198,
+    "pairwise_m2": 2260.473769,
+    "largest": [
+     [
+      268.8381943,
+      242,
+      260
+     ],
+     [
+      268.8381605,
+      4,
+      22
+     ],
+     [
+      260.4118743,
+      4,
+      260
+     ],
+     [
+      260.4118406,
+      22,
+      242
+     ],
+     [
+      104.1600022,
+      2,
+      253
+     ],
+     [
+      104.1600022,
+      2,
+      15
+     ],
+     [
+      95.9490614,
+      2,
+      5
+     ],
+     [
+      75.1680057,
+      257,
+      269
+     ],
+     [
+      75.1680057,
+      19,
+      37
+     ],
+     [
+      73.6320058,
+      37,
+      257
+     ],
+     [
+      73.6320058,
+      19,
+      269
+     ],
+     [
+      67.0627543,
+      240,
+      243
+     ]
+    ]
+   }
+  }
+ },
+ "after": {
+  "openings": [
+   {
+    "axis": 0,
+    "span": [
+     -36.225,
+     -33.175
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.92882,
+     0.99449
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.7178
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -32.625,
+     -29.575
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.92882,
+     0.99449
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.7178
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -29.025,
+     -25.975
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.92882,
+     0.99449
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.7178
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -25.425,
+     -22.375
+    ],
+    "low_expected_m": 0.0,
+    "points": 8325,
+    "lower_clear_fraction": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.99583,
+     0.99629
+    ],
+    "upper_clear_fraction": [
+     0.7777,
+     0.7744,
+     0.7751
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -21.825,
+     -18.775
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.92882,
+     0.99449
+    ],
+    "upper_clear_fraction": [
+     0.6737,
+     0.7182,
+     0.7178
+    ]
+   },
+   {
+    "axis": 0,
+    "span": [
+     -18.225,
+     -15.175
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.78519,
+     0.84494
+    ],
+    "upper_clear_fraction": [
+     0.4692,
+     0.5023,
+     0.591
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     -5.125,
+     -1.875
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.88614,
+     0.95088
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7124
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     -1.325,
+     1.925
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.88614,
+     0.95088
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7124
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     2.475,
+     5.725
+    ],
+    "low_expected_m": 0.0,
+    "points": 8325,
+    "lower_clear_fraction": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.97725,
+     0.97947
+    ],
+    "upper_clear_fraction": [
+     0.7777,
+     0.7751,
+     0.7885
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     6.275,
+     9.525
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.88614,
+     0.95088
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7124
+    ]
+   },
+   {
+    "axis": 1,
+    "span": [
+     10.075,
+     13.325
+    ],
+    "low_expected_m": 1.14,
+    "points": 8325,
+    "lower_clear_fraction": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_clear_m": [
+     4.014,
+     4.014,
+     4.014
+    ],
+    "opening_iou": [
+     0.88614,
+     0.95088
+    ],
+    "upper_clear_fraction": [
+     0.6755,
+     0.7189,
+     0.7124
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "height_m": 0.2,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.953601837162422e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.953601837162422e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.992485046428907e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.3,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.9321441650455018e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.9321441650455018e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.897117614810487e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.4,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.9106864929230305e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.9106864929230305e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.801750183136555e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.5,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.8892288208061103e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.8892288208061103e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.765987396293525e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.6,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.86777114868919e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.86777114868919e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.730224609450495e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.7,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.840353012094731e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.840353012094731e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.634857177832075e-06
+     }
+    ]
+   },
+   {
+    "height_m": 0.8,
+    "tests": 195,
+    "hits": [
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.8188953399667085e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 1.8188953399667085e-05
+     },
+     {
+      "on_step": 195,
+      "miss": 0,
+      "max_error_if_hit_m": 4.599094390878022e-06
+     }
+    ]
+   }
+  ],
+  "narrow_beams": [
+   [],
+   [],
+   []
+  ],
+  "stacks": [
+   {
+    "center": [
+     -36.48,
+     -17.95
+    ],
+    "tests": 625,
+    "tops_m": [
+     24.43002,
+     24.43002,
+     24.43
+    ]
+   },
+   {
+    "center": [
+     36.48,
+     -17.95
+    ],
+    "tests": 625,
+    "tops_m": [
+     24.43002,
+     24.43002,
+     24.43
+    ]
+   },
+   {
+    "center": [
+     -12.0,
+     -16.2
+    ],
+    "tests": 625,
+    "tops_m": [
+     23.73001,
+     23.73001,
+     23.73
+    ]
+   },
+   {
+    "center": [
+     16.0,
+     -16.2
+    ],
+    "tests": 625,
+    "tops_m": [
+     23.73001,
+     23.73001,
+     23.73
+    ]
+   }
+  ],
+  "coplanar": {
+   "same": {
+    "count": 3,
+    "pairwise_m2": 8e-06,
+    "largest": [
+     [
+      3.8e-06,
+      40,
+      43
+     ],
+     [
+      2.1e-06,
+      112,
+      228
+     ],
+     [
+      2.1e-06,
+      110,
+      234
+     ]
+    ]
+   },
+   "opposed": {
+    "count": 8,
+    "pairwise_m2": 390.72,
+    "largest": [
+     [
+      95.9490627,
+      31,
+      33
+     ],
+     [
+      67.0627555,
+      44,
+      46
+     ],
+     [
+      58.9372497,
+      31,
+      46
+     ],
+     [
+      52.2790763,
+      29,
+      106
+     ],
+     [
+      43.0319025,
+      42,
+      111
+     ],
+     [
+      30.0509426,
+      33,
+      44
+     ],
+     [
+      25.1879281,
+      42,
+      106
+     ],
+     [
+      18.2210825,
+      29,
+      111
+     ]
+    ]
+   }
+  }
+ }
+}

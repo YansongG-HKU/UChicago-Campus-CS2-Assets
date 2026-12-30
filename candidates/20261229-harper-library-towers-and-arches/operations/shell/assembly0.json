@@ -1,0 +1,9319 @@
+{
+ "body": {
+  "before": 133016,
+  "after": 112120,
+  "removed": 133016,
+  "added": 112120,
+  "before_topology": {
+   "open_edges": 1746,
+   "multiple_owners": 1829,
+   "wrong_pair": 15659,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 2025,
+   "multiple_owners": 498,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "34a72d1a00f1d7ae603ef682496570dc0f369ef7287b58eb79a4c7aaada2eebd",
+  "after_sha": "77cd31359bb8ac4f6581227ed49678512e34df3526e9d042245a9cb316c134cf",
+  "delta_bytes": -3258560
+ },
+ "windows": {
+  "before": 884,
+  "after": 916,
+  "removed": 884,
+  "added": 916,
+  "before_topology": {
+   "open_edges": 1174,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1222,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "3fe47e844b4c7e98649b3b67045b43ae02cfc83c92b9e14bc9d536072a50f452",
+  "after_sha": "3e5225aa69ad1ea2ebb498b2dc251348d53d9a239d4c66e05a0a62f514234e09",
+  "delta_bytes": 144
+ },
+ "details": {
+  "joinery": {
+   "grade": {
+    "original_faces": 154,
+    "replaced": 118,
+    "old_area_m2": 1782.527131593144,
+    "area_m2": 1773.798622244555,
+    "symmetric_difference_m2": 0.0001536451627283922,
+    "pre_union_m2": 1773.7986457600007,
+    "moved": 208
+   },
+   "closed_orientation": 14641,
+   "ribs": 602,
+   "peak_mitre_m": 0.019308859979016203,
+   "removed_caps": 24424,
+   "perimeters": {
+    "41430": {
+     "owner": 41400,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999723121523857,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "41527": {
+     "owner": 41400,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.04000025615096092,
+     "maximum": 0.1435530185699463,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "41624": {
+     "owner": 41400,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999722748994827,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "41721": {
+     "owner": 41400,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999870643019676,
+     "maximum": 0.14355403184890747,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "41977": {
+     "owner": 41947,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.039999138563871384,
+     "maximum": 0.1435532569885254,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42074": {
+     "owner": 41947,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.04000025615096092,
+     "maximum": 0.1435530185699463,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42171": {
+     "owner": 41947,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0400010421872139,
+     "maximum": 0.1435551792383194,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42268": {
+     "owner": 41947,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999870643019676,
+     "maximum": 0.14355404675006866,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42524": {
+     "owner": 42494,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999723121523857,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42621": {
+     "owner": 42494,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.039999302476644516,
+     "maximum": 0.14355239272117615,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42718": {
+     "owner": 42494,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999722748994827,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "42815": {
+     "owner": 42494,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999965637922287,
+     "maximum": 0.1435546576976776,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "43071": {
+     "owner": 43041,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.039999138563871384,
+     "maximum": 0.1435532569885254,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "43168": {
+     "owner": 43041,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999931365251541,
+     "maximum": 0.14355239272117615,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "43265": {
+     "owner": 43041,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0400010421872139,
+     "maximum": 0.1435551792383194,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "43362": {
+     "owner": 43041,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999965637922287,
+     "maximum": 0.1435546576976776,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63430": {
+     "owner": 63400,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.040001045912504196,
+     "maximum": 0.1435551643371582,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63527": {
+     "owner": 63400,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.040000271052122116,
+     "maximum": 0.1435530185699463,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63624": {
+     "owner": 63400,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.039999138563871384,
+     "maximum": 0.1435532569885254,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63721": {
+     "owner": 63400,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999870643019676,
+     "maximum": 0.14355404675006866,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63882": {
+     "owner": 63852,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999723121523857,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "63979": {
+     "owner": 63852,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": true,
+     "minimum": 0.040000271052122116,
+     "maximum": 0.1435530185699463,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64076": {
+     "owner": 63852,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999723121523857,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64173": {
+     "owner": 63852,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999870643019676,
+     "maximum": 0.14355404675006866,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64334": {
+     "owner": 64304,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.040001045912504196,
+     "maximum": 0.1435551643371582,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64431": {
+     "owner": 64304,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999931365251541,
+     "maximum": 0.14355239272117615,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64528": {
+     "owner": 64304,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.039999134838581085,
+     "maximum": 0.1435532569885254,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64625": {
+     "owner": 64304,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999966010451317,
+     "maximum": 0.1435546875,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64786": {
+     "owner": 64756,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999723121523857,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64883": {
+     "owner": 64756,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.03999931365251541,
+     "maximum": 0.14355239272117615,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "64980": {
+     "owner": 64756,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999722748994827,
+     "maximum": 0.14355134963989258,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "65077": {
+     "owner": 64756,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": true,
+     "minimum": 0.03999966010451317,
+     "maximum": 0.1435546875,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "65208": {
+     "owner": 36964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.23499947786331177,
+     "maximum": 0.2350005954504013,
+     "samples": 400,
+     "front": 13,
+     "side": 34
+    },
+    "65503": {
+     "owner": 58964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.23499947786331177,
+     "maximum": 0.2350005954504013,
+     "samples": 400,
+     "front": 13,
+     "side": 34
+    },
+    "65798": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.1599983125925064,
+     "maximum": 0.16000035405158997,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "65913": {
+     "owner": 65907,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.06999839097261429,
+     "maximum": 0.0700002983212471,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132132": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008544921875,
+     "maximum": 0.0540008544921875,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132145": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008507668972,
+     "maximum": 0.0540008582174778,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132158": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132160": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899841174483299,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132162": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899676516652107,
+     "maximum": 0.04899881035089493,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132164": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899842292070389,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132166": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048997193574905396,
+     "maximum": 0.048999082297086716,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132168": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899698868393898,
+     "maximum": 0.04899969696998596,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132170": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899725690484047,
+     "maximum": 0.04899970814585686,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132172": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048997681587934494,
+     "maximum": 0.048999566584825516,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132174": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899820685386658,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132176": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899704083800316,
+     "maximum": 0.04899901524186134,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132178": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048998478800058365,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132180": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132182": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132184": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899978265166283,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132186": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899978265166283,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132188": {
+     "owner": 21588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899978265166283,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132190": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199876427650452,
+     "maximum": 0.05199960246682167,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132203": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999371498823166,
+     "maximum": 0.05200054496526718,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132216": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699881374835968,
+     "maximum": 0.0469999723136425,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132218": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699829965829849,
+     "maximum": 0.04699980467557907,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132220": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699769243597984,
+     "maximum": 0.04699820280075073,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132222": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699872434139252,
+     "maximum": 0.0470007099211216,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132224": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.046999964863061905,
+     "maximum": 0.04700131714344025,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132226": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699975997209549,
+     "maximum": 0.04700029268860817,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132228": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199876427650452,
+     "maximum": 0.05199938267469406,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132241": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199915170669556,
+     "maximum": 0.05200032517313957,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132254": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199691280722618,
+     "maximum": 0.05200089514255524,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132267": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998160779476166,
+     "maximum": 0.052000999450683594,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132280": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998939365148544,
+     "maximum": 0.05200010538101196,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132293": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199876427650452,
+     "maximum": 0.05199914798140526,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132306": {
+     "owner": 36964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.053998831659555435,
+     "maximum": 0.053999897092580795,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132308": {
+     "owner": 36964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399838462471962,
+     "maximum": 0.05399986356496811,
+     "samples": 62,
+     "front": 12,
+     "side": 32
+    },
+    "132310": {
+     "owner": 36964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399882048368454,
+     "maximum": 0.053999438881874084,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132312": {
+     "owner": 36964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000213742256165,
+     "maximum": 0.05400058999657631,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132314": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199876427650452,
+     "maximum": 0.05199917033314705,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132327": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199892446398735,
+     "maximum": 0.05200010538101196,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132340": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699881374835968,
+     "maximum": 0.04699987918138504,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132342": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699829965829849,
+     "maximum": 0.04699980467557907,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132344": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.046998023986816406,
+     "maximum": 0.04699855297803879,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132346": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699869081377983,
+     "maximum": 0.04700031876564026,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132348": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699994996190071,
+     "maximum": 0.04700128734111786,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132350": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0469992458820343,
+     "maximum": 0.04700012505054474,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132352": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998868584632874,
+     "maximum": 0.05199938267469406,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132365": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999155431985855,
+     "maximum": 0.05200032517313957,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132378": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199754983186722,
+     "maximum": 0.05200037732720375,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132391": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199861153960228,
+     "maximum": 0.052000559866428375,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132404": {
+     "owner": 21588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999080926179886,
+     "maximum": 0.05199960246682167,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132417": {
+     "owner": 21588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999375224113464,
+     "maximum": 0.05200054496526718,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132430": {
+     "owner": 21588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05400167405605316,
+     "maximum": 0.05400276184082031,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132443": {
+     "owner": 21588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008544921875,
+     "maximum": 0.054001450538635254,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132456": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899990186095238,
+     "maximum": 0.049001216888427734,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132458": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0489996038377285,
+     "maximum": 0.049000535160303116,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132460": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900039732456207,
+     "maximum": 0.04900210723280907,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132462": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900107905268669,
+     "maximum": 0.04900243505835533,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132464": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132477": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399924889206886,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132490": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999905586242676,
+     "maximum": 0.04900122433900833,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132492": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999615013599396,
+     "maximum": 0.04900054261088371,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132494": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900020733475685,
+     "maximum": 0.04900206997990608,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132496": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900132864713669,
+     "maximum": 0.049002692103385925,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132498": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132511": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.053999245166778564,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132524": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999905586242676,
+     "maximum": 0.04900122433900833,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132526": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899924620985985,
+     "maximum": 0.04900053143501282,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132528": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899996146559715,
+     "maximum": 0.049001600593328476,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132530": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900063946843147,
+     "maximum": 0.04900199919939041,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132532": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132545": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.053999245166778564,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132558": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048998795449733734,
+     "maximum": 0.04899987205862999,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132560": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899993911385536,
+     "maximum": 0.049001242965459824,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132562": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900000989437103,
+     "maximum": 0.04900136962532997,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132564": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132577": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399924889206886,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132590": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0489996038377285,
+     "maximum": 0.049001194536685944,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132592": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899938404560089,
+     "maximum": 0.04900053143501282,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132594": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900020733475685,
+     "maximum": 0.049001600593328476,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132596": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.049000609666109085,
+     "maximum": 0.04900186136364937,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132598": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132611": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.053999245166778564,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132624": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132637": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399924889206886,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132650": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.049000032246112823,
+     "maximum": 0.0490013062953949,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132652": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.049000147730112076,
+     "maximum": 0.04900123551487923,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132654": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900020733475685,
+     "maximum": 0.049001600593328476,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132656": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900089278817177,
+     "maximum": 0.049001920968294144,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132658": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0490000918507576,
+     "maximum": 0.049001459032297134,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132660": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0489996038377285,
+     "maximum": 0.04900113120675087,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132662": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900020733475685,
+     "maximum": 0.04900159686803818,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132664": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04900088533759117,
+     "maximum": 0.049001920968294144,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132666": {
+     "owner": 0,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000373929739,
+     "maximum": 0.05400259420275688,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132679": {
+     "owner": 0,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399924889206886,
+     "maximum": 0.0540013462305069,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132692": {
+     "owner": 43588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008544921875,
+     "maximum": 0.054001446813344955,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132705": {
+     "owner": 43588,
+     "direction": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05400167033076286,
+     "maximum": 0.05400276184082031,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132718": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999080926179886,
+     "maximum": 0.05199960619211197,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132731": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999371498823166,
+     "maximum": 0.05200054496526718,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132744": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699881374835968,
+     "maximum": 0.0469999723136425,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132746": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699829965829849,
+     "maximum": 0.04699980467557907,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132748": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699769243597984,
+     "maximum": 0.04699820280075073,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132750": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699869081377983,
+     "maximum": 0.04700032249093056,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132752": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699994996190071,
+     "maximum": 0.04700131714344025,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132754": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699975997209549,
+     "maximum": 0.04700029268860817,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132756": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998868584632874,
+     "maximum": 0.05199938639998436,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132769": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999159157276154,
+     "maximum": 0.05200032517313957,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132782": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199717357754707,
+     "maximum": 0.05200089514255524,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132795": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998160779476166,
+     "maximum": 0.052000999450683594,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132808": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199876427650452,
+     "maximum": 0.05199914798140526,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132821": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998939365148544,
+     "maximum": 0.05200010538101196,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132834": {
+     "owner": 58964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.053998831659555435,
+     "maximum": 0.053999897092580795,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132836": {
+     "owner": 58964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399838462471962,
+     "maximum": 0.05399986356496811,
+     "samples": 62,
+     "front": 12,
+     "side": 32
+    },
+    "132838": {
+     "owner": 58964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05399882048368454,
+     "maximum": 0.053999438881874084,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132840": {
+     "owner": 58964,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.054000213742256165,
+     "maximum": 0.05400058999657631,
+     "samples": 62,
+     "front": 4,
+     "side": 16
+    },
+    "132842": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199892073869705,
+     "maximum": 0.05200007185339928,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132855": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998768001794815,
+     "maximum": 0.05199917033314705,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132868": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699881747364998,
+     "maximum": 0.04700011387467384,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132870": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699830338358879,
+     "maximum": 0.046999845653772354,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132872": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699802026152611,
+     "maximum": 0.04699855297803879,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132874": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699869081377983,
+     "maximum": 0.04700031876564026,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132876": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04699994996190071,
+     "maximum": 0.047001056373119354,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132878": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0469992458820343,
+     "maximum": 0.04700012505054474,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132880": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051998868584632874,
+     "maximum": 0.05199938267469406,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132893": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999159157276154,
+     "maximum": 0.05200007185339928,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132906": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199781060218811,
+     "maximum": 0.05200038105249405,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132919": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199861153960228,
+     "maximum": 0.05200055614113808,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132932": {
+     "owner": 43588,
+     "direction": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "reverse": false,
+     "minimum": 0.051999080926179886,
+     "maximum": 0.05199960246682167,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132945": {
+     "owner": 43588,
+     "direction": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.05199937894940376,
+     "maximum": 0.052000220865011215,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "132958": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132960": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899978265166283,
+     "maximum": 0.048999786376953125,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132962": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132964": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132966": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899820312857628,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132968": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899711534380913,
+     "maximum": 0.04899901896715164,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132970": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048998478800058365,
+     "maximum": 0.04899978265166283,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132972": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899978265166283,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132974": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048997193574905396,
+     "maximum": 0.04899907857179642,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132976": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899699240922928,
+     "maximum": 0.04899970442056656,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132978": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899725690484047,
+     "maximum": 0.048999764025211334,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132980": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048997677862644196,
+     "maximum": 0.048999570310115814,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132982": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.048999786376953125,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132984": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899841174483299,
+     "maximum": 0.04899979010224342,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132986": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899675026535988,
+     "maximum": 0.048998814076185226,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132988": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.04899842292070389,
+     "maximum": 0.04899978265166283,
+     "samples": 62,
+     "front": 2,
+     "side": 8
+    },
+    "132990": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008544921875,
+     "maximum": 0.0540008582174778,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    },
+    "133003": {
+     "owner": 43588,
+     "direction": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "reverse": false,
+     "minimum": 0.0540008544921875,
+     "maximum": 0.0540008544921875,
+     "samples": 403,
+     "front": 13,
+     "side": 30
+    }
+   },
+   "trim": {
+    "174": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.0776248191577906,
+     "retained": 3.4280883817828,
+     "confirmed": 552,
+     "faces": 4
+    },
+    "176": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.1215746862144442,
+     "retained": 3.3841385147261462,
+     "confirmed": 20424,
+     "faces": 12
+    },
+    "178": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.0776248191577906,
+     "retained": 3.4280883817828,
+     "confirmed": 552,
+     "faces": 4
+    },
+    "180": {
+     "area": 5.505717244521293,
+     "removed_m2": 2.0776263450352417,
+     "retained": 3.428090899486051,
+     "confirmed": 552,
+     "faces": 4
+    },
+    "428": {
+     "area": 12.58562474288874,
+     "removed_m2": 10.50000086625414,
+     "retained": 2.0856238766345996,
+     "confirmed": 552,
+     "faces": 2
+    },
+    "702": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.0776248191577906,
+     "retained": 3.4280883817828,
+     "confirmed": 552,
+     "faces": 4
+    },
+    "704": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.1215746862144442,
+     "retained": 3.3841385147261462,
+     "confirmed": 20424,
+     "faces": 12
+    },
+    "706": {
+     "area": 5.5057132009405905,
+     "removed_m2": 2.0776248191577906,
+     "retained": 3.4280883817828,
+     "confirmed": 552,
+     "faces": 4
+    },
+    "708": {
+     "area": 5.505717244521293,
+     "removed_m2": 2.0776263450352417,
+     "retained": 3.428090899486051,
+     "confirmed": 552,
+     "faces": 4
+    }
+   }
+  },
+  "braces": {
+   "outer": [
+    {
+     "group": 1170,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 1254,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 2328,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 2412,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 3486,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 3570,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 4650,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 5724,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 5808,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 6882,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 6966,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 8040,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 8124,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 8526,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8598,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8604,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8706,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8778,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8784,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8790,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8862,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8868,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 8970,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9042,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9048,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9054,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9126,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9132,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9234,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9306,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9312,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9318,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405861150497,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9390,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9396,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9498,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767412107324397,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9570,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9576,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9582,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767409761479011,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9654,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.885723466725759,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9660,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.885723466725759,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9762,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767412107324397,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9834,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9840,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9846,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876740585393712,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9918,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 9924,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10026,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10098,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10104,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10110,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10182,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10188,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10290,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10362,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10368,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10374,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10446,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10452,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10554,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10626,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10632,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10638,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10710,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 10716,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      8482
+     ]
+    },
+    {
+     "group": 11862,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383396712059928,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 11946,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 13020,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938339671205993,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 13104,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 14178,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383396712059932,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 14262,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 15420,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 16494,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383396712059932,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 16578,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432105,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 17652,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938339671205993,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 17736,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432108,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 18810,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383396712059928,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 18894,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383395475432106,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      0
+     ]
+    },
+    {
+     "group": 19296,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19368,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19374,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19476,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19548,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19554,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19560,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19632,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19638,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19740,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19812,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19818,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19824,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19896,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 19902,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20004,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20076,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20082,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20088,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876740585393712,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20160,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20166,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20268,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767412107324397,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20340,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20346,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20352,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767409768659993,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20424,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.885723466725759,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20430,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.885723466725759,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20532,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767412107324397,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20604,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20610,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20616,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876740585393712,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20688,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20694,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20796,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20868,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20874,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20880,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20952,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 20958,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21060,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21132,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21138,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21144,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767405851318919,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21216,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21222,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21324,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21396,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21402,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21408,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.876743088083213,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21480,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21486,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      19252
+     ]
+    },
+    {
+     "group": 21762,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346497,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 21840,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191986,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 22056,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378300081,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 23058,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219841883743696,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ],
+     "terminal_only": [
+      23058,
+      23874
+     ]
+    },
+    {
+     "group": 24138,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 24216,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346498,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 24294,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191984,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 24510,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378300081,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 25512,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850391464179,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ],
+     "terminal_only": [
+      25512,
+      26328
+     ]
+    },
+    {
+     "group": 26592,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 26924,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27026,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487324,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27098,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27104,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27110,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487326,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27182,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27188,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27362,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27368,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27374,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27446,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27452,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27554,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27626,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27632,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27710,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      26814
+     ]
+    },
+    {
+     "group": 27905,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346497,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 27983,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191986,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 28199,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378315008,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 29201,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219841883743696,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ],
+     "terminal_only": [
+      29201,
+      30017
+     ]
+    },
+    {
+     "group": 30281,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 30359,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346498,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 30437,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191984,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 30653,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378315008,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 31655,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850391464179,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ],
+     "terminal_only": [
+      31655,
+      32471
+     ]
+    },
+    {
+     "group": 32735,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 33067,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33169,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487326,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33241,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33247,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33253,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487324,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33325,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33331,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33505,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33511,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33517,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33589,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33595,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33697,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33769,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33775,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 33853,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      32957
+     ]
+    },
+    {
+     "group": 34024,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.21,
+     "retained_cosine": 0.8986227284008843,
+     "hit_count": 4,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 34030,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.34,
+     "retained_cosine": 0.8628219932384227,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588,
+      32957,
+      34006
+     ]
+    },
+    {
+     "group": 34120,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34222,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109031,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34294,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34300,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34306,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959172,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34378,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34384,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34486,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061667,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34558,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34564,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34642,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857234667257631,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34648,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857234667257631,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34750,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061667,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34822,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34828,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34834,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959172,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34906,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 34912,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 35014,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109031,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 35086,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 35092,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 35170,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      34006
+     ]
+    },
+    {
+     "group": 37326,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 37404,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 37470,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129877,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 37548,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 37758,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.125,
+     "retained_cosine": 0.9206855840434027,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38442,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38520,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129879,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38586,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38664,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38730,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546813,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38808,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38874,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129879,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 38952,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383379960954868,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 39018,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 39096,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129878,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 39162,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129877,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 39240,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 39450,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.125,
+     "retained_cosine": 0.9206855840434024,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 41394,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745308442812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588
+     ]
+    },
+    {
+     "group": 41370,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745308442812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588,
+      40098
+     ]
+    },
+    {
+     "group": 41376,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745508199794,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588,
+      40098
+     ]
+    },
+    {
+     "group": 41382,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745418679731,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588,
+      40098
+     ]
+    },
+    {
+     "group": 41388,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745508199793,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      21588,
+      40098
+     ]
+    },
+    {
+     "group": 40212,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40314,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109068,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40386,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40392,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40398,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959211,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40470,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40476,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40578,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461988197662,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40650,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40656,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40734,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857137582626737,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40740,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857137582626737,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40842,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061707,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40914,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40920,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40926,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959211,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 40998,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41004,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41106,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109068,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41178,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41184,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41262,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      40098
+     ]
+    },
+    {
+     "group": 41625,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      40128,
+      40224,
+      41400
+     ]
+    },
+    {
+     "group": 41722,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      26840,
+      26936,
+      41400
+     ]
+    },
+    {
+     "group": 41978,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.2209,
+     "retained_cosine": 0.8194786963717129,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      34036,
+      34132,
+      41947
+     ]
+    },
+    {
+     "group": 42172,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      41947
+     ]
+    },
+    {
+     "group": 42269,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      26840,
+      27728,
+      41947
+     ]
+    },
+    {
+     "group": 42622,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      32983,
+      33079,
+      42494
+     ]
+    },
+    {
+     "group": 42719,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      40128,
+      41280,
+      42494
+     ]
+    },
+    {
+     "group": 43072,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.2209,
+     "retained_cosine": 0.8194786963717129,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      34036,
+      35188,
+      43041
+     ]
+    },
+    {
+     "group": 43169,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0745,
+     "retained_cosine": 0.9153608646565703,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      32983,
+      33871,
+      43041
+     ]
+    },
+    {
+     "group": 43266,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43041
+     ]
+    },
+    {
+     "group": 43762,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346498,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 43840,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191984,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 44056,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378300081,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 45058,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850391464179,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ],
+     "terminal_only": [
+      45058,
+      45874
+     ]
+    },
+    {
+     "group": 46138,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 46216,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346497,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 46294,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191986,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 46510,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378300081,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 47512,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219841850867623,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ],
+     "terminal_only": [
+      47512,
+      48328
+     ]
+    },
+    {
+     "group": 48592,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 48924,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49026,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49098,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49104,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49110,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49182,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49188,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49362,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49368,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49374,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487326,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49446,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49452,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49554,
+     "triangles": 112,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487324,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49626,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49632,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49710,
+     "triangles": 12,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      48814
+     ]
+    },
+    {
+     "group": 49905,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346498,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 49983,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191984,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 50199,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378315008,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 51201,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850391464179,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ],
+     "terminal_only": [
+      51201,
+      52017
+     ]
+    },
+    {
+     "group": 52281,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 52359,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393524752346497,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 52437,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393525557191986,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 52653,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219850378315008,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 53655,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.123,
+     "retained_cosine": 0.9219841850867623,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ],
+     "terminal_only": [
+      53655,
+      54471
+     ]
+    },
+    {
+     "group": 54735,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.138,
+     "retained_cosine": 0.9393523947505431,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 55067,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55169,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55241,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55247,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55253,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487176,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55325,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55331,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55505,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55511,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55517,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487324,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55589,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55595,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55697,
+     "triangles": 112,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767499536487324,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55769,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55775,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 55853,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857275214841169,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      54957
+     ]
+    },
+    {
+     "group": 56024,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.21,
+     "retained_cosine": 0.8986227284008843,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 56030,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.34,
+     "retained_cosine": 0.8628219932384227,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588,
+      56006
+     ]
+    },
+    {
+     "group": 56120,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56222,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109031,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56294,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56300,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56306,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959172,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56378,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56384,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56486,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061668,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56558,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56564,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56642,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857234667257631,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56648,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857234667257631,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56750,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061668,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56822,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56828,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333554,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56834,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959172,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56906,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 56912,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 57014,
+     "triangles": 112,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109032,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 57086,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857237052333392,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 57092,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 57170,
+     "triangles": 12,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857224332039142,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      56006
+     ]
+    },
+    {
+     "group": 59326,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 59404,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 59470,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129877,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 59548,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 59758,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.125,
+     "retained_cosine": 0.9206855840434028,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60442,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60520,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129879,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60586,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60664,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60730,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546813,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60808,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129876,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60874,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129879,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 60952,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383379960954868,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 61018,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383387380546812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 61096,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129878,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 61162,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.9383386556129877,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 61240,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.14,
+     "retained_cosine": 0.938337996095487,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 61450,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.125,
+     "retained_cosine": 0.9206855840434025,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 63394,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745308442812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588
+     ]
+    },
+    {
+     "group": 63370,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745308442812,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588,
+      62098
+     ]
+    },
+    {
+     "group": 63376,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745508199793,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588,
+      62098
+     ]
+    },
+    {
+     "group": 63382,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745418679731,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588,
+      62098
+     ]
+    },
+    {
+     "group": 63388,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.12,
+     "retained_cosine": 0.9777745508199794,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      43588,
+      62098
+     ]
+    },
+    {
+     "group": 62212,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62314,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109068,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62386,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62392,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62398,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959211,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62470,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62476,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62578,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461991061707,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62650,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62656,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62734,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857137582626737,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62740,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857137582626737,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62842,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767461988197662,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62914,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62920,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756706,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62926,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474506959211,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 62998,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63004,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63106,
+     "triangles": 112,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.085,
+     "retained_cosine": 0.8767474504109068,
+     "hit_count": 48,
+     "samples": 48,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63178,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857139967756541,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63184,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63262,
+     "triangles": 12,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.0825,
+     "retained_cosine": 0.8857127247174076,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      62098
+     ]
+    },
+    {
+     "group": 63431,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      63400
+     ]
+    },
+    {
+     "group": 63625,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.2209,
+     "retained_cosine": 0.8194786963717129,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      56036,
+      56132,
+      63400
+     ]
+    },
+    {
+     "group": 63722,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      48840,
+      48936,
+      63400
+     ]
+    },
+    {
+     "group": 63883,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      62128,
+      62224,
+      63852
+     ]
+    },
+    {
+     "group": 64174,
+     "triangles": 132,
+     "toward": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      48840,
+      49728,
+      63852
+     ]
+    },
+    {
+     "group": 64335,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      64304
+     ]
+    },
+    {
+     "group": 64432,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.0745,
+     "retained_cosine": 0.9153608646565703,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      54983,
+      55079,
+      64304
+     ]
+    },
+    {
+     "group": 64529,
+     "triangles": 132,
+     "toward": [
+      -1.0,
+      -0.0,
+      -0.0
+     ],
+     "distance": 0.2209,
+     "retained_cosine": 0.8194786963717129,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      56036,
+      57188,
+      64304
+     ]
+    },
+    {
+     "group": 64787,
+     "triangles": 132,
+     "toward": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194750349977198,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      62128,
+      63280,
+      64756
+     ]
+    },
+    {
+     "group": 64884,
+     "triangles": 132,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.22091,
+     "retained_cosine": 0.8194674843196657,
+     "hit_count": 60,
+     "samples": 60,
+     "contact_ids": [
+      54983,
+      55871,
+      64756
+     ]
+    },
+    {
+     "group": 65479,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.17,
+     "retained_cosine": 0.8626469777355493,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      65208,
+      65491
+     ]
+    },
+    {
+     "group": 65774,
+     "triangles": 12,
+     "toward": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "distance": 0.17,
+     "retained_cosine": 0.8626469777355493,
+     "hit_count": 5,
+     "samples": 5,
+     "contact_ids": [
+      65503,
+      65786
+     ]
+    }
+   ],
+   "feet": [
+    {
+     "g": 23058,
+     "count": 9,
+     "cosine": 0.9216949186001668
+    },
+    {
+     "g": 23874,
+     "count": 8,
+     "cosine": 0.9216943756328224
+    },
+    {
+     "g": 25512,
+     "count": 9,
+     "cosine": 0.9216950402657809
+    },
+    {
+     "g": 26328,
+     "count": 8,
+     "cosine": 0.9216940300985665
+    },
+    {
+     "g": 29201,
+     "count": 9,
+     "cosine": 0.9216931248998289
+    },
+    {
+     "g": 30017,
+     "count": 8,
+     "cosine": 0.9216941399425161
+    },
+    {
+     "g": 31655,
+     "count": 9,
+     "cosine": 0.9216934752987086
+    },
+    {
+     "g": 32471,
+     "count": 8,
+     "cosine": 0.9216937846812718
+    },
+    {
+     "g": 45058,
+     "count": 9,
+     "cosine": 0.9216946898690732
+    },
+    {
+     "g": 45874,
+     "count": 8,
+     "cosine": 0.9216943804995075
+    },
+    {
+     "g": 47512,
+     "count": 9,
+     "cosine": 0.9216950353991544
+    },
+    {
+     "g": 48328,
+     "count": 8,
+     "cosine": 0.9216940300985665
+    },
+    {
+     "g": 51201,
+     "count": 9,
+     "cosine": 0.9216931248998289
+    },
+    {
+     "g": 52017,
+     "count": 8,
+     "cosine": 0.9216941350759182
+    },
+    {
+     "g": 53655,
+     "count": 9,
+     "cosine": 0.9216934801653653
+    },
+    {
+     "g": 54471,
+     "count": 8,
+     "cosine": 0.9216940134110201
+    }
+   ],
+   "additional": [
+    {
+     "assembly": 23148,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02700207196176052,
+     "cosine": 0.9716421291027731
+    },
+    {
+     "assembly": 23556,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001009434461594,
+     "cosine": 0.9791939249285263
+    },
+    {
+     "assembly": 23964,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.027002068236470222,
+     "cosine": 0.9716421348523133
+    },
+    {
+     "assembly": 25602,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878253042698,
+     "cosine": 0.9716503051565178
+    },
+    {
+     "assembly": 26010,
+     "minimum_m": 0.022001005709171295,
+     "maximum_m": 0.022001007571816444,
+     "cosine": 0.9791944258801492
+    },
+    {
+     "assembly": 26418,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878066778183,
+     "cosine": 0.9716479536109347
+    },
+    {
+     "assembly": 29291,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.027002068236470222,
+     "cosine": 0.9716421348523133
+    },
+    {
+     "assembly": 29699,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001009434461594,
+     "cosine": 0.9791939249285263
+    },
+    {
+     "assembly": 30107,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02700207196176052,
+     "cosine": 0.9716421291027731
+    },
+    {
+     "assembly": 31745,
+     "minimum_m": 0.022001005709171295,
+     "maximum_m": 0.026998786255717278,
+     "cosine": 0.9716479449871015
+    },
+    {
+     "assembly": 32153,
+     "minimum_m": 0.022001005709171295,
+     "maximum_m": 0.022001007571816444,
+     "cosine": 0.9791944258801492
+    },
+    {
+     "assembly": 32561,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878253042698,
+     "cosine": 0.9716479507363237
+    },
+    {
+     "assembly": 41431,
+     "minimum_m": 0.09249887615442276,
+     "maximum_m": 0.2209060937166214,
+     "cosine": 0.8194640876415522
+    },
+    {
+     "assembly": 41528,
+     "minimum_m": 0.0925009623169899,
+     "maximum_m": 0.22090713679790497,
+     "cosine": 0.8194657912031521
+    },
+    {
+     "assembly": 42075,
+     "minimum_m": 0.0925009623169899,
+     "maximum_m": 0.2209063619375229,
+     "cosine": 0.8194761397861184
+    },
+    {
+     "assembly": 42525,
+     "minimum_m": 0.09249887615442276,
+     "maximum_m": 0.2209060937166214,
+     "cosine": 0.8194640876415522
+    },
+    {
+     "assembly": 42816,
+     "minimum_m": 0.09250042587518692,
+     "maximum_m": 0.2209087759256363,
+     "cosine": 0.8194648046159385
+    },
+    {
+     "assembly": 43363,
+     "minimum_m": 0.09250042587518692,
+     "maximum_m": 0.22090797126293182,
+     "cosine": 0.8194755502686857
+    },
+    {
+     "assembly": 45148,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878253042698,
+     "cosine": 0.9716479507363237
+    },
+    {
+     "assembly": 45556,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001009434461594,
+     "cosine": 0.9791944231459737
+    },
+    {
+     "assembly": 45964,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878066778183,
+     "cosine": 0.9716479536109347
+    },
+    {
+     "assembly": 47602,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02700207009911537,
+     "cosine": 0.9716421319775431
+    },
+    {
+     "assembly": 48010,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001007571816444,
+     "cosine": 0.9791939249285263
+    },
+    {
+     "assembly": 48418,
+     "minimum_m": 0.022001009434461594,
+     "maximum_m": 0.027002068236470222,
+     "cosine": 0.9716421348523133
+    },
+    {
+     "assembly": 51291,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02699878066778183,
+     "cosine": 0.9716479536109347
+    },
+    {
+     "assembly": 51699,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001009434461594,
+     "cosine": 0.9791944231459737
+    },
+    {
+     "assembly": 52107,
+     "minimum_m": 0.022001009434461594,
+     "maximum_m": 0.02699878439307213,
+     "cosine": 0.971650302282091
+    },
+    {
+     "assembly": 53745,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.02700207009911537,
+     "cosine": 0.9716421319775431
+    },
+    {
+     "assembly": 54153,
+     "minimum_m": 0.022001007571816444,
+     "maximum_m": 0.022001007571816444,
+     "cosine": 0.9791939249285263
+    },
+    {
+     "assembly": 54561,
+     "minimum_m": 0.022001009434461594,
+     "maximum_m": 0.02700207196176052,
+     "cosine": 0.9716421291027731
+    },
+    {
+     "assembly": 63528,
+     "minimum_m": 0.0925009548664093,
+     "maximum_m": 0.2209063619375229,
+     "cosine": 0.8194761397861184
+    },
+    {
+     "assembly": 63980,
+     "minimum_m": 0.0925009548664093,
+     "maximum_m": 0.22090715169906616,
+     "cosine": 0.8194657855389396
+    },
+    {
+     "assembly": 64077,
+     "minimum_m": 0.09249887615442276,
+     "maximum_m": 0.2209060937166214,
+     "cosine": 0.8194640876415522
+    },
+    {
+     "assembly": 64626,
+     "minimum_m": 0.09250043332576752,
+     "maximum_m": 0.22090797126293182,
+     "cosine": 0.8194755502686857
+    },
+    {
+     "assembly": 64981,
+     "minimum_m": 0.09249889850616455,
+     "maximum_m": 0.2209060937166214,
+     "cosine": 0.8194640876415522
+    },
+    {
+     "assembly": 65078,
+     "minimum_m": 0.09250043332576752,
+     "maximum_m": 0.2209087610244751,
+     "cosine": 0.8194648101750907
+    }
+   ]
+  }
+ }
+}

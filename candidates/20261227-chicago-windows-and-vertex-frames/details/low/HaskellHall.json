@@ -1,0 +1,194 @@
+{
+ "asset": "Chicago/HaskellHall",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 58080,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 40.2063,
+   "after_m": 40.2063,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.135,
+   "before_m": 40.2063,
+   "after_m": 40.2063,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.35,
+   "before_m": 40.1363,
+   "after_m": 40.1363,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 1.25,
+   "before_m": 40.1975,
+   "after_m": 40.1975,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 2.5,
+   "before_m": 40.2413,
+   "after_m": 40.2325,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.8313,
+   "changed_m": 0.0088,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 0.07,
+    "from_xy": [
+     5.2358,
+     -21.4608
+    ],
+    "to_xy": null
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 40.2063,
+   "after_m": 39.8825,
+   "lost_m": 0.3325,
+   "gained_m": 0.0088,
+   "receded_over_1m": 2.625,
+   "advanced_over_1m": 0.0088,
+   "over_25cm_m": 12.9325,
+   "changed_m": 2.975,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 4.69,
+    "from_xy": [
+     11.745,
+     -0.1358
+    ],
+    "to_xy": [
+     9.985,
+     0.5933
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 40.2063,
+   "after_m": 39.8825,
+   "lost_m": 0.3325,
+   "gained_m": 0.0088,
+   "receded_over_1m": 2.6731,
+   "advanced_over_1m": 0.0088,
+   "over_25cm_m": 12.9806,
+   "changed_m": 3.0231,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 4.69,
+    "from_xy": [
+     11.745,
+     -0.1358
+    ],
+    "to_xy": [
+     9.985,
+     0.5933
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 40.1363,
+   "after_m": 39.8825,
+   "lost_m": 0.2625,
+   "gained_m": 0.0088,
+   "receded_over_1m": 2.4238,
+   "advanced_over_1m": 0.0175,
+   "over_25cm_m": 15.1594,
+   "changed_m": 2.7125,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 3.78,
+    "from_xy": [
+     11.065,
+     -0.0056
+    ],
+    "to_xy": [
+     9.985,
+     0.4417
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 40.1975,
+   "after_m": 39.8825,
+   "lost_m": 0.3238,
+   "gained_m": 0.0088,
+   "receded_over_1m": 2.66,
+   "advanced_over_1m": 0.6563,
+   "over_25cm_m": 26.3681,
+   "changed_m": 3.6488,
+   "worst_view_example": {
+    "az_deg": 202.5,
+    "run_m": 1.54,
+    "from_xy": [
+     -11.745,
+     12.9135
+    ],
+    "to_xy": [
+     -11.215,
+     11.634
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 40.2325,
+   "after_m": 39.8825,
+   "lost_m": 0.3588,
+   "gained_m": 0.0088,
+   "receded_over_1m": 1.3213,
+   "advanced_over_1m": 0.6563,
+   "over_25cm_m": 17.5438,
+   "changed_m": 2.345,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 1.12,
+    "from_xy": [
+     8.835,
+     -2.643
+    ],
+    "to_xy": [
+     9.985,
+     -3.1193
+    ]
+   }
+  }
+ ]
+}

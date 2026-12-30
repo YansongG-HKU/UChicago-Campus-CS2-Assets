@@ -1,0 +1,219 @@
+{
+ "asset": "Chicago/BlaineHall",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 105760,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 74.34,
+   "after_m": 74.34,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.135,
+   "before_m": 74.3881,
+   "after_m": 74.3881,
+   "lost_m": 0.0,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 0.0,
+   "worst_view_example": null
+  },
+  {
+   "z": 0.35,
+   "before_m": 74.4188,
+   "after_m": 74.3925,
+   "lost_m": 0.0263,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0656,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.1881,
+   "changed_m": 0.0919,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 0.14,
+    "from_xy": [
+     -29.6508,
+     -18.9108
+    ],
+    "to_xy": [
+     -29.6508,
+     -16.625
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 74.3488,
+   "after_m": 74.2525,
+   "lost_m": 0.0963,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.4856,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 3.115,
+   "changed_m": 0.5819,
+   "worst_view_example": {
+    "az_deg": 292.5,
+    "run_m": 0.14,
+    "from_xy": [
+     -18.7018,
+     -16.7732
+    ],
+    "to_xy": [
+     -17.7768,
+     -16.39
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 74.3488,
+   "after_m": 74.2525,
+   "lost_m": 0.0963,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.4856,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 3.115,
+   "changed_m": 0.5819,
+   "worst_view_example": {
+    "az_deg": 292.5,
+    "run_m": 0.14,
+    "from_xy": [
+     -18.7018,
+     -16.7732
+    ],
+    "to_xy": [
+     -17.7768,
+     -16.39
+    ]
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 74.34,
+   "after_m": 74.2438,
+   "lost_m": 0.0963,
+   "gained_m": 0.0,
+   "receded_over_1m": 4.9088,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 4.9088,
+   "changed_m": 5.005,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 14.98,
+    "from_xy": [
+     0.0292,
+     -22.485
+    ],
+    "to_xy": [
+     0.0292,
+     -18.625
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 74.3881,
+   "after_m": 74.2438,
+   "lost_m": 0.1444,
+   "gained_m": 0.0,
+   "receded_over_1m": 5.0006,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 5.0006,
+   "changed_m": 5.145,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 14.98,
+    "from_xy": [
+     0.0292,
+     -22.485
+    ],
+    "to_xy": [
+     0.0292,
+     -18.625
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 74.3925,
+   "after_m": 74.2438,
+   "lost_m": 0.1488,
+   "gained_m": 0.0,
+   "receded_over_1m": 5.0094,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 5.0094,
+   "changed_m": 5.1581,
+   "worst_view_example": {
+    "az_deg": 0.0,
+    "run_m": 14.98,
+    "from_xy": [
+     0.0292,
+     -21.765
+    ],
+    "to_xy": [
+     0.0292,
+     -18.625
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 74.2525,
+   "after_m": 74.2438,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0788,
+   "advanced_over_1m": 0.0306,
+   "over_25cm_m": 21.0481,
+   "changed_m": 0.1181,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.14,
+    "from_xy": [
+     -7.6275,
+     -19.3664
+    ],
+    "to_xy": [
+     -14.2144,
+     -16.638
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 74.2525,
+   "after_m": 74.2438,
+   "lost_m": 0.0088,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0788,
+   "advanced_over_1m": 0.0306,
+   "over_25cm_m": 21.0481,
+   "changed_m": 0.1181,
+   "worst_view_example": {
+    "az_deg": 67.5,
+    "run_m": 0.14,
+    "from_xy": [
+     -7.6275,
+     -19.3664
+    ],
+    "to_xy": [
+     -14.2144,
+     -16.638
+    ]
+   }
+  }
+ ]
+}

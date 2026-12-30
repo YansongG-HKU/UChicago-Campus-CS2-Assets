@@ -1,0 +1,114 @@
+{
+ "removed": 21,
+ "new": 1146,
+ "bay_rays": 1800,
+ "measured_y": [
+  [
+   36.560000595450404,
+   36.68930455558002
+  ],
+  [
+   36.560000595450404,
+   36.68930455558002
+  ],
+  [
+   36.560000595450404,
+   36.560000595450404
+  ]
+ ],
+ "covered_m2": 16.49517522227096,
+ "far_near": {
+  "samples": 4584,
+  "area_m2": 2509.5293,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 0.0,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 1e-07,
+  "offset_m_p95": 0.062
+ },
+ "old_near": {
+  "samples": 4884,
+  "area_m2": 2530.9071,
+  "no_match_m2": 0.0,
+  "different_uv_m2": 11.397,
+  "small_uv_difference_m2": 0.0,
+  "uv_error_p95": 1e-07,
+  "offset_m_p95": 0.203
+ },
+ "support": {
+  "samples": 4584,
+  "total_m2": 2509.5293,
+  "no_match_m2": 0.0,
+  "deeper_than_20cm_m2": 0.0,
+  "coplanar_within_1mm_m2": 0.0,
+  "behind_by_1cm_m2": 0.0,
+  "near_backing_within_5cm_m2": 2470.1691
+ },
+ "uv": {
+  "zero": 0,
+  "small": 2,
+  "intersections": 0,
+  "max_overlap": 0.0,
+  "min_area": 6.665334950639593e-12
+ },
+ "west_crest_light_x_m": -48.105,
+ "covered_by_west_gable_m2": 0.7225519401454223,
+ "west_rays": 110,
+ "west_inset_m": [
+  [
+   0.15200042724609375,
+   0.15200042724609375
+  ],
+  [
+   0.15200042724609375,
+   0.15200042724609375
+  ],
+  [
+   0.1519966721534729,
+   0.1519966721534729
+  ]
+ ],
+ "upper_portal_adjustment": [
+  {
+   "axis": 1,
+   "old_faces": 38,
+   "new_visible_m2": 12.271937530517317,
+   "bay_extent": [
+    21.4,
+    26.6
+   ],
+   "return_top_m": 15.6
+  },
+  {
+   "axis": 0,
+   "old_faces": 38,
+   "new_visible_m2": 12.895966018689752,
+   "bay_extent": [
+    13.6,
+    18.8
+   ],
+   "return_top_m": 15.6
+  }
+ ],
+ "model": {
+  "before": 1221,
+  "after": 1146,
+  "before_topology": {
+   "open_edges": 1845,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 1782,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "daae3aaef5578af6f1fb87bf2f57cc56c3aedbd17ff9a801542cf579b3cfb415",
+  "after_sha": "a48418707137a64b7113be7c3670dce82f664fed2802eb7119a74f8a9c0c0d14",
+  "delta_bytes": -4176
+ }
+}

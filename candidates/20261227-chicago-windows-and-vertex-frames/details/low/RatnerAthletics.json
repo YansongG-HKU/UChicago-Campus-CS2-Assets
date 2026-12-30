@@ -1,0 +1,235 @@
+{
+ "asset": "Chicago/RatnerAthletics",
+ "scope": "Horizontal opaque first hits. Lengths are mean projected spans per view, excluding all special meshes. No terrain or collision test.",
+ "spacing_m": 0.07,
+ "azimuths": 16,
+ "stations_per_level": 153600,
+ "near_mid": [
+  {
+   "z": 0.025,
+   "before_m": 3.7319,
+   "after_m": 2.6688,
+   "lost_m": 1.0631,
+   "gained_m": 0.0,
+   "receded_over_1m": 0.0,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0,
+   "changed_m": 1.0631,
+   "worst_view_example": {
+    "az_deg": 315.0,
+    "run_m": 0.07,
+    "from_xy": [
+     -16.4819,
+     51.3873
+    ],
+    "to_xy": null
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 108.8981,
+   "after_m": 108.6881,
+   "lost_m": 0.2188,
+   "gained_m": 0.0088,
+   "receded_over_1m": 4.5981,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 4.7425,
+   "changed_m": 4.8256,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 7.77,
+    "from_xy": [
+     32.195,
+     -5.0108
+    ],
+    "to_xy": [
+     30.3867,
+     -5.0108
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 108.8456,
+   "after_m": 108.7669,
+   "lost_m": 0.0788,
+   "gained_m": 0.0,
+   "receded_over_1m": 2.0081,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 4.2744,
+   "changed_m": 2.0869,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 0.56,
+    "from_xy": [
+     31.335,
+     -8.3008
+    ],
+    "to_xy": [
+     29.8891,
+     -8.3008
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 108.7625,
+   "after_m": 108.7494,
+   "lost_m": 0.0219,
+   "gained_m": 0.0088,
+   "receded_over_1m": 1.0675,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 1.3519,
+   "changed_m": 1.0981,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 0.14,
+    "from_xy": [
+     29.1186,
+     -57.4408
+    ],
+    "to_xy": [
+     -23.695,
+     -57.4408
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 108.7406,
+   "after_m": 108.7494,
+   "lost_m": 0.0,
+   "gained_m": 0.0088,
+   "receded_over_1m": 0.0088,
+   "advanced_over_1m": 0.0,
+   "over_25cm_m": 0.0219,
+   "changed_m": 0.0175,
+   "worst_view_example": {
+    "az_deg": 270.0,
+    "run_m": 0.07,
+    "from_xy": [
+     -17.7067,
+     58.0708
+    ],
+    "to_xy": [
+     29.0691,
+     58.0708
+    ]
+   }
+  }
+ ],
+ "mid_far": [
+  {
+   "z": 0.025,
+   "before_m": 2.6688,
+   "after_m": 1.2206,
+   "lost_m": 2.4938,
+   "gained_m": 1.0456,
+   "receded_over_1m": 0.0831,
+   "advanced_over_1m": 0.0919,
+   "over_25cm_m": 0.175,
+   "changed_m": 3.7144,
+   "worst_view_example": {
+    "az_deg": 292.5,
+    "run_m": 0.35,
+    "from_xy": null,
+    "to_xy": [
+     -15.6702,
+     49.9244
+    ]
+   }
+  },
+  {
+   "z": 0.135,
+   "before_m": 108.6881,
+   "after_m": 108.8019,
+   "lost_m": 0.0088,
+   "gained_m": 0.1225,
+   "receded_over_1m": 0.0088,
+   "advanced_over_1m": 32.0644,
+   "over_25cm_m": 33.1275,
+   "changed_m": 32.2044,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 55.23,
+    "from_xy": [
+     -18.195,
+     30.4092
+    ],
+    "to_xy": [
+     28.8165,
+     30.4092
+    ]
+   }
+  },
+  {
+   "z": 0.35,
+   "before_m": 108.7669,
+   "after_m": 108.8019,
+   "lost_m": 0.0875,
+   "gained_m": 0.1225,
+   "receded_over_1m": 0.3675,
+   "advanced_over_1m": 28.8925,
+   "over_25cm_m": 31.9156,
+   "changed_m": 29.47,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 8.19,
+    "from_xy": [
+     -23.695,
+     -53.8008
+    ],
+    "to_xy": [
+     28.8428,
+     -53.8008
+    ]
+   }
+  },
+  {
+   "z": 1.25,
+   "before_m": 108.7494,
+   "after_m": 108.8194,
+   "lost_m": 0.0525,
+   "gained_m": 0.1225,
+   "receded_over_1m": 0.1225,
+   "advanced_over_1m": 29.0106,
+   "over_25cm_m": 30.59,
+   "changed_m": 29.3081,
+   "worst_view_example": {
+    "az_deg": 90.0,
+    "run_m": 8.19,
+    "from_xy": [
+     -23.695,
+     -53.8008
+    ],
+    "to_xy": [
+     28.9531,
+     -53.8008
+    ]
+   }
+  },
+  {
+   "z": 2.5,
+   "before_m": 108.7494,
+   "after_m": 108.8194,
+   "lost_m": 0.0525,
+   "gained_m": 0.1225,
+   "receded_over_1m": 0.0394,
+   "advanced_over_1m": 2.7169,
+   "over_25cm_m": 4.0731,
+   "changed_m": 2.9313,
+   "worst_view_example": {
+    "az_deg": 247.5,
+    "run_m": 8.33,
+    "from_xy": [
+     -31.195,
+     2.5854
+    ],
+    "to_xy": [
+     -32.195,
+     2.9996
+    ]
+   }
+  }
+ ]
+}

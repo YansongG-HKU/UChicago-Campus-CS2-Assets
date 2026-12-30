@@ -1,0 +1,667 @@
+{
+ "models": {
+  "E": [
+   {
+    "filepath": "Chicago/EckhartHall/EckhartHall.fbx",
+    "sha256": "bb8a336bd38981bf5dafdb6a33f2239e7b13031aae01658add41b0b421dcccd8",
+    "bounds_m": [
+     [
+      -24.85,
+      -21.35,
+      0
+     ],
+     [
+      25.08,
+      20.000011,
+      25.450006
+     ]
+    ],
+    "triangles": 66517,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/EckhartHall/EckhartHall_LOD1.fbx",
+    "sha256": "480b1b7986cd153c3d2d393c11ce384cbaf5b3c0363ebd42e9525109ee1f3a00",
+    "bounds_m": [
+     [
+      -24.85,
+      -21.35,
+      0
+     ],
+     [
+      25.08,
+      20.000011,
+      25.450006
+     ]
+    ],
+    "triangles": 17834,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/EckhartHall/EckhartHall_LOD2.fbx",
+    "sha256": "93c5a91bdbe8cd8ff4e6f36fa35b7bbddb8d13194be9493926e730366da1a0bc",
+    "bounds_m": [
+     [
+      -24.85,
+      -21.35,
+      0
+     ],
+     [
+      24.9,
+      19.75,
+      25.45
+     ]
+    ],
+    "triangles": 499,
+    "units_cm": 1,
+    "version": 7400
+   }
+  ],
+  "R": [
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory.fbx",
+    "sha256": "97a3564db75e632b739a4f9d8726e3ad706b4ea9debf2a9541e12231bccd5ff7",
+    "bounds_m": [
+     [
+      -27.23,
+      -23.784,
+      0
+     ],
+     [
+      27.23,
+      21.784006,
+      28.925011
+     ]
+    ],
+    "triangles": 74208,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory_LOD1.fbx",
+    "sha256": "4d3ac8070f8183c083df9a01089923c1fb5681b7d11afb783a2224cbd7d3fb30",
+    "bounds_m": [
+     [
+      -27.23,
+      -23.784,
+      0
+     ],
+     [
+      27.23,
+      21.784006,
+      28.925011
+     ]
+    ],
+    "triangles": 17762,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory_LOD2.fbx",
+    "sha256": "c00293bda1fc33201b176df6e02ca90ae9a4baaabf61ac5208d204ee9150239f",
+    "bounds_m": [
+     [
+      -27,
+      -23.784,
+      0
+     ],
+     [
+      27,
+      21.554,
+      28.925
+     ]
+    ],
+    "triangles": 500,
+    "units_cm": 1,
+    "version": 7400
+   }
+  ],
+  "W": [
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory_Win.fbx",
+    "sha256": "4969f6ad6aeada1197b66890828bc868e477418e7ad0099459b4b1b5d840fb9e",
+    "bounds_m": [
+     [
+      -26.58,
+      -20.313999,
+      1.199997
+     ],
+     [
+      26.58,
+      21.134003,
+      21.6
+     ]
+    ],
+    "triangles": 248,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory_LOD1_Win.fbx",
+    "sha256": "91890fb44650b3a818c1f182648033b0528ea7bbb21253be4d24a27d7ba77952",
+    "bounds_m": [
+     [
+      -26.58,
+      -20.313999,
+      1.199997
+     ],
+     [
+      26.58,
+      21.134003,
+      21.6
+     ]
+    ],
+    "triangles": 248,
+    "units_cm": 1,
+    "version": 7400
+   },
+   {
+    "filepath": "Chicago/RyersonLaboratory/RyersonLaboratory_LOD2_Win.fbx",
+    "sha256": "c054451d82b0d43eddc9dffa326472b94d4230335f5ddf09efcbbfd977293e55",
+    "bounds_m": [
+     [
+      -27.018,
+      -20.752,
+      1.199997
+     ],
+     [
+      27.018,
+      21.572,
+      21.6
+     ]
+    ],
+    "triangles": 248,
+    "units_cm": 1,
+    "version": 7400
+   }
+  ]
+ },
+ "result": {
+  "applicable": "PARALLEL AXES, BOTH Z-UP, ZERO YAW, FULL END WITHIN EAST WALL ONLY",
+  "status": "UNREGISTERED, DO NOT JOIN",
+  "levels": [
+   {
+    "tier": 0,
+    "surface": "Body",
+    "faceX": 27,
+    "initialEndX": -24.85,
+    "hypotheticalDX": 51.85,
+    "offset": 0.23,
+    "rows": [
+     {
+      "z": 4.726,
+      "dz": -0.15,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        35435,
+        65482
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        10233,
+        11185,
+        12137,
+        47462,
+        48344,
+        49226
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     },
+     {
+      "z": 4.726,
+      "dz": 0,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        35435,
+        65482
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        10233,
+        11185,
+        12137,
+        47462,
+        48344,
+        49226
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     },
+     {
+      "z": 4.726,
+      "dz": 0.15,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        35435,
+        65482
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        10233,
+        11185,
+        12137,
+        47462,
+        48344,
+        49226
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     }
+    ]
+   },
+   {
+    "tier": 1,
+    "surface": "Body",
+    "faceX": 27,
+    "initialEndX": -24.85,
+    "hypotheticalDX": 51.85,
+    "offset": 0.23,
+    "rows": [
+     {
+      "z": 4.726,
+      "dz": -0.15,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        11282,
+        17329
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        2528,
+        2688,
+        2848,
+        11635,
+        11725,
+        11815
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     },
+     {
+      "z": 4.726,
+      "dz": 0,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        11282,
+        17329
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        2528,
+        2688,
+        2848,
+        11635,
+        11725,
+        11815
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     },
+     {
+      "z": 4.726,
+      "dz": 0.15,
+      "cap": {
+       "u": [
+        [
+         -9.549997,
+         -4.949998
+        ]
+       ],
+       "ids": [
+        11282,
+        17329
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.979,
+         -12.488997
+        ],
+        [
+         -10.978997,
+         -6.488997
+        ],
+        [
+         -4.978997,
+         -0.488998
+        ]
+       ],
+       "ids": [
+        2528,
+        2688,
+        2848,
+        11635,
+        11725,
+        11815
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3339989999999995
+       ],
+       "width": 4.5999989999999995,
+       "minimumOverlap": 0.844999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.755
+      }
+     }
+    ]
+   },
+   {
+    "tier": 2,
+    "surface": "Win",
+    "faceX": 27,
+    "initialEndX": -24.85,
+    "hypotheticalDX": 51.85,
+    "offset": 0.018,
+    "rows": [
+     {
+      "z": 4.396,
+      "dz": -0.15,
+      "cap": {
+       "u": [
+        [
+         -9.55,
+         -4.95
+        ]
+       ],
+       "ids": [
+        51,
+        89
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.743999,
+         -12.723999
+        ],
+        [
+         -10.744,
+         -6.723999
+        ],
+        [
+         -4.743999,
+         -0.723999
+        ]
+       ],
+       "ids": [
+        40,
+        41,
+        46,
+        47,
+        52,
+        53
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3340000000000005
+       ],
+       "width": 4.6000000000000005,
+       "minimumOverlap": 0.609999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.990001
+      }
+     },
+     {
+      "z": 4.396,
+      "dz": 0,
+      "cap": {
+       "u": [
+        [
+         -9.55,
+         -4.95
+        ]
+       ],
+       "ids": [
+        51,
+        89
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.743999,
+         -12.723999
+        ],
+        [
+         -10.744,
+         -6.723999
+        ],
+        [
+         -4.743999,
+         -0.723999
+        ]
+       ],
+       "ids": [
+        40,
+        41,
+        46,
+        47,
+        52,
+        53
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3340000000000005
+       ],
+       "width": 4.6000000000000005,
+       "minimumOverlap": 0.609999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.990001
+      }
+     },
+     {
+      "z": 4.396,
+      "dz": 0.15,
+      "cap": {
+       "u": [
+        [
+         -9.55,
+         -4.95
+        ]
+       ],
+       "ids": [
+        51,
+        89
+       ]
+      },
+      "obstruction": {
+       "u": [
+        [
+         -16.743999,
+         -12.723999
+        ],
+        [
+         -10.744,
+         -6.723999
+        ],
+        [
+         -4.743999,
+         -0.723999
+        ]
+       ],
+       "ids": [
+        40,
+        41,
+        46,
+        47,
+        52,
+        53
+       ]
+      },
+      "result": {
+       "limits": [
+        -20.734,
+        -1.3340000000000005
+       ],
+       "width": 4.6000000000000005,
+       "minimumOverlap": 0.609999,
+       "atLeftY": -20.734,
+       "maximumFreeSpan": 3.990001
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

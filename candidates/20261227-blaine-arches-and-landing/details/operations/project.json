@@ -1,0 +1,259 @@
+{
+ "atlas": {
+  "side": 1024,
+  "px_m": 1.6274,
+  "charts": 258,
+  "gutter_px": 5,
+  "occupied_height": 1022,
+  "texels_min": 8,
+  "empty_triangles": 0,
+  "actual": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.34021887183189e-06
+  },
+  "half": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "texels_min_half": 8,
+  "fp16": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.629394531250003e-06
+  },
+  "fp32": {
+   "zero": 0,
+   "small": 0,
+   "intersections": 0,
+   "max_overlap": 0.0,
+   "min_area": 7.34021887183189e-06
+  },
+  "moved": 0,
+  "minimum_texels": 8,
+  "live": 355295
+ },
+ "cut_screen": {
+  "opaque": 168685,
+  "texels": 219336
+ },
+ "cut_tracery": {
+  "opaque": 3204,
+  "texels": 9342
+ },
+ "cut_transom": {
+  "opaque": 2162,
+  "texels": 16352
+ },
+ "cut_band": {
+  "opaque": 1548,
+  "texels": 23308
+ },
+ "cut_backs": {
+  "opaque": 432,
+  "texels": 10388
+ },
+ "nearest": 26961,
+ "projection": {
+  "backs": {
+   "samples": 10388,
+   "fallback": 9296,
+   "m_p50_90_99": [
+    1.132399,
+    1.902895,
+    2.16077
+   ]
+  },
+  "band": {
+   "samples": 23308,
+   "fallback": 13515,
+   "m_p50_90_99": [
+    0.610721,
+    1.444275,
+    1.941356
+   ]
+  },
+  "cone": {
+   "samples": 512,
+   "fallback": 4,
+   "m_p50_90_99": [
+    0.006595,
+    0.008513,
+    0.008529
+   ]
+  },
+  "dormer": {
+   "samples": 2120,
+   "fallback": 64,
+   "m_p50_90_99": [
+    5e-06,
+    0.021319,
+    0.170808
+   ]
+  },
+  "finial": {
+   "samples": 152,
+   "fallback": 16,
+   "m_p50_90_99": [
+    0.053619,
+    0.13362,
+    0.146959
+   ]
+  },
+  "grade": {
+   "samples": 630,
+   "fallback": 0,
+   "m_p50_90_99": [
+    2e-06,
+    3e-06,
+    4e-06
+   ]
+  },
+  "rim": {
+   "samples": 280,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.130225,
+    0.173833,
+    0.17385
+   ]
+  },
+  "roof": {
+   "samples": 30149,
+   "fallback": 3283,
+   "m_p50_90_99": [
+    0.012597,
+    0.072022,
+    0.090607
+   ]
+  },
+  "screen": {
+   "samples": 245979,
+   "fallback": 216,
+   "m_p50_90_99": [
+    5e-06,
+    0.248,
+    0.294997
+   ]
+  },
+  "seat": {
+   "samples": 6048,
+   "fallback": 576,
+   "m_p50_90_99": [
+    2e-06,
+    4e-06,
+    2.248004
+   ]
+  },
+  "sides": {
+   "samples": 1388,
+   "fallback": 40,
+   "m_p50_90_99": [
+    9e-06,
+    0.079991,
+    0.155001
+   ]
+  },
+  "small": {
+   "samples": 1090,
+   "fallback": 146,
+   "m_p50_90_99": [
+    0.154988,
+    0.452773,
+    0.606118
+   ]
+  },
+  "steps": {
+   "samples": 3787,
+   "fallback": 0,
+   "m_p50_90_99": [
+    1e-06,
+    4e-06,
+    4e-06
+   ]
+  },
+  "stone": {
+   "samples": 3770,
+   "fallback": 328,
+   "m_p50_90_99": [
+    1e-06,
+    0.178977,
+    0.217671
+   ]
+  },
+  "tracery": {
+   "samples": 9342,
+   "fallback": 0,
+   "m_p50_90_99": [
+    0.080604,
+    0.112499,
+    0.137848
+   ]
+  },
+  "transom": {
+   "samples": 16352,
+   "fallback": 3446,
+   "m_p50_90_99": [
+    0.249253,
+    0.75406,
+    1.506238
+   ]
+  }
+ },
+ "roof_subsamples": 962360,
+ "body": {
+  "before": 2338,
+  "after": 500,
+  "before_topology": {
+   "open_edges": 1802,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "after_topology": {
+   "open_edges": 304,
+   "multiple_owners": 0,
+   "wrong_pair": 0,
+   "repeated_triangles": 0,
+   "collapsed_edges": 0
+  },
+  "before_sha": "db8e0df62972953eee65dfb7cc0e5f7a05fdac3e3a47e02b10dd5ebcc5c7712d",
+  "after_sha": "a6e5012a91061856e9df47e32e43f6eada5bb533c13f38f9bdb09d7b407f7506",
+  "delta_bytes": -84080
+ },
+ "textures": {
+  "BaseColor": {
+   "sha": "5cdf35d7549c04cae96c9bf5f8664101a8814b27d8445fa50da353cf9c5dec58",
+   "bytes": 291707,
+   "delta": 179340
+  },
+  "ControlMask": {
+   "sha": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+   "bytes": 4144,
+   "delta": 3048
+  },
+  "MaskMap": {
+   "sha": "7f44aa26e8dc62dc455273b07a9eeed786911c670c6b37c4648a5660858613b1",
+   "bytes": 15860,
+   "delta": 13904
+  },
+  "Normal": {
+   "sha": "f0e6125685af988f8419b4af9151329b5385ac413cd71490d056a92fbfa04604",
+   "bytes": 5331,
+   "delta": -8208
+  },
+  "Emissive": {
+   "sha": "87658cfaf8e619d7f15fe7179e5874c38663d3254302928d9c1e7eaacee0a9f4",
+   "bytes": 3129,
+   "delta": 2287
+  }
+ }
+}
